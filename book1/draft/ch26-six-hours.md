@@ -36,7 +36,7 @@ Sam gave him a second. Then he went back and gave him a hand up.
 
 The hold filled.
 
-The placard by the hatch said what it said. *Rated for radioactive cargo or, in an emergency, a small number of persons for a period not to exceed six hours.* Sam read it every time he passed it. He'd read it a hundred times on the corridor leg. He'd never once imagined reading it like this.
+The placard by the hatch said what it said. *Rated for radioactive cargo or, in an emergency, a small number of persons for a period not to exceed six hours.* Sam read it every time he passed it. He'd read it a hundred times on the corridor leg. Beside it, in his own grease pencil from two days ago, was *20?*. He rubbed the question mark out with his glove.
 
 The hold was about four meters by three, with a ceiling he could touch with his hand flat. It had been built for crates. It had tie-down rails on the floor and walls and a single light fixture overhead and a ventilation port that fed off the Bucket's main air. With the hot crate gone, there was room for twenty people if nobody needed to lie down.
 
