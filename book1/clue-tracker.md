@@ -34,6 +34,7 @@ Fair-play check: every fact Sam uses in the Ch 27 reveal must appear on the page
 | C26 | Fenn's tanks near full, antenna pitted, dosimeter weeks in belt | Ch 18 | | Ch 27 | She parked nearby for weeks |
 | C27 | Saarvan transit log | Ch 19 (requested) | | Ch 28 | Confirms Fenn arrived D-27 |
 | C28 | Mass excess comes in bands | Ch 17 | | Ch 29 | Series thread: it's a signal |
+| C30 | Docking clamp cycle counters: Sam checks Ports One and Two (Ch 11) but not the far port; the far port shows three extra cycles (D-26 dock, D-12 undock, D+1 dock) | Ch 11 | | Ch 18 | Fenn's ship docked here before |
 | C29 | Pell: Anvil was catalogued long ago | Ch 7 | Ch 16 | Ch 29 | Series thread: the Concordat knew |
 
 ## Red herrings

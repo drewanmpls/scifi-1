@@ -88,6 +88,7 @@
 **Day:** D+3 night. **Target:** ~3,200 words.
 
 - **Scene 1: The hull.** Sam does an EVA camera inspection of *Amicable Terms* from the hub, then goes outside on a tether to look himself. Her comms dish is pitted all over, deep and dense, much worse than Rook's six hours. **(C16 paid)** Her hull dosimeter badge (on the airlock frame, standard on corporate hulls) reads a dose that takes weeks in the belt. **(C26)**
+- **Scene 1b: The clamp.** The far port's docking clamp cycle counter, which Sam skipped in Ch 11: three more cycles than one docking explains. **(C30)**
 - **Scene 2: The tanks.** Inside her lock, the propellant gauge readout is on the external service panel. Near full. A 28-hour burn at a third of a g would have taken a big bite out of them. **(C21, C26)**
 - **Scene 3: Memory.** Sam remembers her radiators dark when she docked (Ch 6), and thinks about the toaster-red captains at Tharsis. **(C1, C12 paid)** And the Crow's Nest: that name is in no log and no report. **(C8, C13 paid)**
 - **Scene 4: Fenn.** She's in her airlock when he cycles back in. Long, polite, frightening scene. She doesn't deny anything. She says the crew's employment status is complicated, and that if he files a report about undeclared anomalous material, every one of them becomes a Title 9 material witness and goes into Concordat custody for a decade. She mentions Rook's ingots. She mentions how much OARF's budget depends on goodwill.
