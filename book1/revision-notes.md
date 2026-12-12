@@ -57,4 +57,4 @@ Written Dec 12, after the full first draft (29 chapters, about 64,700 words) was
 - **Ch 26:** Teddy, in the hold, learns her flag worked.
 - **Ch 28:** Vex corrects Fenn's Ch 18 figure (she said an eleven-year median; it's nineteen).
 - **Sweep:** participle stacks broken up, a few leftover clichés cut. Lint is clean apart from false positives.
-- Book is now about 68,500 words. Act 2 chapters now run 2,000 to 2,400. To reach 85,000, the next step is a fuller pass: most chapters need one more scene, and I'd rather Andrew read and pick which threads to grow.
+- Book is now about 68,000 words. Act 2 chapters now run 2,000 to 2,400. To reach 85,000, the next step is a fuller pass: most chapters need one more scene, and I'd rather Andrew read and pick which threads to grow.
