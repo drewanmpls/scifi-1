@@ -84,7 +84,7 @@ It was a frame. Open steel, a box of welded square tube about the size of a smal
 
 There was no hull. There was nothing that held air. There were no seats, no windows, no shielding, no hatch. There was nowhere for a person to sit.
 
-Sam looked at it for a long time.
+Sam looked at it.
 
 "That's a skip," he said. "That's an ore skip. That hinge is the dump hinge. You can see the ram."
 
@@ -111,6 +111,30 @@ It wasn't there.
 There was no step down. There was the slow hump of a climber going down the line, twice, and then the tension sitting higher than it had ever sat, and staying there.
 
 He held up his left hand. The number he'd written on the back of it two days ago had smudged, but he could still read it. He'd thought it was ice.
+
+"You're up early."
+
+Rook, in the hatchway, in yesterday's coveralls with a squeeze bulb of coffee. He looked like he'd slept in the tug's pilot seat, which Sam guessed he had.
+
+"Come here a second," Sam said. "You tow on long lines?"
+
+"Sometimes. Ore barges. Wrecks, if they're tumbling and I don't want them near my hull." Rook drifted in and looked at the panel. "Why?"
+
+"Say you've got a barge on a two-kilometer line, and you're holding station, and the line's at some tension. And then the barge snags on a rock and stays there. What does your tension do?"
+
+Rook drank some coffee. "Depends which way the rock's pulling."
+
+"Down. The rock's down. Same way the barge was already pulling."
+
+"Then it goes up and stays up, and I cut the line before it pulls my tow bitt out through my deck." Rook looked from the panel to Sam and back. "That's not a barge."
+
+"No."
+
+"What's at the bottom of this thing that's heavy and doesn't let go?"
+
+"Galley," Sam said. "Ten o'clock. I'll tell everybody at once."
+
+Rook looked at the graph for a while. He'd stopped drinking the coffee. Then he pushed off the panel and went out, and Sam heard him in the hub a minute later, on a channel to his tug, asking his autopilot for something in a low voice.
 
 ---
 
