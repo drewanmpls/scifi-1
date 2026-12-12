@@ -50,6 +50,11 @@ The case is solved by deduction, not by a confession or a convenient log:
 5. **That someone is Fenn.** Her ship's radiators were cold when she claimed she'd just finished a 28-hour burn. Her propellant is nearly full. Her antenna is pitted from weeks in the radiation belt. She called the observation blister "the Crow's Nest," a crew nickname that appears nowhere in any log. And the coolant reservoir's UV leak-tracer dye glows on the treads of her boots.
 6. **Confirmation (coda):** the Saarvan transit-log request finally comes back in Ch 28. Fenn's cutter came through the mouth on D-27.
 
+## Fenn's stalling moves (Act Two)
+
+- **The "system key" (Ch 15).** Fenn shows a corporate registry printout that labels the unregistered breaker key as an automated load-shedding key. The key is real and corporate: it's her own continuity key, which head office's registry files under "systems." The physical token is in her cutter (found in Ch 27).
+- **The dead override code (Ch 15).** Fenn's request to head office named the wrong site designation (a decommissioned sister platform). Head office generated a valid code for the wrong breaker. In Ch 27 Sam reads her outgoing request and finds the swap.
+
 ## The anomaly (left open for the series)
 
 - Seam ingots carry about 31% more mass than their atoms account for. Measured as inertial mass on the shake table and as gravitational mass on a torsion balance. They agree. It is impossible.
