@@ -6,7 +6,7 @@ Five white digits on black wheels. A capture counter. Every time the port's latc
 
 It read three.
 
-He stood there in the dim hub with the light in his hand and did the arithmetic, because it was the only thing he could think of to do. The station was two hundred and seven days old. Meridian-Kask's supply drops didn't use the far port. They came in on Port One. A commissioning test when the station was built: one. Fenn's cutter, two days ago, while he watched: two.
+He stood there in the dim hub with the light in his hand and did the arithmetic, because it was the only thing he could think of to do. The station was two hundred and seven days old. Meridian-Kask's supply drones didn't use the hub ports at all. They berthed at the cargo cradle under the smelter hall, where the ore went out. A commissioning test when the station was built: one. Fenn's cutter, two days ago, while he watched: two.
 
 That left one.
 
@@ -28,11 +28,11 @@ Her comms dish was bigger than Rook's. A meter and a half across, a shallow bowl
 
 The bowl lit up like the surface of the moon.
 
-Pits. All over it, rim to rim. Dense, overlapping, a fine gray crater-field from rim to rim, so thick in places that the composite had gone rough as sandpaper, the reflective coating eaten down to the fiber underneath. He brought up the photo of Rook's dish on his helmet display, the one he'd taken yesterday, and held it up beside the real thing in front of him.
+Pits. All over it, rim to rim. Dense, overlapping, a fine gray crater-field, so thick in places that the composite had gone rough as sandpaper, the reflective coating eaten down to the fiber underneath. He brought up the photo of Rook's dish on his helmet display, the one he'd taken yesterday, and held it up beside the real thing in front of him.
 
 Rook's had been a few hundred pinpricks. Six hours of a hard braking pass, deep in the belt.
 
-He didn't know what this was. He knew what it wasn't.
+He didn't know yet what this was. It wasn't six hours.
 
 *Wait till you've sat in the belt a couple of weeks,* Rook had said. *You'll see worse.*
 
