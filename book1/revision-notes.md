@@ -51,8 +51,10 @@ Written Dec 12, after the full first draft (29 chapters, about 64,700 words) was
 - **Ch 19:** relief hauler is now two days out (was six), to match its D+6 arrival in Ch 28.
 - **Ch 23:** dose budget (250 mSv life-saving limit, about 70 minutes outside), shore-power reach, and a radio call with Rook about Ike.
 - **Ch 8:** Vex lists the regulations Sam is "thinking about" over Rook's ingots, and gives him a deadline to file (nineteen hours). Paid off in **Ch 11**: Sam filed, and Vex picked the adjectives. New bible fact: Sam and Vex have been partners twenty-six months.
+- **Ch 15:** while waiting on the override, Sam measures the hold and writes *20?* by the placard; Vex "notes" the skip option without volunteering. Paid off in Ch 26 (he rubs out the question mark).
+- **Ch 18:** Vex on the comms during the hull inspection, on what Title 9 lets Sam touch. Fixed a counter conflict: supply drones berth at a cargo cradle under the smelter hall, not Port One (added to the bible).
 - **Ch 13:** Rook in the clamp room; Sam tests the parked-climber idea on him as a snagged tow.
 - **Ch 26:** Teddy, in the hold, learns her flag worked.
 - **Ch 28:** Vex corrects Fenn's Ch 18 figure (she said an eleven-year median; it's nineteen).
 - **Sweep:** participle stacks broken up, a few leftover clichés cut. Lint is clean apart from false positives.
-- Book is now about 67,500 words. Act 2 chapters now run 2,000 to 2,400. To reach 85,000, the next step is a fuller pass: most chapters need one more scene, and I'd rather Andrew read and pick which threads to grow.
+- Book is now about 68,500 words. Act 2 chapters now run 2,000 to 2,400. To reach 85,000, the next step is a fuller pass: most chapters need one more scene, and I'd rather Andrew read and pick which threads to grow.
