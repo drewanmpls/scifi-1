@@ -16,7 +16,7 @@ Fair-play check: every fact Sam uses in the Ch 27 reveal must appear on the page
 | C8 | "CROW'S NEST" scratched on the blister hatch | Ch 4 | | Ch 18 | Crew nickname, not in any record |
 | C9 | Brannock's final log sounds scripted; no storm in radiation telemetry on D-23 | Ch 4 | Ch 13 | Ch 14 | The "accident" was staged |
 | C10 | Life-support chemistry, toilet pump counter, handhold wear | Ch 5 | | Ch 5 | 20 to 24 people lived here |
-| C11 | Blue braid in the HVAC filter | Ch 5 | | Ch 26 (June Feld) | A specific missing person |
+| C11 | Blue braid in the HVAC filter (log says filter changed D-18, which is a fabricated maintenance entry) | Ch 5 | | Ch 26 (June Feld) | A specific missing person; post-D-23 log entries are fake |
 | C12 | Fenn's radiators dark when she docks | Ch 6 | | Ch 18 | She didn't just burn in |
 | C13 | Fenn asks for "the Crow's Nest" | Ch 6 | | Ch 18, Ch 27 | She was aboard with the crew |
 | C14 | Tether tension at the base higher than an empty drill head | Ch 7 | | Ch 13, Ch 14 | Climber parked at the base |
