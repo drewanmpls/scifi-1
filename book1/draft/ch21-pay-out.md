@@ -120,7 +120,7 @@ Rook's tug closed on her from behind and below. The grapple boom swung out.
 
 The grapple hit her.
 
-It came down across the cutter's midsection like a hand closing on a bottle, three steel fingers wrapping the pearl-gray hull forward of the radiator root and locking. Sam saw the cutter's whole frame jerk. Her drive bell flared bright and her nose came up, fighting it, trying to pull away. The tug's thrusters fired back, a ragged burst, and the two ships hung together at the end of the boom, twisting.
+It came down across the cutter's midsection like a hand closing on a bottle, three steel fingers wrapping the pearl-gray hull forward of the radiator root and locking. Sam saw the cutter's whole frame jerk. Her drive bell flared bright and her nose came up. She fought it. She tried to pull away. The tug's thrusters fired back, a ragged burst, and the two ships hung together at the end of the boom, twisting.
 
 The tug was uglier. The tug was older. The tug was a lot heavier.
 

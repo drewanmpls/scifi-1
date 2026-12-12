@@ -142,7 +142,7 @@ Something else was off, though. Sam didn't know what. Rook's eyes had gone, for 
 
 The air in the Hook smelled like hot metal and ozone.
 
-That was all it smelled like. Sam stood at the junction where the hub opened into the main spine corridor, breathing through his nose, trying to find anything else. There was nothing. No coffee. No cooking. No sweat, no feet, no laundry, no fried onions from somebody's illicit hot plate. None of the hundred small human smells that soaked into a station over the years until you couldn't wash them out.
+That was all it smelled like. Sam stood at the junction where the hub opened into the main spine corridor and breathed through his nose. He tried to find anything else. There was nothing. No coffee. No cooking. No sweat, no feet, no laundry, no fried onions from somebody's illicit hot plate. None of the hundred small human smells that soaked into a station over the years until you couldn't wash them out.
 
 He'd inspected a lot of stations. Every one of them smelled like the people who lived there. You walked in and knew, before you'd checked a single log, whether the crew was happy or miserable or about to mutiny, because a happy crew cooked and a miserable crew didn't, and a crew about to mutiny smelled like nothing but cigarettes and scorched coffee.
 
@@ -220,7 +220,7 @@ It was older than the station around it. That was obvious even from here. The Ho
 
 "Rarely."
 
-"Very rarely."
+"Rarely."
 
 Clank. The skip dock at the far end of the hall shuddered as a skip arrived. Sam watched it come up through the armored collar, an open steel frame the size of a small truck, loaded with ore. It locked into the dock, tipped, and poured its load into the head of the conveyor trough with a long, grinding rumble. Then it tipped back, unlocked, and sank away down through the collar toward Anvil, empty.
 

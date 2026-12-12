@@ -174,7 +174,7 @@ When the line went quiet he sat there in the Bucket's galley for a long time wit
 
 *Far port.*
 
-He thought about the hub. The three docking ports around its waist. Port One, Rook's tug. Port Two, the Bucket. He'd checked both clamp counters yesterday morning, standing in the hub, feeling clever about it. One capture each. He hadn't checked the third one. Why would he? Nobody had been at the third one until Fenn's cutter docked there, two days ago, while he watched.
+He thought about the hub. The three docking ports around its waist. Port One, Rook's tug. Port Two, the Bucket. He'd checked both clamp counters yesterday morning in the hub, and felt clever about it. One capture each. He hadn't checked the third one. Why would he? Nobody had been at the third one until Fenn's cutter docked there, two days ago, while he watched.
 
 He thought about her radiator panels, folded dark along her spine as she came in.
 

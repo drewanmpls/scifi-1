@@ -166,7 +166,7 @@ He went and got the file.
 
 He couldn't sleep, after, and found Vex in the forensics bay.
 
-It was standing at the bench, under the bay's one white light, with the ingot in both hands. It had unclamped it from the balance and was holding it at chest height, turning it slowly, looking at the end where Teddy's saw would have gone if Teddy had been the one cutting it. Under a third of a g the ingot weighed what a big man would weigh. Vex held it like a loaf of bread.
+It was standing at the bench, under the bay's one white light, with the ingot in both hands. It had unclamped it from the balance and held it at chest height. It turned it a few degrees at a time and looked at the end where Teddy's saw would have gone if Teddy had been the one cutting it. Under a third of a g the ingot weighed what a big man would weigh. Vex held it like a loaf of bread.
 
 "I measure it every four hours," Vex said, without looking up. "For the chain of custody. Exhibit mass should be verified at regular intervals during transport."
 

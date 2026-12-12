@@ -144,7 +144,7 @@ The lag. Then a man's voice, tinny and far away, said that the code had been ver
 
 "Escalate," Fenn said, "faster than you have ever escalated anything in your life." And cut the call.
 
-She turned to Sam. Her eyes were bright and her jaw was tight. "I'm sorry," she said. "I'm so sorry. I'll keep at them."
+She turned to Sam. Her eyes were bright. She had both hands pressed flat against her thighs. "I'm sorry," she said. "I'm so sorry. I'll keep at them."
 
 Sam looked at the panel. *1 ATTEMPT REMAINING.*
 

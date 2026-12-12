@@ -130,7 +130,7 @@ The screen went to the Office logo. Fenn let out a long breath and set her mug d
 
 ---
 
-He brought it up while Fenn was refilling her mug. He didn't plan to. He'd thought about keeping it to himself, letting her talk, seeing what she said. But she'd been straight with them so far, as far as he could tell, and the thing had been sitting on his chest since last night.
+He brought it up while Fenn was refilling her mug. He didn't plan to. He'd thought about keeping it to himself and letting her talk, to see what she said. But she'd been straight with them so far, as far as he could tell, and the thing had been sitting on his chest since last night.
 
 "There were more than three people on this station," he said.
 

@@ -182,7 +182,7 @@ A short pause.
 
 "Understood," Vex said. "Overriding."
 
-Rook came through the hall hatch at a run and stopped beside him, breathing hard, staring at the four skips stacked on the tether.
+Rook came through the hall hatch at a run and stopped beside him, breathing hard. He stared at the four skips stacked on the tether.
 
 "What did you do?"
 
