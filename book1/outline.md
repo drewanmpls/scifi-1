@@ -2,6 +2,8 @@
 
 **Draft v1 for review.** Built on the "Basement" solution in `solution.md`.
 
+> **Note (Dec 12):** the beat sheets (`beats-act1.md`, `beats-act2.md`, `beats-act3.md`) are newer than this outline and win where they differ. Main changes: the rescue plan uses the ore-circuit cross-tie (Ch 19), Fenn cuts the tether when Vex is ~40 km from the bottom and the reserve drum lets Sam brake the pay-out (Ch 20-21), and the station-cat line in Ch 26 is replaced by June's wedding ring.
+
 - **Length target:** 29 chapters, about 3,200 words each, about 93,000 words.
 - **POV assumption:** close third, Sam, with two Vex chapters in Act 3 (Ch 22 and Ch 24) when the partners are split. See `open-questions.md` if you'd rather go first person.
 - **Story clock:** about eight days, D-3 to D+5. The crew below has roughly until D+5 before heat kills them.
