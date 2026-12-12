@@ -6,7 +6,7 @@ Written Dec 12, after the full first draft (29 chapters, about 64,700 words) was
 
 - **Mystery core: A, "The Basement."** Crew of 22 hidden in the drill-head storm shelter, Fenn erased them and killed Brannock, Teddy tripped the assay hardware. If Andrew picks B (Smelter) or C (Walkout), Chapters 17 to 27 need rebuilding; Chapters 1 to 16 survive mostly intact.
 - **POV: close third on Sam, with Vex POV in Ch 22 and Ch 24.** Switching to first person is mechanical work across Sam's chapters but changes no plot.
-- **Vane has no pronouns on the page yet.** The bible doesn't give any, so the draft says "Vane" and "the Director." Pick one and I'll do a pass.
+- **Vane's pronouns.** The bible doesn't give any. The draft mostly says "Vane" and "the Director"; Ch 14 has one "their." Pick and I'll do a pass.
 
 ## Length
 
@@ -42,3 +42,15 @@ Written Dec 12, after the full first draft (29 chapters, about 64,700 words) was
 1. Core solution and POV (the two open cards).
 2. Vane's pronouns.
 3. Whether the ending's tone is right: Ch 28 is the comic release (Tannahill, Rook's framed denial, the pry bar), Ch 29 is quiet with a hook. Another option is to end Book 1 on Ch 28's "Gently" and move the coda to open Book 2.
+
+## Second pass so far (Dec 12, later)
+
+- **Clues:** C33 (Fenn's square-cleated boots, Ch 6 and Ch 9) and C34 (the EVA locker by the cutter's inner hatch, open on a spare suit and a blue towel, Ch 18) now plant the Ch 27 evidence.
+- **Ch 12:** new 2 a.m. hub scene with Fenn. She talks warmly about Dale, pushes the "something none of us has words for" theory (R1), and offers to route head-office requests through herself.
+- **Ch 14:** new traffic-board scene. Nobody else can reach the shelter in time; the relief carrier is three days out and can't land. Sam asks Vex to read the hold placard. "So it's us."
+- **Ch 19:** relief hauler is now two days out (was six), to match its D+6 arrival in Ch 28.
+- **Ch 23:** dose budget (250 mSv life-saving limit, about 70 minutes outside), shore-power reach, and a radio call with Rook about Ike.
+- **Ch 26:** Teddy, in the hold, learns her flag worked.
+- **Ch 28:** Vex corrects Fenn's Ch 18 figure (she said an eleven-year median; it's nineteen).
+- **Sweep:** participle stacks broken up, a few leftover clichés cut. Lint is clean apart from false positives.
+- Book is now about 66,000 words. The biggest remaining gap is still Act 2 (Ch 8, 11, 13, 15 at under 2,300 each).
