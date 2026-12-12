@@ -44,27 +44,27 @@ It was Vex, in his earpiece, calm. He'd forgotten Vex could hear him. He'd forgo
 
 "I'm here," Sam said. "You okay?"
 
-"I'm well. The tether's tension has dropped. I can feel it in the skip's wheels. The line is becoming slack. I believe I'm descending faster than the skip's motors are driving me."
+"I'm well. Altitude thirty-two kilometers. The governor is off. The skip's motors are running hot, but they're running." A pause. "The line under me is moving. Not much. It's sagging. I can feel it through the wheels."
 
-"Yeah. That's the line coming down."
+"That's the slack," Sam said. "The top's paying out, so the line's getting longer, and the extra has to go somewhere. Below L1, it goes down." He did the arithmetic while he talked, because talking made him do it right. "While the brakes hold, it sags slow. It's still a line. When the end comes off the drum, it's not a line anymore. It's a rope somebody dropped."
 
-"Coming down how?"
+"And I'd be on the rope."
 
-Sam made himself think about it. Below the station, the tether ran down through L1 to Anvil. Everything below L1 belonged to Anvil's gravity. Everything above belonged to the dwarf's tides. With the top paying out, the whole line was getting longer, and the part below L1 was going slack and falling toward Anvil, slowly at first, then faster. The skip was riding on that part.
+"Yeah."
 
-"You're on the bit that's falling," he said. "It's falling slow. It'll get faster. You'll hit the surface sooner than we planned. Not hard. It's a fifteenth of a g. But you'll be riding a cable that's coming down in loops."
+"How long do the brakes have?"
 
-"How far will I fall?"
+Sam looked at the four skips, steaming under the hose, and at the drum counter. *Paid out: 4.1 km.*
 
-"Most of the way."
+"Twenty minutes," he said. "If I keep them wet."
+
+"I need sixteen."
+
+"Then you've got four to spare."
 
 There was a pause.
 
-"I see," Vex said. "Thank you for telling me."
-
-"Get off the line when you're low enough. Don't ride it in."
-
-"Understood."
+"Keep them wet, please," Vex said.
 
 *Paid out: 7.9 km.* The tension was at sixty percent of where it had started.
 
@@ -152,6 +152,10 @@ Sam looked at the shell. The fluid inside it was churning, the pale shapes all a
 
 ---
 
+"Vex?"
+
+"Altitude three hundred meters," Vex said. "I can see the dome's crown collar. Braking now."
+
 *Paid out: 37.6 km.*
 
 The screaming had gone down to a groan. The steam was thinner. The tension readout had fallen past ten percent, then five, and the drum was turning faster now, freer, the line coming off it with nothing much left pulling on it. Sam kept the hose on the brakes anyway. His arms ached. His hands had gone numb on the nozzle.
@@ -176,7 +180,7 @@ Sam shut off the hose. The hall went quiet except for the drip of water off the 
 
 A beat. Static.
 
-"I'm here," Vex said. Its voice was calm. Behind it, Sam could hear something he didn't recognize, a low, creaking hiss, like a rope running through a pulley. "I'm descending faster than scheduled."
+"I'm here," Vex said. Its voice was calm. Behind it, Sam could hear something he didn't recognize, a low, heavy, rhythmic thudding, far off and getting closer, like somebody dropping sandbags on a roof. "I'm inside the dome. In the climber garage. I came down faster than scheduled." A pause. "The tether is arriving outside."
 
 Sam looked at the tension readout on the panel by the drum.
 

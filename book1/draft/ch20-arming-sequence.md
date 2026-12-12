@@ -2,7 +2,7 @@
 
 Vex reported in every hour, on the hour, the way it had said it would.
 
-"Ten hundred hours," it said, at ten. "Altitude one thousand four hundred kilometers. Passing through the L1 point. Descent nominal. Cumulative dose within projection. The view is interesting."
+"Ten-thirty-five," it said, at ten-thirty-five, which was not on the hour, but Vex had said it would report crossings too. "Altitude one thousand four hundred and forty kilometers. Passing through the L1 point. Descent nominal. Cumulative dose within projection. The view is interesting."
 
 "Interesting how?"
 
@@ -12,31 +12,33 @@ Vex reported in every hour, on the hour, the way it had said it would.
 
 "I'm aware. It's interesting anyway."
 
-At eleven: "Altitude twelve hundred and eighty. All nominal. I've noticed a small number of bit errors in my peripheral memory. They're correctable."
+At noon: "Altitude twelve hundred and eighty. Bit error rate increasing within projection. Sam, the skips passing me on the way up are full of Seam ore. I can see the bands in some of the larger pieces. Teddy was right. They're beautiful."
 
-At noon: "Altitude eleven hundred and sixty. Bit error rate increasing within projection. Sam, the skips passing me on the way up are full of Seam ore. I can see the bands in some of the larger pieces. Teddy was right. They're beautiful."
-
-At one: "Altitude one thousand and forty. I've lost a small number of pixels in my left optic. It's cosmetic."
+At three: "Altitude nine hundred and thirty. More than halfway. I've lost a small number of pixels in my left optic. It's cosmetic."
 
 "Cosmetic how?"
 
 "You'll see a dark spot," Vex said. "When I look at you."
 
-Sam was in the switchgear room. He'd been there all morning. He had the brine tank back in position under the hoist and a second jumper laid out on the deck in front of him, cut from more of the old reactor-compartment copper, and he was trying to work out if he could run it in parallel with the first one and get the line up past fourteen hundred amps. If he could get to three thousand, the shelter's heat pumps would start. They wouldn't run well. But they'd run, and it would buy Teddy and the others a few hours of cooler air while Vex was still coming down.
+Sam was in the switchgear room. He'd been there all day. He had the brine tank back in position under the hoist and a second jumper laid out on the deck in front of him, cut from more of the old reactor-compartment copper, and he was trying to work out if he could run it in parallel with the first one and get the line up past fourteen hundred amps. If he could get to three thousand, the shelter's heat pumps would start. They wouldn't run well. But they'd run, and it would buy Teddy and the others a few hours of cooler air while Vex was still coming down.
 
 The arithmetic wasn't good. Two thin bars in parallel would carry more than one, but the joints would get hot, and the leads were already at the edge. He did it three times. Each time he got a number he didn't like, and each time he did it again in case he'd been wrong.
 
-At two, Vex said: "Altitude nine hundred and twenty. More than halfway. My left optic has more dead pixels. I'd like to report that I'm in good spirits."
+At six: "Altitude five hundred and eighty. My left optic has more dead pixels. I'd like to report that I'm in good spirits."
 
 "Good."
 
-"I'm told by Rook, via the relay, that you've been in the switchgear room for six hours and haven't eaten."
+"I'm told by Rook, via the relay, that you've been in the switchgear room for ten hours and haven't eaten."
 
 "Rook's a snitch."
 
 "Rook is concerned."
 
-At two-fifteen Rook called on the hub channel. Sam's earpiece clicked.
+At nine: "Altitude two hundred and thirty. I can see the dome. And the debris field. It looks smaller from up here than it did on Doris's camera." A pause. "Teddy has asked me, through you, to hurry. I've explained that the skip has one speed."
+
+At ten-fifteen: "Altitude eighty-five. I can see the coolant radiators by the dome glowing. Forty-five minutes to arrival."
+
+At ten-twenty Rook called on the hub channel. Sam's earpiece clicked.
 
 "She went aboard her boat," Rook said. "Twenty minutes ago. Hasn't come out."
 
@@ -48,7 +50,7 @@ At two-fifteen Rook called on the hub channel. Sam's earpiece clicked.
 
 ---
 
-At three-thirty-eight the alarm went off.
+At ten-thirty-eight the alarm went off.
 
 It was a sound Sam hadn't heard on the Hook before. Not the proximity whoop from the day Fenn arrived, or the pressure-alarm chime that went with the smelter. This one was low and slow, a two-tone horn, *whom, whom*, rising at the end of each pair. It came from every speaker on the station at once.
 
@@ -102,7 +104,7 @@ Thirty years. Eleven at the yard. He had inspected tether rigs and read their sa
 
 If the clamp let go, the tether let go. Seventeen hundred kilometers of it, under tension. The tension was the problem. A tether under load stored energy the way a drawn bow did, and when you cut it the energy went somewhere. It would snap back toward Anvil, all of it, the recoil running down the line faster than anything could ride it, and then the whole length would fall. It would come down in coils across the surface around the base. Across the dome. Across the anchor housing, the shaft head, the climber garage. A thousand-odd kilometers of cable piled on top of the only way in or out of the shelter.
 
-And the skip on the line, nine hundred kilometers down, with Vex in it.
+And the skip on the line, forty-odd kilometers above Anvil, with Vex in it.
 
 And when somebody asked, afterward, why the tether had failed, there'd be a record. A cascading fault. Unauthorized modifications at the switchgear. A forced cabinet. A jumper made of salvaged copper, wrapped in thermal tape. An OARF investigator who'd ignored a Concordat seal and the advice of a corporate representative and the code, and done something reckless, and killed twenty people and his own partner.
 
@@ -156,19 +158,29 @@ But they could make it go slow.
 
 If the clamp and the drum let go with nothing else holding the line, the forty kilometers on the drum would spin off in seconds and the tether would snap away all at once, the way a cable did when it parted. The recoil would run down it. But if every meter of that reserve had to drag through four sets of braked wheels on its way off the drum, it couldn't snap. It would slide. Forty kilometers of it, paying out slow, letting the tension bleed off as the line went slack. The brakes would bleed off the stored energy as heat, a little at a time, and the line would run out through them like rope through a gloved hand. No recoil. No whip. The tether would still fall. But it would come down slow, and the bottom of it would settle onto Anvil like a laid-down rope, and maybe, maybe, it wouldn't bury the dome.
 
-And maybe the skip on the line with Vex in it would ride it down instead of being thrown.
+And while the brakes held, the line below would stay a line. Something you could ride.
 
 *3:10.*
 
 "Vex," he said. "Can you hear me?"
 
-A beat. Then, nine hundred kilometers away: "Yes."
+A beat. Then, forty kilometers above Anvil: "Yes."
 
-"The tether's being released at the top. Three minutes. I've got skip brakes on the line to slow it. It's gonna go slack. Brace yourself and hang on."
+"The tether's being released at the top. Three minutes. I've got skip brakes on it so it pays out slow, but once the end goes, the whole line falls. You can't be on it when that happens. How high are you?"
+
+"Thirty-nine kilometers."
+
+"Max speed on that skip?"
+
+"A hundred and twenty kilometers an hour."
+
+Twenty minutes, Sam thought. Twenty minutes, if the line under Vex didn't start sagging before then, and if the brakes lasted. The reserve was forty kilometers. At the rate he hoped for, it would run out in twenty-two.
+
+"Override the descent governor," he said. "Run it flat out. Get to the bottom before the brakes give."
 
 A short pause.
 
-"Understood," Vex said. "Bracing."
+"Understood," Vex said. "Overriding."
 
 Rook came through the hall hatch at a run and stopped beside him, breathing hard, staring at the four skips stacked on the tether.
 
