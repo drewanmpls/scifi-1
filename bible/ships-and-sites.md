@@ -70,7 +70,7 @@ Owned by **Meridian-Kask Extractive**. Licensed as an automated platform with th
 - **Maintenance drones:** six. Each has a hardware actuator hour meter separate from the station log.
 
 ### Drill head (on Anvil)
-- Surface shaft head under a shielded dome. Tether anchor beside it.
+- Surface shaft head under a shielded dome. The tether enters the dome's crown; the **climber garage** is inside the dome so crews board under shielding (which is why a drone can't see the parked climber). Anchor housing beside the dome.
 - Lift down a 6 km shaft to the drill head habitat.
 - **Storm shelter** at the drill head: shielded by 6 km of iron. Posted rating: **24 persons, 30 days.** (Sam's key clue: why does a three-person automated platform have a 24-person shelter?)
 - Habitat power and cooling come down the tether line. Shelter has its own fuel cells for life support, but the big heat pumps need line power.
