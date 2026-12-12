@@ -40,6 +40,32 @@ The copper ring hummed. The fluid inside the shell stirred.
 
 ---
 
+He called Rook on the way to the Bucket.
+
+"Still here," Rook said. The channel had a hiss under it, the tug's thrusters puffing every few seconds. "She's still here too. She tried her thrusters once, about an hour ago. Little test burn. I leaned on her and she stopped."
+
+"How long can you hold her?"
+
+"Propellant? Days. Me?" A pause. "Depends how long before I fall asleep at the stick. I've got coffee. I've got the pills I'm not supposed to have."
+
+"Pell says the custody's legal."
+
+"Great. Pell can come out here and hold the stick." Rook breathed out, loud on the channel. "Sam. Ike's going to see this. It's going to be on every feed from here to Ceres. *Salvage operator grapples corporate cutter.* He's going to see my tug's name in a headline and he's going to think I finally did the stupid thing."
+
+"You did do the stupid thing."
+
+"Yeah, but it was the right stupid thing. He won't know that from the headline." The thrusters puffed. "Call him for me if I don't. Tell him it was the right one."
+
+"You'll call him yourself."
+
+"Probably. But tell him."
+
+"Okay," Sam said.
+
+"Go get your robot," Rook said, and cut the channel.
+
+---
+
 Vane picked up on the first chime. It was three in the morning on Persephone. Vane was at the desk in the bathrobe, with the overhead lights off and the room lit by the screen, and the bags under Vane's eyes were the worst Sam had ever seen them.
 
 Sam told it in one go. The arming sequence. Fenn's voice on the speakers. The brakes. Vex in the garage. The cable coming down. The cutter in the grapple.
