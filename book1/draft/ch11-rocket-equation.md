@@ -72,7 +72,7 @@ Sam explained it to Rook while he worked, partly because Rook kept asking and pa
 
 "So I know how big a burn it takes to get from the Tartarus mouth to here. Vex worked it out on the way in. About three hundred kilometers a second, give or take, if you go straight." Sam read the float. He read the tank's capacity off the plate on its end. He did the math in his head, then did it again on his slate. "Did you go straight?"
 
-"No. Like I said. I swung in close around the dwarf, the far side, and braked off it. Saved me a third of my fuel." Rook sounded a little proud. "Old trick. You burn hard at the bottom of the well, you get more for your money."
+"No. Like I said. I swung in close around the dwarf, the far side, and braked off it. Saved me a third of my fuel." Rook sounded proud. "Old trick. You burn hard at the bottom of the well, you get more for your money."
 
 "Yeah," Sam said. "I know the trick."
 
@@ -88,7 +88,7 @@ Rook came halfway down the hatch ladder. "What do you mean? The recorder says wh
 
 "And the recorder could be wrong. So say you got here fifteen days ago instead of two. One leg, same fuel. You dock, you sit here for two weeks, you kill Brannock, you sit some more, you wait for us to show up, and you tell us you got here two days before we did. Tanks look the same."
 
-Rook looked at him. Then his shoulders came down a little.
+Rook looked at him. Then his shoulders came down.
 
 "Shit," he said. "Yeah. Okay. They would."
 

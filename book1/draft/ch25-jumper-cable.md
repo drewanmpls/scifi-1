@@ -8,7 +8,7 @@ Two hundred meters to the dome. He'd done the arithmetic in the airlock. At the 
 
 He didn't dawdle.
 
-He moved in long, low bounds, the way you had to in a fifteenth of a g, pushing off with both feet and sailing a few meters and coming down again. He carried a coil of the Bucket's heavy shore-power cable on one shoulder, paying it out behind him as he went. It was as thick as his wrist and stiff with cold. Every bound, it dragged a little across the iron behind him with a faint scraping he could feel through his boots.
+He moved in long, low bounds, the way you had to in a fifteenth of a g, pushing off with both feet and sailing a few meters and coming down again. He carried a coil of the Bucket's heavy shore-power cable on one shoulder, paying it out behind him as he went. It was as thick as his wrist and stiff with cold. Every bound, it dragged across the iron behind him with a faint scraping he could feel through his boots.
 
 The tether was everywhere.
 

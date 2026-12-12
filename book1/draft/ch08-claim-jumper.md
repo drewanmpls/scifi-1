@@ -78,7 +78,7 @@ Rook followed his eyes. His face changed. "That's Ike. My husband. And that's Pi
 
 "No," Sam said. "They never are."
 
-They sat there for a little while. The tug's air handler ticked. Somewhere aft, something dripped.
+They sat there a while. The tug's air handler ticked. Somewhere aft, something dripped.
 
 "I'll think about it," Sam said. "Put them back tonight."
 
@@ -144,7 +144,7 @@ The manifests were real. He could tell. They had the clutter real documents had,
 
 The most people the manifests put on the station at once, counting the three licensed crew, was nine.
 
-Sam looked at it for a long time. Then he looked at the number he'd written on the back of his hand. Then at his slate, where the photo of the shelter certificate was still open in another window.
+Sam read it twice. Then he looked at the number he'd written on the back of his hand. Then at his slate, where the photo of the shelter certificate was still open in another window.
 
 Twenty to twenty-four. Over six months. Sustained.
 

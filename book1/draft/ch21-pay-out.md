@@ -32,7 +32,7 @@ Rook was already moving. The smelter hall had a quench system for cooling the sl
 
 "Keep it on them!" Sam said. "All four. Move it around. Don't let any of them get dry."
 
-Rook played the hose up and down the four skips. Steam poured off them. The screaming changed pitch, dropped a little, steadied.
+Rook played the hose up and down the four skips. Steam poured off them. The screaming changed pitch, dropped, steadied.
 
 *Paid out: 3.2 km.*
 
@@ -138,7 +138,7 @@ There was a pause. Then Fenn's voice, cold and clear, on the same channel.
 
 Pell came into the smelter hall at the end of it. Sam didn't see it arrive. He turned around, hose in his hands, soaked to the skin with quench water, and the shell was there, parked by the hatch with its feet ticking on the wet deck and its copper ring humming loud.
 
-It wasn't humming at him. It was humming at everything. Sam realized after a second that the sound was coming out of his slate too, and out of the hall's speakers, and out of the earpiece in his ear. Pell had found the station's comms and was broadcasting on every channel at once.
+The hum filled the hall. Sam realized after a second that the sound was coming out of his slate too, and out of the hall's speakers, and out of the earpiece in his ear. Pell had found the station's comms and was broadcasting on every channel at once.
 
 "*Vessel Amicable Terms. This is Pell, of the Ninth Hollow, Assessor of the Gilded Concordat.*" The lattice lagged a beat, then rolled on. "*Under the Assessorate's provisional seal upon this site, and in accordance with the First of the Hollow Precedents, I place your vessel and every person aboard it in provisional Assessorate custody. You will not move. You will not communicate except with me. You will await my word.*"
 

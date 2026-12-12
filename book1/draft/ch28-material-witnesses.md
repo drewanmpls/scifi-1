@@ -12,7 +12,7 @@ The hauler's lock cycled. Four people came through. Three of them wore company s
 
 "It is an honor," Vex said, and bowed from the waist, a quarter bow, the depth the Concordat reserved for minor functionaries of member species with whom one had no current dispute.
 
-Tannahill bowed back, a little too far, and glanced at Sam to see if he'd done it right. "I won't keep you. I know you've got a report to write. I'm here for the workforce." He opened the folder. "Twenty individuals, I'm told. We'll get them aboard, get them warm, get them checked over by our medical people. Then home." He smiled. "Or wherever they're from."
+Tannahill bowed back, too far, and glanced at Sam to see if he'd done it right. "I won't keep you. I know you've got a report to write. I'm here for the workforce." He opened the folder. "Twenty individuals, I'm told. We'll get them aboard, get them warm, get them checked over by our medical people. Then home." He smiled. "Or wherever they're from."
 
 "Where's home?" Sam said.
 
@@ -86,7 +86,7 @@ Fifty seconds. "The custodial office." Vane had a printout, a real paper one, an
 
 "It comes to the whole budget. The whole thing. Persephone, all of it, the lights, my chair. For about eleven of those nineteen years." Vane leaned back. "So here's what's going to happen. I'm going to sign it. Then I'm going to spend the next six months filing a petition to the Labor Directorate to transfer the custodial cost to the liable party, which, according to Vex's spreadsheet, is Meridian-Kask, since their employee, whom they fired thirty-one days ago, created the custody in the first place. And they're going to fight it. And I'm going to win, because I have a spreadsheet and Dorsey doesn't."
 
-Sam didn't say anything. He waited out the lag on his side and then a little more.
+Sam didn't say anything. He waited out the lag on his side and then some.
 
 "Thank you," he said.
 
@@ -214,7 +214,7 @@ The sheet was printed in Saarvan script, dense columns of it, and under each col
 
 "Corridor transits, outbound to the Tartarus mouth," Vex said. "There is one entry in the past sixty days besides our own and Mr. Abernathy's. A private cutter, Meridian-Kask registry. *Amicable Terms.*" It touched the line. "Day Minus Twenty-Seven."
 
-Sam looked at the date for a while.
+Sam looked at the date.
 
 Twenty-seven days before he'd arrived. Fenn had come through the mouth, and burned twenty-eight hours inbound, and docked at the far port on Day Minus Twenty-Six, and logged nothing. The clamp counter had said so. Teddy had said so, from the bottom of a hole, about a transponder she'd heard on the station band and didn't recognize. Now the Saarvan said so, on paper, in two languages.
 

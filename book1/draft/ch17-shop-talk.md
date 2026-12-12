@@ -98,7 +98,7 @@ The speaker hissed.
 
 "With what?"
 
-"The richest Seam ore I could reach. From the face, where the drill stopped." Her voice warmed a little. "I wanted it to fail. I wanted it to fail so hard the registry would have to send somebody."
+"The richest Seam ore I could reach. From the face, where the drill stopped." Her voice warmed. "I wanted it to fail. I wanted it to fail so hard the registry would have to send somebody."
 
 "It failed," Sam said.
 

@@ -100,7 +100,7 @@ Vex set the slate down and looked at Sam's hand on the table. "Is there a comple
 
 "Would you teach me?"
 
-He'd expected Vex to say it was inefficient. He'd half-expected Vex to point out that the Bucket had four redundant radio systems and a laser link. Instead Vex had leaned forward a little, and its optics had gone bright and narrow, which was the look it got when someone started speaking a language it didn't have yet.
+He'd expected Vex to say it was inefficient. He'd half-expected Vex to point out that the Bucket had four redundant radio systems and a laser link. Instead Vex had leaned forward, and its optics had gone bright and narrow, which was the look it got when someone started speaking a language it didn't have yet.
 
 "Sure," Sam said.
 

@@ -152,7 +152,7 @@ He swept the beam across the floor.
 
 Nothing, nothing, nothing. Then, near the far wall, a smear of green.
 
-It was small. A thumb-sized streak on the deck plate, a little shine of it, where fluid had dripped and someone had stepped in it. Another smear, a meter on. Another. A trail of them, faint, irregular, scuffed, leading across the compartment to an inspection hatch in the floor marked *RESERVOIR ACCESS 3 / SEALED / AUTHORIZED MAINTENANCE ONLY*.
+It was small. A thumb-sized streak on the deck plate, a shine of it, where fluid had dripped and someone had stepped in it. Another smear, a meter on. Another. A trail of them, faint, irregular, scuffed, leading across the compartment to an inspection hatch in the floor marked *RESERVOIR ACCESS 3 / SEALED / AUTHORIZED MAINTENANCE ONLY*.
 
 The hatch had four locking dogs, heavy steel levers that clamped it down. Sam swept the lamp across them. All four glowed green. Bright green, along the grips, in the shape of somebody's fingers.
 

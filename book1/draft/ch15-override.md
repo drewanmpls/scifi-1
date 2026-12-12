@@ -8,7 +8,7 @@ Sam put the knock-code readout up. *21 ALIVE. HEAT. AIR.* He walked them through
 
 When he finished, nobody said anything.
 
-Rook had put his mug down. He was staring at the screen with his mouth open a little, and as Sam watched, his eyes filled up, and he wiped them with the heel of his hand, angrily, and looked away.
+Rook had put his mug down. He was staring at the screen with his mouth open, and as Sam watched, his eyes filled up, and he wiped them with the heel of his hand, angrily, and looked away.
 
 "Two weeks," Rook said. "I've been sleeping with earplugs in for two weeks."
 

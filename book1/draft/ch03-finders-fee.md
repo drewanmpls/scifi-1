@@ -194,7 +194,7 @@ He started aft toward the smelter hall.
 
 The smelter hall was the biggest volume on the station, and the hottest, and the loudest.
 
-It was a long, high box, bolted to the hub at one end, with a skip dock at the far end where the tether came up through an armored collar in the deck. Down the middle ran a conveyor trough, open-topped, full of broken ore the color of old iron: dark gray, rust-stained, glittering a little where fresh faces caught the light. The trough ran to the smelter.
+It was a long, high box, bolted to the hub at one end, with a skip dock at the far end where the tether came up through an armored collar in the deck. Down the middle ran a conveyor trough, open-topped, full of broken ore the color of old iron: dark gray, rust-stained, glittering where fresh faces caught the light. The trough ran to the smelter.
 
 Sam stopped and looked at the smelter for a while.
 
@@ -230,7 +230,7 @@ Nobody had touched it. Nobody had told it to come or go.
 
 "The vault," Rook said. Too fast again. "Through there."
 
-The vault was a side bay off the smelter hall, colder by thirty degrees, lined floor to ceiling with racks. The racks held ingots. Hundreds of them. Each one was a dull gray block about the size of a carry-on bag, stamped on its end with a batch code and the Meridian-Kask logo. They sat in their cradles in neat rows, gleaming a little in the bay's white light. A few of the racks near the door had gaps in them. Sam looked at the gaps and didn't say anything.
+The vault was a side bay off the smelter hall, colder by thirty degrees, lined floor to ceiling with racks. The racks held ingots. Hundreds of them. Each one was a dull gray block about the size of a carry-on bag, stamped on its end with a batch code and the Meridian-Kask logo. They sat in their cradles in neat rows, gleaming in the bay's white light. A few of the racks near the door had gaps in them. Sam looked at the gaps and didn't say anything.
 
 He pulled an ingot from its cradle.
 

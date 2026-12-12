@@ -236,9 +236,9 @@ It wasn't much. A Concordat registry filing, auto-generated, three paragraphs of
 
 Brannock looked like every site super Sam had ever written up. Varga looked like she'd been interrupted in the middle of something and wanted to get back to it. Lund looked about nineteen.
 
-Sam looked at them for a while.
+Sam looked at them.
 
-At the top of the registry filing, above the beacon ID, sat the priority code. It wasn't a number. It was a short cluster of interlocking marks, curved and branching, like a drawing of roots.
+At the top of the registry filing, above the beacon ID, sat the priority code: a short cluster of interlocking marks, curved and branching, like a drawing of roots.
 
 "Vex. What's this?"
 

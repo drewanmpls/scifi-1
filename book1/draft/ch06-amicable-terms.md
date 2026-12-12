@@ -150,7 +150,7 @@ Fenn didn't answer right away. She set the thermos down on the counter, carefull
 
 "The log doesn't show any of that," Vex said. "No contractor arrivals. No departures."
 
-"No," Fenn said. "It wouldn't. Contractor logistics run through a different system. It's a separate cost center." She smiled, a little crooked. "Don't ask me why. I've been asking for nine years."
+"No," Fenn said. "It wouldn't. Contractor logistics run through a different system. It's a separate cost center." She smiled, crooked. "Don't ask me why. I've been asking for nine years."
 
 It was a good answer. It was the kind of answer Sam had heard a thousand times from a thousand site offices: *that's a different system, that's a different budget, that's someone else's desk.* It was usually true. That was what made it such a good answer.
 

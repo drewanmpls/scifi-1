@@ -52,7 +52,7 @@ Varga's room was the same. So was Lund's.
 
 "I'll show you when we reach a terminal. The last log entries describe a climber accident twenty-three days ago."
 
-Sam looked at the empty hook on Lund's wall. It was a cheap stick-on hook, the kind you bought in a ten-pack. It had been put up a little crooked.
+Sam looked at the empty hook on Lund's wall. It was a cheap stick-on hook, the kind you bought in a ten-pack. It had been put up crooked.
 
 "Okay," he said. "Let's find a terminal."
 
@@ -99,7 +99,7 @@ There were reasons that could be true. Shelters got built to a standard size. Co
 
 They didn't get to the terminal. On the way, Sam passed a hatch labeled *STORAGE 4*, and stopped again.
 
-The label was new. That was what caught him. It was a stenciled label, black on yellow, the standard type, and the paint was crisp at the edges in a way that stenciled paint only stayed for a few months. Behind it, the hatch had been repainted too. The new paint was a shade off from the rest of the corridor, a little too bright.
+The label was new. That was what caught him. It was a stenciled label, black on yellow, the standard type, and the paint was crisp at the edges in a way that stenciled paint only stayed for a few months. Behind it, the hatch had been repainted too. The new paint was a shade off from the rest of the corridor, too bright.
 
 He put his face close to the hatch and turned his head to catch the light sideways. Under the fresh paint, he could make out the faint raised ghost of an older label. Letters. A short word, maybe five characters. He couldn't read it.
 

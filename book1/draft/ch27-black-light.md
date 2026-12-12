@@ -38,7 +38,7 @@ Brannock, in the coolant tank. The level step at two-fourteen in the morning fif
 
 Teddy's flag on the skip. The smelter's old witness, calling the registry.
 
-Nobody in the room moved. The light-lag counter ticked. Every fifty seconds Vane's face would shift a little as the last thing Sam had said arrived on Persephone.
+Nobody in the room moved. The light-lag counter ticked. Every fifty seconds Vane's face would shift as the last thing Sam had said arrived on Persephone.
 
 "So that's the crew," Sam said. "That's what happened to them. Now the other thing. Who was aboard."
 
@@ -148,7 +148,7 @@ All the fingers. Both palms. A bright, sharp fluorescent green, soaked into the 
 
 In the green, on the left glove's palm, there was a dark patch. It didn't glow. It was a blot of black inside the green, an irregular smear the size of a coin.
 
-"Blood doesn't fluoresce," Sam said. "It absorbs. Under a black light, it looks like a hole." He held the glove a little closer to the lamp. "Vex swabbed it an hour ago. It's Dale Brannock's."
+"Blood doesn't fluoresce," Sam said. "It absorbs. Under a black light, it looks like a hole." He held the glove closer to the lamp. "Vex swabbed it an hour ago. It's Dale Brannock's."
 
 Nobody said anything. In the dark, someone at the back of the room let out a long, shaky sound and stopped.
 

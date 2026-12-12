@@ -68,7 +68,7 @@ Beside the lock, at waist height, was the cutter's external service panel, where
 
 Propellant: ninety-one percent.
 
-He looked at the number for a while.
+He read the number again.
 
 The off-corridor leg from the Tartarus mouth to the Hook was about three hundred kilometers a second, if you flew it straight, at a third of a g, in twenty-eight hours. He'd done this math yesterday, on his back in the bottom of Rook's tug, while Rook leaned in the hatch and asked him questions. Rook had used a fifth of his tanks, and Rook had cheated: he'd swung in deep around the dwarf and braked off its gravity to save fuel. *Twenty-eight hours, at a third of a g,* Fenn had said, in the galley, the first day. *I'm too old for it.*
 
@@ -82,9 +82,9 @@ He'd known what he was looking at. He'd looked right at it. He'd thought, *she m
 
 Then the Crow's Nest.
 
-She'd asked for it by name. *Is the Crow's Nest still pressurized?* Standing in the galley on her first afternoon aboard, rolling her neck, tired from her cutter. Sam had said *sure* and walked her up there. He'd been pleased with himself, a little, for having found the name scratched on the hatch the night before.
+She'd asked for it by name. *Is the Crow's Nest still pressurized?* Standing in the galley on her first afternoon aboard, rolling her neck, tired from her cutter. Sam had said *sure* and walked her up there. He'd been pleased with himself for having found the name scratched on the hatch the night before.
 
-The name wasn't in the log. He'd checked it that first night, with the light still in his hand. Vex had searched for it at his request: every log, every work order, every company newsletter about softball. Every report Brannock had sent to head office in two hundred days. It wasn't anywhere. It was scratched into the paint of a hatch, and somebody had tried to sand it off. You'd only know it if you'd been in the ring with the people who used it.
+The name wasn't in the log. He'd checked it that first night, with the light still in his hand. Vex had searched for it at his request: every log, every work order, every company newsletter about softball. Every report Brannock had sent to head office in two hundred days. Nowhere. The only place it existed was scratched into the paint of a hatch, and somebody had tried to sand it off. You'd only know it if you'd been in the ring with the people who used it.
 
 He stayed there, hanging on to the hull beside the lock, for a long time. His suit's cooling loop gurgled. Through his visor, past the curve of the cutter's flank, Anvil turned below, dull and enormous, and the tether ran down into it, glinting where the floods caught it, all the way to the bottom.
 

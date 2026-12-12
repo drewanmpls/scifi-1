@@ -130,7 +130,7 @@ Rook looked from the shell to Vex and back again. "What did it say?"
 
 "It's difficult to translate," Vex said. "Literally, something like: 'The record waits upon the breath. No seal is set against the living.'" It paused. "It's older than the Assessorate. It's the reason the Assessorate was founded. Its first ruling."
 
-Sam looked at Vex for a while. Then he picked up his wrench and turned back to the cabinet.
+Sam looked at Vex. Then he picked up his wrench and turned back to the cabinet.
 
 "Thank you," he said, without turning around.
 

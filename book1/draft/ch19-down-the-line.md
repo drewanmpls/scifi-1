@@ -112,7 +112,7 @@ The coffee machine ticked.
 
 "I know," Vex said. "Thank you. I'd still like to go."
 
-Sam looked at it for a long time. Then he got up and went to the sink and ran the tap for a while, for no reason, and turned it off.
+Sam looked at it. Then he got up and went to the sink and ran the tap for a while, for no reason, and turned it off.
 
 "Okay," he said.
 
@@ -126,7 +126,7 @@ Sam stood at the front of the room by the wall screen and told them the plan. Th
 
 He watched Fenn while he talked.
 
-She listened with her head a little tilted, the way she'd listened to everything. When he got to the climber she nodded. When he finished she set her mug down.
+She listened with her head tilted, the way she'd listened to everything. When he got to the climber she nodded. When he finished she set her mug down.
 
 "That's brave," she said, to Vex. Then, to Sam: "What can I do? I can help load the skip. I've done cargo work."
 

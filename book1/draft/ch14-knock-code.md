@@ -76,7 +76,7 @@ Vex's optics went wide and white all at once.
 
 "Run it," Sam said. "Against the code. Short gap's a knock. Three-minute gap's the break between signs. Eight minutes is a word."
 
-"They'd have had to slow it down," Vex said. It was already working. Its voice had gone a little faster than usual. "To the skip's cycle. Like knocking on a large hull. I said that. On the way here. I said the beats would blur together on a big structure unless you slowed down."
+"They'd have had to slow it down," Vex said. It was already working. Its voice had gone faster than usual. "To the skip's cycle. Like knocking on a large hull. I said that. On the way here. I said the beats would blur together on a big structure unless you slowed down."
 
 "Run it."
 
@@ -134,7 +134,7 @@ Vex had the drill head's drawings up. "Life support switches to local fuel cells
 
 "Model it."
 
-Vex was quiet for a little longer than usual. When it spoke, its voice was level.
+Vex was quiet for longer than usual. When it spoke, its voice was level.
 
 "I don't have good figures for the insulation. I'm working from the shelter's design spec, which is probably optimistic. But if the habitat circuit went down twenty-three days ago, the interior temperature has been climbing ever since. It's probably above forty degrees now. Humid, because they're sweating, and the dehumidifiers are on the same circuit as the heat pumps." A pause. "At forty, people can live for some time, if they have water and rest. Above forty-five, with high humidity, the body can't cool itself. Heatstroke. The young, the old, anyone injured or sick, will go first."
 

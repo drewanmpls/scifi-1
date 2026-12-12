@@ -120,7 +120,7 @@ He told them about the breaker, and the key that didn't belong to anybody aboard
 
 Rook looked at the picture and swore under his breath, long and steady.
 
-Fenn sat at the end of the table with her hands around her mug. She looked at the wreck for a long time.
+Fenn sat at the end of the table with her hands around her mug. She looked at the wreck. She set her mug down.
 
 "I don't understand," she said. "Why would Dale do that?"
 

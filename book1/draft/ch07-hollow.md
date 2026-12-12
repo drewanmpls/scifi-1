@@ -118,7 +118,7 @@ It lay about a kilometer from the dome, spread out across the iron in a long, sc
 
 Behind him, a chair creaked.
 
-He turned. Fenn had stood up. She had one hand over her mouth. Her eyes were on the screen, wide, and for a second Sam watched her stand there, swaying a little in the near-zero g, with the back of her hand pressed to her lips.
+He turned. Fenn had stood up. She had one hand over her mouth. Her eyes were on the screen, wide, and for a second Sam watched her stand there, swaying in the near-zero g, with the back of her hand pressed to her lips.
 
 "I'm sorry," she said. "Excuse me."
 

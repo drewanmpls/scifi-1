@@ -46,7 +46,7 @@ Fifty seconds.
 
 "I know."
 
-Fifty seconds. Vane looked at the camera for a long time.
+Fifty seconds. Vane looked at the camera and didn't blink.
 
 "Then do it right," Vane said.
 
@@ -186,6 +186,6 @@ Rook hadn't said anything. He'd been standing at the end of the counter the whol
 
 Vex was looking at him too.
 
-Sam realized, slowly, that everyone in the room had worked it out at the same time. Brannock had died fifteen days ago, after the station went quiet. Somebody had killed him and put him in the tank and gone on using his password for three more days. Somebody had been aboard. Nobody had seen a ship come or go. And the only person in the room who had a ship, and who'd been here before OARF, and who'd already lied to Sam once, was standing at the end of the counter with his arms crossed.
+It took Sam a second to see that everyone in the room had worked it out at the same time. Brannock had died fifteen days ago, after the station went quiet. Somebody had killed him and put him in the tank and gone on using his password for three more days. Somebody had been aboard. Nobody had seen a ship come or go. And the only person in the room who had a ship, and who'd been here before OARF, and who'd already lied to Sam once, was standing at the end of the counter with his arms crossed.
 
 Rook lifted his head and saw them all looking at him.

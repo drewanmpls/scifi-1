@@ -40,7 +40,7 @@ The first thing that counted on its own was the toilet.
 
 The Hook had four vacuum toilets in the ring, in a row of stalls off the corridor near the bunk rooms. They were the standard type, the same model Sam had inspected in a hundred stations: a seat, a bowl, a flap valve, and behind the wall, a vacuum pump that pulled everything away to the water reclamation plant with a noise like a jet engine clearing its throat. The pumps wore out. They had to be swapped every few thousand hours. So every pump had a counter.
 
-It wasn't a digital counter. It was a little mechanical register on the side of the pump housing, five white digits on black wheels, that clicked over every time the pump cycled. It didn't talk to the station network. It didn't talk to anything. Its only job was to tell a maintenance tech when the pump was due.
+It was a mechanical register on the side of the pump housing, five white digits on black wheels, that clicked over every time the pump cycled. It didn't talk to the station network. It didn't talk to anything. Its only job was to tell a maintenance tech when the pump was due.
 
 Sam pulled the access panel on the first stall and put his light on it.
 

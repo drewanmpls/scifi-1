@@ -20,7 +20,7 @@ Had run. The tether was slack now. It hung through the climber's clamps in a loo
 
 The interlock light on the climber's side panel was red. *INCIDENT LOCKOUT. INSPECTOR CLEARANCE REQUIRED.* Below it, someone had stuck a small strip of masking tape and written on it in marker: *DO NOT USE, ASK DALE.*
 
-Vex looked at the tape for a while.
+Vex looked at the tape.
 
 Then it looked at the windows. Inside the climber, on the seats, were bags. Duffel bags and backpacks, a dozen of them, belted into the seats where people would have been. Someone had brought a bag for a storm drill and then taken the lift down to the shelter without it, because the lift was crowded and the drill would only last a night or two.
 
@@ -144,7 +144,7 @@ At five kilometers and nine hundred and forty meters, the rail ended at a set of
 
 Vex let go of the last tooth and dropped onto the landing. It landed lightly, in the low gravity, and the platform rang under its feet.
 
-It hauled up the string of crates and set them beside the door. It brushed the dust from its hands. Its left hand was trembling, a little more than before. Its left optic had a dark speckle across it. The roll of thermal tape that Sam had fastened to its chest plate was still there, still wrapped twice around in a strip of its own tape. Vex checked it, out of habit it had learned from Sam, the way Sam checked hatch seals with his thumbnail.
+It hauled up the string of crates and set them beside the door. It brushed the dust from its hands. Its left hand was trembling worse than before. Its left optic had a dark speckle across it. The roll of thermal tape that Sam had fastened to its chest plate was still there, still wrapped twice around in a strip of its own tape. Vex checked it, out of habit it had learned from Sam, the way Sam checked hatch seals with his thumbnail.
 
 The pressure door had a small window in it, at head height, fogged from inside. Vex couldn't see through it. It could hear, muffled by the steel: a fan, laboring. A cough. A voice, low, saying something that wasn't words.
 
