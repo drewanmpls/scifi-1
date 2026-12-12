@@ -68,7 +68,7 @@ Sam looked at the bag. He looked at Vex. Its left optic strip had a dark smudge 
 
 "You used some," Sam said.
 
-"I splinted Oskar's wrist," Vex said. "I hope that's acceptable."
+"I splinted Oskar's wrist," Vex said. "I hope that is acceptable."
 
 "Yeah," Sam said. "Yeah. That's what it's for."
 
@@ -94,11 +94,53 @@ Sam listened to it on the intercom for a while. Then he turned the volume up.
 
 "Don't know."
 
-"It's objectively bad."
+"It is objectively bad."
 
 "Yeah."
 
-"I'd like to learn it," Vex said.
+"I would like to learn it," Vex said.
+
+---
+
+Forty minutes out, Sam put the Bucket on autopilot and went aft to look at the hold.
+
+The heat met him at the hatch. The hold's thermometer said thirty-three degrees. It smelled like twenty people who'd been in a hot box for three weeks and then in suits for two hours, plus the rubber of the suits, plus something sharp and medical from Kemal's rescue bag. The singing had stopped. Most of them were asleep, or doing the thing people did in transit where their eyes were shut and they weren't asleep. Heads on shoulders. A man with his helmet in his lap like a bowl of soup.
+
+Kemal was awake in his bag, looking at the ceiling through the window. Divya sat beside him with two fingers on the bag's pressure gauge. She gave Sam a thumbs up without looking at him.
+
+Teddy Varga was by the hatch, with her back against the wall and her cracked slate held flat on her knees in both hands. She looked up when he stopped beside her.
+
+"Can I ask you something," she said.
+
+"Sure."
+
+"How'd you find us?" She said it like it was a technical question. Her voice was wrecked from the heat. "I mean. What tipped it. Was it the skips?"
+
+"The skips told me you were alive. They didn't bring me out here." He crouched so he wasn't standing over her. "We were fixing a relay buoy four corridors away. A Concordat registry filing came in. Something had raised a flag in a field on an old assay module, under the smelter's housing. Nobody at Meridian-Kask knew the module was there. The Concordat did."
+
+Teddy looked at him for a second.
+
+"It tripped," she said.
+
+"It tripped."
+
+"I didn't know if it would. I found the field in a maintenance menu Dale never used. It was in Hollow-script. I don't read Hollow-script. I matched the shapes to a reference table I found in the smelter manual, the leasing appendix, the part nobody reads, and I set it to what I thought said *anomalous*, and I hoped it didn't say *self-destruct*." She laughed, and the laugh turned into a cough. "Then nothing happened. Thirteen days of nothing. I figured it said *self-destruct* and the self-destruct was broken too."
+
+"It said anomalous," Sam said. "Vex checked."
+
+"Huh."
+
+She looked down at the slate in her lap. Its screen was dark. The battery had died sometime after that. She held it anyway.
+
+"Okay," she said. "Okay." She leaned her head back against the wall and closed her eyes. "Wake me up when we get there."
+
+He went back to the cockpit. Vex looked at him as he strapped in.
+
+"She asked if the flag worked," Sam said.
+
+Vex's optic strips brightened at the edges.
+
+"It worked," it said.
 
 ---
 
