@@ -43,3 +43,7 @@ The outline uses **A**. B and C are sketched so you can compare.
 ## Drafting notes (Ch 27-28)
 - Ch 28's punchline needs the hub breaker cabinets to be leased Concordat hardware. Planted in Ch 13 (Hollow-script strip on the two oldest cabinets); Ch 15's pry-bar scene pays it off (Vex apologizes to the cabinet). The tether itself is Meridian-Kask property, not legacy.
 - Ch 28 introduces Gil Tannahill (Meridian-Kask Repatriation and Workforce Services) and Kask Reach (company processing facility). Vex uses Title 9 s.40, the clause Fenn threatened Sam with in Ch 18, to put the 20 into OARF custody. Vane eats the custodial cost and petitions to bill Meridian-Kask.
+
+## Drafting notes (Ch 29)
+- Series seeds planted in the coda: Pell's catalog line ("Not ours. Addressed elsewhere. Do not open."), the band spacing as a chirp (each gap 3 parts in 10,000 shorter than the last, ~2 million years if laid down at ordinary cooling rates), Vex's unread core self-check, and the ingot's mass ticking from 654.31 to 654.32 kg.
+- Physics flag: if the ingot's mass is rising, where is it coming from? Book 2/4 needs an answer (accretion of the dark-matter tide? a clock?). Don't let it stay a spooky tick.
