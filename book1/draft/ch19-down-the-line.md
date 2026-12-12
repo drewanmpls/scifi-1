@@ -106,7 +106,7 @@ Vex was quiet for a moment. Its optics were a narrow, even amber.
 
 The coffee machine ticked.
 
-"There's no other way," Vex said. "I've looked. You've looked. A human can't ride the skip. The Bucket can land, but it can't get into the shaft, and it can't throw a breaker from outside the dome. Rook's tug is the same. We could wait for the relief hauler, which is six days out. They don't have six days." It paused. "I'd like to go."
+"There's no other way," Vex said. "I've looked. You've looked. A human can't ride the skip. The Bucket can land, but it can't get into the shaft, and it can't throw a breaker from outside the dome. Rook's tug is the same. We could wait for the relief hauler, which is two days out. It can't land, and they don't have two days." It paused. "I'd like to go."
 
 "I don't want you to."
 

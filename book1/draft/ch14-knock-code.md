@@ -158,6 +158,52 @@ Sam turned off the water.
 
 ---
 
+Before he called anybody, he pulled up the corridor traffic board.
+
+It was a public feed, run by the Saarvan who kept the mouth, and it listed every registered hull within a week's travel of the Tartarus corridor, with its heading and its best time to the mouth. Sam had looked at it on the first day out of habit, the way he checked the exits in a bar. He looked at it now the way you looked at a fuel gauge on an empty road.
+
+Four hulls inside a week.
+
+*Proximate Cause*, OARF. Docked at Tartarus Deep.
+
+*Finder's Fee*, independent salvage. Docked at Tartarus Deep.
+
+*Amicable Terms*, Meridian-Kask. Docked at Tartarus Deep.
+
+*Kask Relief 9*, Meridian-Kask ore carrier, scheduled supply and crew rotation. Three days out.
+
+That was the list. Past a week, the board went to a gray line of Concordat freight that never came off the main corridors, and a Thrennic survey tender eleven days away that would ask permission before it did anything.
+
+"Three days," Sam said.
+
+"The relief carrier is a bulk hull," Vex said, from the hatch. "It can't land on Anvil. It wasn't built to enter the belt."
+
+"Rook's tug?"
+
+"Can enter the belt for a short time. It has no lander and no shielded volume. It could reach the surface. It couldn't bring anyone back alive."
+
+"The cutter?"
+
+"The same, and smaller."
+
+Sam looked at the first line on the list. *Proximate Cause.* Forty years old, refitted twice by people who'd never once asked him what he wanted. Thick hull. A lander's struts. And aft, a hold with lead in the walls and a placard by the hatch that he and Vex had laughed about on the corridor leg.
+
+"Vex," he said. "What's the placard say? On the hold."
+
+Vex didn't need to look.
+
+"'Rated for radioactive cargo or, in an emergency, a small number of persons for a period not to exceed six hours.'"
+
+"Define small."
+
+"The placard doesn't."
+
+Sam closed the board.
+
+"Okay," he said. "So it's us."
+
+---
+
 He called Vane from the Bucket's flight deck, sitting in the pilot's seat with the forward shutters open and Tartarus a black hole in the stars in front of him. It was two in the afternoon on Persephone. Vane was at the desk, eating nothing. When the call connected Vane looked up, saw Sam's face, and put down the slate in their hand.
 
 Sam had fifty seconds every time he talked, and fifty seconds every time he waited, so he said it all at once.
