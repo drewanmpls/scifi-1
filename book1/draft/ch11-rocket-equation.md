@@ -154,7 +154,7 @@ When Rook came back his face was set. He looked at Sam and didn't say anything.
 
 "I put them back."
 
-"I know. I'm gonna forget you ever took them."
+"I know. I filed it this morning. *Material temporarily relocated by a third party and voluntarily returned in full.* Vex picked the adjectives."
 
 Rook stood there. Then he nodded once, short, and looked at the floor.
 
