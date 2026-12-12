@@ -134,7 +134,7 @@ Rook drank some coffee. "Depends which way the rock's pulling."
 
 "Galley," Sam said. "Ten o'clock. I'll tell everybody at once."
 
-Rook looked at the graph for a while. He'd stopped drinking the coffee. Then he pushed off the panel and went out, and Sam heard him in the hub a minute later, on a channel to his tug, asking his autopilot for something in a low voice.
+Rook looked at the graph for a while. He'd stopped drinking the coffee. Then he pushed off the panel and went out, and Sam heard him in the hub a minute later, on a channel to his tug, asking the tug's computer, in a low voice, for every frame its cameras had taken on the way past Anvil.
 
 ---
 
