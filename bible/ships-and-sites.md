@@ -63,6 +63,7 @@ Owned by **Meridian-Kask Extractive**. Licensed as an automated platform with th
 
 ### Platform layout
 - **Hub:** docking (three ports: Port 1, Port 2, and the far port on the opposite side of the hub), tether clamp room, switchgear for the tether power line, reactor.
+- **Cargo cradle** under the smelter hall: where robotic supply drones berth and ingot shipments go out. Not a hub port, so supply drops never touch the hub clamp counters (Ch 18).
 - **Habitat ring:** spins for about 0.4 g. Galley, bunks, med bay, observation blister the crew called "the Crow's Nest" (name scratched on the hatch, partly sanded off).
 - **Smelter hall:** ore skips dump into an induction smelter. The smelter is **leased legacy Concordat hardware** with Hollow-script stamped on its housing and a sealed assay module that reports anomalous assays straight to the Concordat registry. Meridian-Kask didn't know the beacon was there.
 - **Ingot vault:** 500 kg ingots in racks. The smelter has a hardware counter for ingots poured.

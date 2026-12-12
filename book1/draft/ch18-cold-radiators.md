@@ -24,6 +24,23 @@ It was a long way around in a suit. The hub's curve kept the cutter out of sight
 
 He clipped his tether to a hardpoint on the hub and pushed off toward the cutter's mast.
 
+"Sam." Vex, on the suit channel, from the Bucket's flight deck. "I'd like to note something before you touch her hull."
+
+"Go ahead."
+
+"A vessel docked at a site under provisional Assessorate seal is part of the site for inspection purposes. Title 9, Section 12. You may conduct an external visual inspection without the owner's consent." A pause. "You may not open any panel, hatch, or access cover. You may not take samples. You may photograph."
+
+"What about reading a gauge that's already on the outside?"
+
+"Reading is visual."
+
+"Wiping frost off a window so I can read it?"
+
+Vex considered this for longer than it needed to.
+
+"I'll log it as cleaning," it said.
+
+
 Her comms dish was bigger than Rook's. A meter and a half across, a shallow bowl of gray composite on a gimbal, angled out toward the corridor mouth. Sam caught a strut and pulled himself around to face it, and put his helmet light on it at a low raking angle, the way he had on Rook's.
 
 The bowl lit up like the surface of the moon.
@@ -64,7 +81,11 @@ Vex was quiet for a second. "Two days at the Hook wouldn't max a standard badge.
 
 "Looking at a boat."
 
-Beside the lock, at waist height, was the cutter's external service panel, where a refueling crew would hook up at a depot. It had a small screen behind a flip-up cover, and the screen showed the ship's tank state, because a fueling crew needed to know how much to pump. Sam flipped the cover up.
+Beside the lock, at waist height, was the cutter's external service panel, where a refueling crew would hook up at a depot. It had a small screen behind a flip-up cover, and the screen showed the ship's tank state, because a fueling crew needed to know how much to pump. The cover was clear plastic, scratched and fogged with frost.
+
+"That's an access cover," Vex said in his ear.
+
+"It's a window with a hinge." Sam wiped the frost off it with his thumb, and didn't lift it, and put his helmet light on the screen underneath.
 
 Propellant: ninety-one percent.
 
