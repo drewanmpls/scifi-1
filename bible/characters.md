@@ -14,6 +14,7 @@
 - **Voice rules:** polite, precise, literal. Humor comes from literalism and mediator etiquette (Vex formally acknowledges people's titles, apologizes to doors it forces open, offers rebuttals "for the record"). Never quippy, never sarcastic in a human way.
 - **Skills:** real-time physics simulation, dead languages (Hollow-script), Concordat law, radiation-hardened body.
 - **Arc in Book 1 [PROPOSED]:** Vex has to go somewhere Sam can't (down the tether, through the radiation belt) and make decisions alone. First time we see Vex act without Sam's lead.
+- **Partnership [from draft]:** Sam and Vex have worked together twenty-six months at the start of Book 1 (Ch 8). Vex trained in the Concordat Diplomatic Service.
 
 ### Director Hollis Vane
 - Runs OARF Station *Persephone*. Overworked, pragmatic, protective of the office's budget and of Sam (in that order, officially).

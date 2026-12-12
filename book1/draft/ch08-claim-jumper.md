@@ -136,6 +136,54 @@ They walked it out together, back through the tug's lock, through the hub, and d
 
 ---
 
+Vex was waiting for him in the Bucket's galley with the six ingots' serial numbers on a slate and its hands folded on the table.
+
+"They're back," Sam said. "All six. In their cradles."
+
+"I watched on the hall camera." Vex turned the slate a few degrees so it sat square with the table edge. "You haven't filed."
+
+"I said I'd think about it."
+
+"You did say that." Vex paused. "I would like to mention, so that it is on the record between us, the regulations you are currently thinking about."
+
+Sam got a mug down. "Go ahead."
+
+"Office Field Manual, section eleven, paragraph four. An officer who becomes aware of an unlawful removal of material from an assessment site shall report it within one standard day. Concordat Salvage Convention, Article Six, which forbids removal of property from a site under a registry filing. And the Meridian-Kask operating lease, which is not binding on the Office but which Mr. Abernathy has certainly violated, and which I mention for completeness." It unfolded its hands and folded them the other way. "That is all of them. I checked twice."
+
+"How long do I have? On the one-day thing."
+
+"Nineteen hours and twelve minutes."
+
+"Then I'm still within the regs."
+
+"You are," Vex said. "For nineteen hours and eleven minutes."
+
+Sam poured coffee. It came out at the temperature it always came out at. He drank it anyway and sat down across from Vex.
+
+"He's got a kid," he said.
+
+"Pip. Eleven. Starting at a new school in the spring. A good one, which is not cheap." Vex's optics narrowed. "I heard. The tug's galley has poor sound insulation."
+
+"So you know why he did it."
+
+"I know why he says he did it. I would also like to note that he did it before he had any reason to think anyone would come." Vex was quiet for a moment. "Both things can be true. My training at the Diplomatic Service was mostly about cases where both things were true."
+
+"What did they teach you to do about it?"
+
+"To write both things down. And then to wait and see which one the other party chose to act on." Vex picked up its slate. "He gave the ingots back. That is an act."
+
+"So you think I shouldn't file."
+
+"I think you should file within nineteen hours and nine minutes," Vex said. "What you put in the filing is a separate question. The manual does not specify the adjectives."
+
+Sam looked at it over the mug.
+
+"You've been hanging around me too long," he said.
+
+"I have been hanging around you for twenty-six months," Vex said. "I have logged it. I will let you know when it becomes too long."
+
+---
+
 Fenn's manifests came through at ten.
 
 She sent them to Sam's slate with a short note: *Here's what I could pull. I'm sorry it isn't more. M.* He opened them in the galley with a mug of coffee he didn't want.
