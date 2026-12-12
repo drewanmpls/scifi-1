@@ -36,6 +36,7 @@ Fair-play check: every fact Sam uses in the Ch 27 reveal must appear on the page
 | C28 | Mass excess comes in bands | Ch 17 | | Ch 29 | Series thread: it's a signal |
 | C30 | Docking clamp cycle counters: Sam checks Ports One and Two (Ch 11) but not the far port; the far port shows three extra cycles (D-26 dock, D-12 undock, D+1 dock) | Ch 11 | | Ch 18 | Fenn's ship docked here before |
 | C31 | Habitat breaker opened D-23 04:51 under an admin key ID not registered to anyone aboard | Ch 13 | Ch 15 | Ch 27 | The key is in Fenn's possession (found on her cutter) |
+| C32 | Fenn says she hired Brannock; Teddy says Kostas Abara did (they played cards) | Ch 6 (claim) | | Ch 17 | Fenn's backstory is invented |
 | C29 | Pell: Anvil was catalogued long ago | Ch 7 | Ch 16 | Ch 29 | Series thread: the Concordat knew |
 
 ## Red herrings
