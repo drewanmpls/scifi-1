@@ -94,6 +94,26 @@ He looked at the name for a few seconds. His thumb hovered over it.
 
 Then he swiped the queue closed and put both hands back on the controls.
 
+At two hundred kilometers the patter on the dosimeter readout had turned into a hiss, and he made himself do the dose math out loud, because the cabin was too quiet and because numbers said out loud were harder to fudge.
+
+"Hull rate, four hundred millisieverts an hour," he said. "Outside. Cabin's taking about one percent of that. Four an hour." He looked at the clock. "Been in the belt forty minutes. Call it three. Three millisieverts." He'd taken more than that from a bad week of dockyard X-ray inspections.
+
+The cabin wasn't the problem. Outside was the problem.
+
+The dockyard rule, the one he'd taught a hundred apprentices with a printout taped to a locker door, was fifty a year for work and two hundred fifty, once, for saving a life. You signed a form for the two-fifty. You signed it before, not after. Somebody senior countersigned it, so nobody could say later that you'd been talked into it.
+
+There was nobody senior aboard. He pulled the form up on the console anyway, the Office's version, *Voluntary Emergency Exposure Authorization*, and filled it in. Name. Date. Purpose: *recovery of 21 persons, 1 OARF field partner*. Dose ceiling: two hundred fifty. Countersignature: he left it blank. The form wouldn't submit with it blank. He looked at it, and then he typed *VEX-7 (in absentia)* into the box, and it went.
+
+On the surface, under the open sky, Anvil's iron would block half the flux from below. Call it two hundred an hour in a suit, if the suit's own shielding did anything at all, and the suit's shielding did not do much. Two hundred fifty, less what the cabin was costing him, less what the climb back out would cost him with twenty people in the hold. That left him a bit over an hour of outside time. Total. For the whole job.
+
+He wrote *70 MIN OUTSIDE* on a sticky note and stuck it to the console next to the other one, the one with the distance back to the Hook.
+
+Then he looked at the two notes side by side, and peeled off the first one, and wrote under it, smaller: *NOT AT ONCE*. He stuck it back.
+
+"Two hundred meters," he said to the empty cabin. "I can walk two hundred meters in seventy minutes. I can walk it a lot of times."
+
+The dosimeter hissed.
+
 ---
 
 From three hundred kilometers up, Anvil looked like a foundry floor. From fifty, it looked like a foundry floor somebody had dropped a lot of rope on.
@@ -121,3 +141,11 @@ The hull dosimeters ticked on, a steady patter. The console's display said *ALT 
 His hand had gone tight on the stick. He made it loosen.
 
 Then the landing struts touched iron, one, two, three, four, a soft chunk he felt through the seat, and the Bucket settled on the shelf, swayed once on its struts, and stopped.
+
+He sat there for ten seconds with his hands off the controls.
+
+Then he unstrapped and pulled up the shore-power reel status on the engineering panel. The Bucket carried two hundred fifty meters of heavy cable on a drum by the aft lock, for plugging into stations whose own collars were dead. He'd parked two hundred meters from the dome. If the dome's panel was where the drawings put it, by the lift head, thirty meters in from the airlock, the cable would reach with twenty to spare.
+
+If the drawings were wrong, he'd find out with his arms full of cable and the dosimeter ticking.
+
+He looked out the forward window at the loop of tether lying across the far edge of the shelf, gray on gray, perfectly still. Then he went aft to get his suit.
