@@ -4,7 +4,7 @@ A four-book science fiction mystery series. Sam Kowalski and Vex-7 work for the 
 
 ## Status
 
-**Phase 1:** worldbuilding, ship design, and the Book 1 outline. Nothing here is locked until Andrew approves it. Open decisions live in `book1/open-questions.md`.
+**Phase 2 (provisional):** Book 1 is fully drafted, 29 chapters, about 64,700 words, in `book1/draft/`. The draft uses the recommended options (core solution A, close third on Sam) until Andrew decides. Open decisions live in `book1/open-questions.md`; editorial notes for the second pass are in `book1/revision-notes.md`.
 
 ## Files
 
@@ -17,6 +17,9 @@ A four-book science fiction mystery series. Sam Kowalski and Vex-7 work for the 
 | `book1/clue-tracker.md` | Every clue and red herring: where it is planted, where it pays off |
 | `book1/outline.md` | Chapter-by-chapter outline, 29 chapters in three acts |
 | `book1/open-questions.md` | Decisions for Andrew, plus physics and continuity flags |
+| `book1/beats-act1.md`, `beats-act2.md`, `beats-act3.md` | Scene-level beat sheets (newer than the outline) |
+| `book1/draft/` | First draft, one file per chapter |
+| `book1/revision-notes.md` | What to fix or expand in the second pass |
 
 ## House style (summary)
 

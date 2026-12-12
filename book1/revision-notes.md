@@ -1,0 +1,44 @@
+# Book 1: first-draft revision notes
+
+Written Dec 12, after the full first draft (29 chapters, about 64,700 words) was finished. These are my notes as developmental editor, for Andrew to react to before a second pass.
+
+## What the draft assumes (provisional)
+
+- **Mystery core: A, "The Basement."** Crew of 22 hidden in the drill-head storm shelter, Fenn erased them and killed Brannock, Teddy tripped the assay hardware. If Andrew picks B (Smelter) or C (Walkout), Chapters 17 to 27 need rebuilding; Chapters 1 to 16 survive mostly intact.
+- **POV: close third on Sam, with Vex POV in Ch 22 and Ch 24.** Switching to first person is mechanical work across Sam's chapters but changes no plot.
+- **Vane has no pronouns on the page yet.** The bible doesn't give any, so the draft says "Vane" and "the Director." Pick one and I'll do a pass.
+
+## Length
+
+64,700 words against a genre target of 85,000 to 95,000. Chapters average 2,200; the beat sheets aimed at 2,800 to 3,200. Best places to add, in order:
+
+1. **Act 2 middle (Ch 12 to 14).** The station feels underpopulated by live suspects here. A second Fenn scene of her being helpful, and a Pell scene alone with Sam, would make the Ch 18 turn land harder.
+2. **Ch 23 (Belt Crossing), 1,400 words.** Shortest chapter, and it's the big set-piece descent. Room for the dose-rate math in Sam's head and one near-miss with a falling tether segment.
+3. **Ch 26 (Six Hours).** The two lift trips are summarized. One trip shown in full, in the cage, would pay off Oskar and Kemal.
+4. **Rook's home life.** Ike and Pip appear in two calls. One more beat after Ch 21 would make his salvage-claim joke in Ch 28 hit.
+
+## Fair-play audit
+
+- Every clue in `clue-tracker.md` is planted before the Ch 27 reveal. Added in this pass: **C33**, Fenn's square-cleated boots (Ch 6) and the matching cleat print in the dye trail (Ch 9), so the boots in Ch 27 aren't a surprise prop.
+- The gloves in Ch 27 come from Fenn's EVA locker on her cutter. The reader sees Sam inside the cutter in Ch 18 but not the locker. Consider a one-line glimpse there (a locker Fenn steps in front of).
+- Red herrings: Rook (cleared Ch 11, rocket equation) and Pell (Concordat cover-up, partly true) both work. The weakest is R-series "the crew walked out," which nobody voices strongly. Give it to Vane in Ch 10 as the company's preferred story.
+
+## Physics and continuity
+
+- Fixed in drafting (logged in `open-questions.md`): tether release onto the reserve drum, Vex's timing on the climb, ingot size, light lag, clamp counters, the breaker cabinets as leased Concordat hardware (planted Ch 13 for the Ch 28 punchline).
+- **Open:** the ingot's mass ticks from 654.31 to 654.32 kg in the last line. That's a promise to the reader. Book 2 or 4 needs a mechanism (accreting from a dark-matter tide fits the Book 4 premise).
+- **Open:** Vex survives an ore skip through the belt in Ch 20 to 22. The damage (left optic, hand tremor) is consistent through Ch 29, but the dose numbers are never stated. Worth one line from Vex in Ch 22.
+- **Open:** the Saarvan transit log arrives in Ch 28 "through Pell" because Saarvan answer the Assessorate at once. That's a new fact about Saarvan-Thrennic relations; add to `bible/world.md` if Andrew likes it.
+
+## Prose
+
+- Every chapter passes the banned-word lint. Remaining flags are false positives (*accordance*, *guidance*) or in-world quotes.
+- A tic pass cut most hedging "a little," four "not X, but Y" lines, and about ten "looked at it for a long time" beats. A few long stares are left where the scene is built around them (June in Ch 26, Fenn's boots in Ch 27, the tomato in Ch 29).
+- Silences ("Nobody said anything," "didn't say anything") show up about twenty-five times. They're doing work in the reveal and the rescue, but a second pass should vary them with physical business.
+- Vex's voice holds up: literal, formal, its humor comes from etiquette and regulations. Watch for Vex getting too warm in Ch 28 and 29; that's earned, but Book 2 should start it a notch cooler.
+
+## Things I'd like Andrew's take on
+
+1. Core solution and POV (the two open cards).
+2. Vane's pronouns.
+3. Whether the ending's tone is right: Ch 28 is the comic release (Tannahill, Rook's framed denial, the pry bar), Ch 29 is quiet with a hook. Another option is to end Book 1 on Ch 28's "Gently" and move the coda to open Book 2.

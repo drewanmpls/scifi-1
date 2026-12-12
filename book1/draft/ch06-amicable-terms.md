@@ -38,7 +38,7 @@ Rook made a sound into his mug. "That's a nice boat," he said, after a moment.
 
 Marisol Fenn came through the hatch with a thermos under one arm and a soft leather case under the other, and the first thing she did was look around the hub, slowly, the way people look at a room where someone has died.
 
-She was in her fifties. Not tall. Dark hair going gray in a streak at one temple, pulled back in a plain knot. She wore a company jacket over a gray shipsuit, the jacket open, the shipsuit creased like she'd slept in it. She had laugh lines around her eyes and a tiredness under them that looked earned. She caught a rail with one hand and stopped herself without fuss. She'd spent a lot of time in zero g.
+She was in her fifties. Not tall. Dark hair going gray in a streak at one temple, pulled back in a plain knot. She wore a company jacket over a gray shipsuit, the jacket open, the shipsuit creased like she'd slept in it. Black boots with a deep square-cleated sole, polished to a shine, the kind mining companies issued to people who visited mines. She had laugh lines around her eyes and a tiredness under them that looked earned. She caught a rail with one hand and stopped herself without fuss. She'd spent a lot of time in zero g.
 
 Her eyes came around to Sam and stopped.
 

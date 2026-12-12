@@ -37,6 +37,7 @@ Fair-play check: every fact Sam uses in the Ch 27 reveal must appear on the page
 | C30 | Docking clamp cycle counters: Sam checks Ports One and Two (Ch 11) but not the far port; the far port counter reads 3: commissioning, D-26 (unlogged), D+1 | Ch 11 | | Ch 18 | Fenn's ship docked here before |
 | C31 | Habitat breaker opened D-23 04:51 under an admin key ID not registered to anyone aboard | Ch 13 | Ch 15 | Ch 27 | The key is in Fenn's possession (found on her cutter) |
 | C32 | Fenn says she hired Brannock; Teddy says Kostas Abara did (they played cards) | Ch 6 (claim) | | Ch 17 | Fenn's backstory is invented |
+| C33 | Square-cleated boot print in the dye trail at the reservoir hatch; Fenn wears square-cleated company boots; crew boots have chevron treads (slag, Ch 10) | Ch 6, Ch 9 | | Ch 27 | The killer wore visitor boots |
 | C29 | Pell: Anvil was catalogued long ago | Ch 7 | Ch 16 | Ch 29 | Series thread: the Concordat knew |
 
 ## Red herrings
