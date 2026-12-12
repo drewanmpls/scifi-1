@@ -118,7 +118,7 @@ He could stop the snap.
 
 He went up through the collar.
 
-The clamp room was on the hub's lower deck. Above it, through an armored hatch in the ceiling, the tether ran on up into the bottom of the smelter hall: the skip dock, where the skips came up the line and locked in and dumped. The tether's last few meters ran on up past the clamp and through the dock, as the final stretch of track for the skips, and ended in a guide frame under the hall's ceiling. The guide frame held nothing. The clamp was the only thing holding the tether to the station.
+The clamp room was on the hub's lower deck. Above it, through an armored hatch in the ceiling, the tether ran on up into the bottom of the smelter hall: the skip dock, where the skips came up the line and locked in and dumped. Above the dock, the line ran on up into the reserve drum: a steel spool the size of a house, bolted under the hall's ceiling, with forty kilometers of spare tether wound on it from when the line was first lowered to Anvil. Every tether rig kept a reserve like that, for repairs and for trimming the station's height. Day to day, the clamp held the line and the drum sat there. The release sequence opened both. Clamp jaws, drum brake, all at once, so the whole tether could run free off the station and go.
 
 And the skip cradle, at the bottom of the smelter hall, was full of empty skips waiting their turn to go down.
 
@@ -130,7 +130,7 @@ Open steel frames. Two big clamping wheels each. The wheels were designed to gri
 
 He hit the cradle panel's manual dispatch, and the panel asked him for a skip, and he gave it the first one. It asked for a destination. He gave it *TETHER, HOLD*.
 
-The cradle's arm swung the first skip off the rail and onto the tether, a meter below the guide frame, and its wheels closed on the gray ribbon with a heavy *chunk* he felt through the deck. Its brake lights went red.
+The cradle's arm swung the first skip off the rail and onto the tether, a couple of meters below the drum, and its wheels closed on the gray ribbon with a heavy *chunk* he felt through the deck. Its brake lights went red.
 
 "Rook!" he said. "I need you in the smelter hall!"
 
@@ -146,7 +146,7 @@ The third one jammed. The cradle arm swung it out and stopped halfway, the skip 
 
 The fourth one went on clean.
 
-Four skips, stacked on the tether one above the next, a meter apart, between the guide frame and the collar where the line went down into the clamp room. Wheels clamped. Brakes on. He went to the panel and set every one of them to hold against load, maximum brake, motors locked.
+Four skips, stacked on the tether one above the next, a meter apart, between the drum and the collar where the line went down into the clamp room. Wheels clamped. Brakes on. He went to the panel and set every one of them to hold against load, maximum brake, motors locked.
 
 Then he stood back and looked at it.
 
@@ -154,7 +154,7 @@ The clamp held seventeen hundred kilometers of tether to the station. Four skip 
 
 But they could make it go slow.
 
-If the clamp let go with nothing else holding the line, the tether would snap away all at once, the way a cable did when it parted. The recoil would run down it. But if the tether had to drag its upper end out through four sets of braked wheels on the way, it couldn't snap. It would slide. The brakes would bleed off the stored energy as heat, a little at a time, and the line would run out through them like rope through a gloved hand. No recoil. No whip. The tether would still fall. But it would come down slow, and the bottom of it would settle onto Anvil like a laid-down rope, and maybe, maybe, it wouldn't bury the dome.
+If the clamp and the drum let go with nothing else holding the line, the forty kilometers on the drum would spin off in seconds and the tether would snap away all at once, the way a cable did when it parted. The recoil would run down it. But if every meter of that reserve had to drag through four sets of braked wheels on its way off the drum, it couldn't snap. It would slide. Forty kilometers of it, paying out slow, letting the tension bleed off as the line went slack. The brakes would bleed off the stored energy as heat, a little at a time, and the line would run out through them like rope through a gloved hand. No recoil. No whip. The tether would still fall. But it would come down slow, and the bottom of it would settle onto Anvil like a laid-down rope, and maybe, maybe, it wouldn't bury the dome.
 
 And maybe the skip on the line with Vex in it would ride it down instead of being thrown.
 

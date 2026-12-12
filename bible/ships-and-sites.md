@@ -58,6 +58,7 @@ Owned by **Meridian-Kask Extractive**. Licensed as an automated platform with th
 - **Tension sensors** at the top clamp log tension continuously. (Plot-critical: a parked climber at the base shows up as extra tension.)
 - **Passenger climber:** shielded, seats 12, ~120 km/h, about 15 hours end to end. Two trips to move 21 people.
 - **Ore skips:** unshielded open frames that carry ore up and ride back down empty. Run on a cycle set by the drill automation. Lethal for a human to ride through the belt. Survivable for Vex.
+- **Reserve drum:** a house-sized spool under the smelter hall ceiling holding ~40 km of spare tether from deployment, used for repairs and height trim. The emergency release opens the clamp **and** the drum brake together so the whole line can run free.
 - **Top clamp:** four pyrotechnic jaws for emergency release. Ten-minute arming sequence (safety rule: nobody gets to cut a 1,700 km tether by accident). Sam knows this sequence by heart from dockyard tether rigs.
 
 ### Platform layout
