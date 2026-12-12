@@ -44,7 +44,55 @@ Sam thought about it. He didn't have a good answer. He had a man in a glycol tan
 
 ---
 
-He didn't go back to bed. He made coffee in the Bucket's galley, the lukewarm kind, and drank it standing up. Then he went back into the Hook and down the spine corridor to the smelter hall, because if he was going to be awake, he might as well be awake somewhere useful.
+He didn't go back to bed. He made coffee in the Bucket's galley, the lukewarm kind, and drank it standing up. Then he went back into the Hook, because if he was going to be awake, he might as well be awake somewhere useful.
+
+The hub was lit for night, a few blue floor strips and the green glow of the docking panels. Somebody was at the far port window.
+
+Fenn. She had a blanket around her shoulders, a gray company one, and a mug held against her chest, and she was hanging in the zero g by one hand from a rail with her knees drawn up, looking out at the long pale hull of her cutter in the dock floodlights. She turned her head when he came through the hatch. She didn't look surprised.
+
+"You too," she said.
+
+"Me too."
+
+"I can't sleep on ships. I never could. Twenty years, I've slept on more ships than beds, and I still lie there listening to the pumps." She lifted the mug an inch. "There's tea in the galley. Real tea. I brought it."
+
+"I'm good."
+
+He pulled himself to the window a meter from her. The cutter's flank filled most of it. Past the cutter's nose was a wedge of black, and in the black, nothing, which was Tartarus.
+
+"You were in the switchgear room today," she said.
+
+"For a while."
+
+"Find anything?"
+
+"Some breakers."
+
+She smiled into the mug. "I'm not trying to get anything out of you, Mr. Kowalski. I'm trying to have a conversation at two in the morning." She was quiet. Then: "Dale used to call me at two in the morning. When the drill went into new rock. He'd send me the assay numbers, and then he'd call, and we'd look at them together. He'd say, Mari, this one's going to make us all rich, and I'd say, Dale, that's what you said about the last one." She looked down. "He was a nice man. He wasn't a careful one."
+
+Sam said nothing. Outside, a floodlight on the dock arm blinked twice and steadied.
+
+"Can I ask you something?" she said. "About the ingots."
+
+"You can ask."
+
+"Vex said six fifty-four. For a five-hundred-kilo bar." She turned the mug around in her hands. "I read the Concordat bulletins, the public ones, like everybody in this business. Every few years somebody digs into something old, and the instruments go wrong around it, and people go wrong around it, and afterward the Concordat seals the site and nobody ever says what happened. I'm not a superstitious person. But I keep thinking about those twenty people, and what they were pulling out of the ground, and I wonder if it matters what we put in the report. If maybe what happened here was something none of us has the words for."
+
+"People don't disappear because of rocks," Sam said.
+
+"No?"
+
+"Not in my experience. People disappear because of other people."
+
+She looked at him for a moment over the rim of the mug. Then she nodded, as if he'd said something sad and true.
+
+"I hope you're right," she said. "I'd rather it was people. People, you can find." She pushed off the rail and caught the hatch frame to the spine corridor, graceful, the blanket trailing. "If you want the head office side of anything, logs, contracts, you send it to me. They'll answer me faster than they'll answer the Office. That's not a boast. It's how it works."
+
+"I'll keep it in mind."
+
+"Get some sleep, Mr. Kowalski."
+
+She went. He listened to her bump her way down the spine toward the galley. Then he went the other way, down to the smelter hall.
 
 Vex was already there. It stood a few meters from the smelter in the heat haze with a slate in one hand, and every time a skip came up through the armored collar at the far end of the hall and locked into the dock with a ringing *clank*, its thumb touched the slate.
 

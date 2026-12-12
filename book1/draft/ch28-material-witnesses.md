@@ -60,7 +60,7 @@ Tannahill looked at the slate. "Material witnesses to what?"
 
 "How long?" Tannahill said. "Until the Assessorate rules."
 
-"I do not know. No anomaly ruling in the Assessorate's public record has taken less than four years. The median is nineteen." Vex took its slate back. "I would not hurry them. It is considered rude."
+"I do not know. Ms. Fenn told Mr. Kowalski the median was eleven years. She was rounding down. No anomaly ruling in the Assessorate's public record has taken less than four years, and the median is nineteen." Vex took its slate back. "I would not hurry them. It is considered rude."
 
 Tannahill stood there with his folder open. One of the security people coughed.
 

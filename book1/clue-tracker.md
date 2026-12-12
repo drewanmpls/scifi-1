@@ -38,6 +38,7 @@ Fair-play check: every fact Sam uses in the Ch 27 reveal must appear on the page
 | C31 | Habitat breaker opened D-23 04:51 under an admin key ID not registered to anyone aboard | Ch 13 | Ch 15 | Ch 27 | The key is in Fenn's possession (found on her cutter) |
 | C32 | Fenn says she hired Brannock; Teddy says Kostas Abara did (they played cards) | Ch 6 (claim) | | Ch 17 | Fenn's backstory is invented |
 | C33 | Square-cleated boot print in the dye trail at the reservoir hatch; Fenn wears square-cleated company boots; crew boots have chevron treads (slag, Ch 10) | Ch 6, Ch 9 | | Ch 27 | The killer wore visitor boots |
+| C34 | EVA locker by the cutter's inner hatch, open on a spare suit and a rolled blue towel; Fenn bumps it shut | Ch 18 | | Ch 27 | Where the gloves were hidden |
 | C29 | Pell: Anvil was catalogued long ago | Ch 7 | Ch 16 | Ch 29 | Series thread: the Concordat knew |
 
 ## Red herrings

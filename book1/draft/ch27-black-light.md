@@ -128,7 +128,7 @@ Rook brought it from the counter. A bigger evidence bag, folded over. He laid it
 
 A pair of work gloves. Heavy gray synthetic, with grip pads on the palms and fingers, the kind every EVA locker in human space kept a few pairs of. They'd been washed. They looked clean.
 
-"From the EVA locker on her cutter," Sam said. "Behind the spare suit. Rolled up inside a towel."
+"From the EVA locker on her cutter," Sam said. "Behind the spare suit. Rolled up inside a blue towel."
 
 He turned to Vex. Vex handed him the UV lamp from the forensics kit, the one with the grip worn smooth.
 

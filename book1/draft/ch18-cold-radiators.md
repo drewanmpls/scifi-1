@@ -102,7 +102,7 @@ She'd changed. A clean company shipsuit, dark gray, the jacket zipped to the col
 
 Sam took his helmet off. He set it on the lock bench. He didn't say anything.
 
-She looked at him for a moment. Then she stepped back to let him through.
+She looked at him for a moment. Then she stepped back to let him through. Her hip bumped the EVA locker beside the inner hatch, and its door, which had been standing open a hand's width on a spare suit and a rolled blue towel, clicked shut.
 
 He didn't move.
 
