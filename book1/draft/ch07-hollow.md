@@ -146,13 +146,13 @@ The tension readout was on a panel by the door. It showed a live number and a sc
 
 He read it. Then he pulled up the history and scrolled back.
 
-The graph was mostly flat. It wobbled a little, up and down, with a slow rhythm that matched the skips: a skip at the bottom added a few tonnes of load, a skip at the top took it off. That was normal. He scrolled back two hundred days and it was the same the whole way, a fuzzy flat line with a sawtooth on it.
+The graph was a fuzzy line with a sawtooth on it. The teeth were the skips: a loaded skip climbing the line added load, an empty one going down took some off. That was normal. Every few weeks there was a bigger, slower hump where the passenger climber made a run down to the drill head and back. That was normal too.
 
-Except that the whole line sat higher than it should.
+He scrolled forward to twenty-four days ago and stopped.
 
-He did the math on his slate. He knew what an idle drill head and an anchor should put on a tether this length, in this gravity. He'd done this exact calculation for tethers at Tharsis a hundred times. The number on the panel was more than that. Not a lot more. A couple of tonnes' worth.
+Two humps, a few hours apart. The climber going down the line, its weight moving onto Anvil's side of the balance. The first hump came back down partway, the way it would if the climber returned. The second one didn't come back at all. After it, the whole line sat higher than it had for the two hundred days before. It had stayed there ever since.
 
-He scrolled forward to twenty-four days ago. There was a bump there. Two of them, close together, a few hours apart: the tension dropped as something heavy left the top of the tether, then crept back up as it went down the line, then sat there. Then dropped again. Then crept back up again. The second time, it stayed up.
+He did the math on his slate. He knew what an idle drill head and an anchor should put on a tether this length, in this gravity. He'd done this exact calculation for tethers at Tharsis a hundred times. The number on the panel was more than that. A couple of tonnes' worth.
 
 He frowned at it.
 
