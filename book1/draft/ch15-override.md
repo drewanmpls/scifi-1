@@ -108,6 +108,46 @@ Sam looked at her. She looked back, steady, with her chin up.
 
 ---
 
+He spent the first hour of the two in the Bucket's hold with a tape measure.
+
+It didn't need measuring. The dimensions were on the hull drawings, and he'd known them for years. Four meters by three, two-ten floor to ceiling, tie-down rails every half meter. He measured it anyway, wall to wall, with the tape's hook caught on a rail and the case in his fist, because his hands wanted something to do and the tape gave them a job.
+
+Twelve square meters. Nine, with the hot crate strapped down in the corner under its yellow trefoils. A seated adult with knees up, shoulder to shoulder, took about half a square meter. Call it more in a suit. Call it more if somebody was on a stretcher.
+
+He wrote *20?* in grease pencil on the bulkhead beside the placard, under the words *a small number of persons*, and looked at it.
+
+"You're defacing the ship," Vex said, from the hatch.
+
+"It's grease pencil."
+
+"I'll log it as a temporary marking." It came in past the hot crate and stood in the middle of the hold with its hands at its sides and turned, slowly, all the way around, the way it did when it was building a model of a space. "You think the override will fail."
+
+"I think I don't want to find out I needed a plan at the moment I need it."
+
+"That's reasonable." Vex finished its turn. "Without the crate, the hold can take twenty if no one needs to lie flat. Nineteen with a stretcher. The heat load will be the limit before the air is."
+
+"I know."
+
+"You already knew."
+
+"I knew. I wanted to hear you say it." Sam let the tape run back into its case with a snap. "Option two."
+
+"The skip."
+
+"You were thinking about it upstairs."
+
+"I was noting it," Vex said. "Mediators are trained to list every option at the table, including the ones the parties won't like. I listed it. I didn't volunteer for it. Those are different acts."
+
+"Are you going to?"
+
+"I would like to see the override code first." Vex looked at the grease-pencil number on the bulkhead. "And I would like you to stop measuring things that you already know the size of. It makes me think you are worried."
+
+"I'm worried."
+
+"Yes," Vex said. "I know. I wanted to hear you say it."
+
+---
+
 It took two hours and ten minutes.
 
 They spent it doing what they could. Vex worked out how much line power the shelter would need for the heat pumps and how fast the shelter would cool once they came back on. Sam went over the switchgear with a flashlight, cabinet by cabinet, reading every label. Rook sat in the galley and made coffee for everybody and didn't drink any of it. Fenn sat at the end of the long table with her slate, on and off the corporate relay, talking low and fast, sometimes angry. Twice Sam heard her say *I don't care whose desk it's on.* Once he heard her say *there are people in that hole, Gerald.*
