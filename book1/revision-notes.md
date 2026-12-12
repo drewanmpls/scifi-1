@@ -19,9 +19,9 @@ Written Dec 12, after the full first draft (29 chapters, about 64,700 words) was
 
 ## Fair-play audit
 
-- Every clue in `clue-tracker.md` is planted before the Ch 27 reveal. Added in this pass: **C33**, Fenn's square-cleated boots (Ch 6) and the matching cleat print in the dye trail (Ch 9), so the boots in Ch 27 aren't a surprise prop.
+- Per `clue-tracker.md`, every clue is planted before the Ch 27 reveal (I checked the tracker's chapter columns, not a fresh read of every chapter). Added in this pass: **C33**, Fenn's square-cleated boots (Ch 6) and the matching cleat print in the dye trail (Ch 9), so the boots in Ch 27 aren't a surprise prop.
 - The gloves in Ch 27 come from Fenn's EVA locker on her cutter. The reader sees Sam inside the cutter in Ch 18 but not the locker. Consider a one-line glimpse there (a locker Fenn steps in front of).
-- Red herrings: Rook (cleared Ch 11, rocket equation) and Pell (Concordat cover-up, partly true) both work. The weakest is R-series "the crew walked out," which nobody voices strongly. Give it to Vane in Ch 10 as the company's preferred story.
+- Red herrings: R2 Rook (cleared Ch 11, rocket equation), R3 Brannock fled (dead in the tank by Ch 9) and R5 the Concordat cover-up (partly true) all work. R3 clears fastest, one chapter after it's raised; it could run two or three chapters longer if Sam finds the body later. R1 (Precursor event erased the crew) is cleared for Sam in Ch 5, which is early; consider letting Fenn keep pushing it through Ch 12 so it has someone arguing for it.
 
 ## Physics and continuity
 
