@@ -39,3 +39,7 @@ The outline uses **A**. B and C are sketched so you can compare.
 - Docking: Rook's tug at Port 1, the Bucket at Port 2, Fenn's cutter at the **far port** (also where she docked covertly on D-26). Keep consistent in Ch 3, 6, 11, 18, 20, 21.
 - Vex's radiation damage from Ch 22 should carry into Book 2.
 - The ingot that leaves with Sam in Ch 29 is technically Concordat evidence. Pell knows. Pell says nothing. (Book 2 or 4 hook.)
+
+## Drafting notes (Ch 27-28)
+- Ch 28's punchline needs the hub breaker cabinets to be leased Concordat hardware. Planted in Ch 13 (Hollow-script strip on the two oldest cabinets); Ch 15's pry-bar scene pays it off (Vex apologizes to the cabinet). The tether itself is Meridian-Kask property, not legacy.
+- Ch 28 introduces Gil Tannahill (Meridian-Kask Repatriation and Workforce Services) and Kask Reach (company processing facility). Vex uses Title 9 s.40, the clause Fenn threatened Sam with in Ch 18, to put the 20 into OARF custody. Vane eats the custodial cost and petitions to bill Meridian-Kask.
