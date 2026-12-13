@@ -138,7 +138,7 @@ Sam took the automation off it. He put his hand on the lever.
 
 "Then I'll leave good gaps."
 
-He had to keep it short. Every letter cost skips, and he only had the queue the ore line gave him, one empty every few minutes. He worked it out on the back of his hand under the tension number, in pen, with Vex checking.
+He had to keep it short. Every letter cost skips, and he only had the queue the ore line gave him, one empty every minute or two. He worked it out on the back of his hand under the tension number, in pen, with Vex checking.
 
 *HEARD. COMING.*
 
