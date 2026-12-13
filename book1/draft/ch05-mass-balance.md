@@ -46,21 +46,21 @@ Sam pulled the access panel on the first stall and put his light on it.
 
 "Read that for me."
 
-Vex leaned in. "Four, one, two, eight, seven. Forty-one thousand, two hundred and eighty-seven cycles."
+Vex leaned in. "Forty-one thousand cycles."
 
 "Pump install date's on the tag."
 
-"Two hundred and one days ago."
+"The week the station opened."
 
-"Do the math."
+"So?"
 
-Vex's optics flickered. "Approximately two hundred and five cycles per day. On this unit alone."
+Vex's optics flickered. "About two hundred flushes a day. On this unit alone."
 
-Sam pulled the other three panels. The numbers were close to the first: thirty-eight thousand, forty-four thousand, thirty-nine thousand.
+Sam pulled the other three panels. All four counters were in the same neighborhood.
 
-"Average person uses the head six to eight times a day," he said. "Three people, that's twenty-some flushes a day across all four. These are doing two hundred apiece."
+"Three people don't flush two hundred times a day," he said. "Not even on ration packs. Not across all four stalls put together."
 
-"Eight hundred daily cycles across four units," Vex said. "At seven uses per person per day, that suggests a population of a little over a hundred."
+"If I take the four units together," Vex said, "and assume an ordinary person, it suggests over a hundred people."
 
 "No. People hit the button twice. And they flush for stuff that isn't them, cleaning, dumping coffee. Call it a factor of four." Sam put the panel back on. "Twenty-five, thirty people. Ballpark."
 
@@ -86,7 +86,7 @@ Vex checked. "The log says forty days."
 
 "How much more?"
 
-"I'd need to weigh it. Hand me a sample bag." He scraped out a few more chips, bagged them, and handed the bag to Vex. "Do the shake table on that later. Mass of scale, divided by mineral content per liter, divided by liters per person per day. It'll give you a number."
+"I'd need to weigh it. Hand me a sample bag." He scraped out a few more chips, bagged them, and handed the bag to Vex. "Do the shake table on that later. Weigh it, work out how much water it took to leave that much crust, and how much water a person goes through in a day. It'll give you a number."
 
 "It'll give me a broad number."
 
@@ -98,15 +98,15 @@ The third thing that counted was the handholds.
 
 On the ring, at point four g, people walked, but they also grabbed. Every hatch had a grab bar beside it. Every ladder had them at the top and bottom. People grabbed them going through hatches, grabbed them when the ring wobbled, grabbed them out of habit. And where people grabbed, they left marks: a polished patch where skin oil wore down the matte finish, and below it, on the wall, a smudge where a boot toe or a knee had scuffed past.
 
-Sam took a tape measure off his belt and started at the hatch by the galley. He measured to the center of the polished patch on the grab bar. A hundred and sixty-two centimeters off the deck. Then he found another, fainter patch on the same bar, higher up. A hundred and eighty-four. Then a third, low, at a hundred and fifty.
+Sam took a tape measure off his belt and started at the hatch by the galley. He measured to the center of the polished patch on the grab bar. About level with his own chin. Then he found another, fainter patch on the same bar, up where he'd have to reach for it. Then a third, low, where a short person's hand would land.
 
-He went to the next hatch. Polished patches at a hundred and seventy, a hundred and fifty-five, a hundred and ninety-five.
+He went to the next hatch. Three more patches, none of them at the heights of the first three.
 
-He kept going. Vex followed him and recorded the numbers. After twenty minutes they had forty-one measurements from fourteen hatches.
+He kept going. Vex followed him and wrote it all down. After twenty minutes they had forty-one marks from fourteen hatches.
 
 "Heights?" Sam asked.
 
-"Brannock's license lists him at one hundred and seventy-eight centimeters," Vex said. "Varga, one hundred and sixty. Lund, one hundred and eighty-five."
+"The license gives their heights," Vex said. "Varga is short. Brannock is about your size. Lund is tall."
 
 "So you'd see grabs at three heights. A bit of scatter around each."
 
@@ -116,7 +116,7 @@ He kept going. Vex followed him and recorded the numbers. After twenty minutes t
 
 Vex was quiet for a few seconds. It had laid the numbers out in its head, Sam knew, in a cloud of points, and was looking for the clusters.
 
-"I can't resolve clusters," it said. "The distribution is continuous from one hundred and forty-eight to one hundred and ninety-seven centimeters. It's consistent with a large population of varied heights."
+"I can't find any groups," it said. "The marks run from someone shorter than Varga to someone a head taller than Lund, with no gaps. It looks like a lot of people of a lot of sizes."
 
 "How large?"
 
