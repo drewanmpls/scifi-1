@@ -100,7 +100,21 @@ Sam looked at Brannock's hands. They were big hands, rough, with a wedding band 
 
 "Both are consistent with the evidence."
 
-Sam stood looking at the wedding band for a while. Then he pulled the sheet up.
+Sam stood looking at the wedding band for a while. Then he went through the pockets, because somebody had to, and it was better done by somebody who'd write down every item.
+
+Breast pocket of the coverall: a stylus with the end chewed flat. A foil sheet of antacids, four gone. Thigh pocket: nothing. The other thigh pocket: a brass peg, a little tapered pin as long as a fingernail, the kind that went in a cribbage board.
+
+Inside the coverall, against his chest, in a sealed plastic sleeve that had kept the coolant out, a photograph. A real one, printed on paper, folded once. A woman with gray curls and a sunburned nose, laughing at whoever held the camera, and two boys of fifteen or sixteen in front of her, squinting, on a strip of white sand under the curved glass of a habitat dome. Someone had written on the back in blue ink: *Ruth, Ben, Tomas. Halley Dome beach. Come home sometime.*
+
+Sam read it. He folded it back along its crease and put it back in its sleeve and bagged the sleeve.
+
+"The peg," Vex said. "From the deck in the galley drawer."
+
+"Yeah." Sam held the evidence bag up to the light. The brass was worn bright on one side, from a thumb. "He carried his own peg."
+
+"Is that common?"
+
+"It is if you're winning," Sam said, and pulled the sheet up.
 
 ---
 
