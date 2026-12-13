@@ -4,6 +4,38 @@ They did it in the galley, because everything on the Hook got said in the galley
 
 It took most of a day to get ready. The crew needed water and food and sleep, and showers, God, showers: Teddy stood under the ring's hot water for forty minutes, and nobody begrudged her a second of it. Kemal was in the med bay on a drip, awake and complaining. Paavo was in the morgue drawer beside Dale Brannock, and Sam had stood in front of the two drawers for a while, after, not doing anything.
 
+Mags Tiwari found him in the corridor outside the med bay at ten in the morning, in borrowed coveralls with the sleeves rolled four times, her hair still wet, a bandage across two fingers from the ladder-way.
+
+"Got a minute?"
+
+"Sure."
+
+She didn't take the minute right away. She stood there looking at the morgue drawers through the med bay's window, and then at him.
+
+"You're going to write a report," she said.
+
+"That's the job."
+
+"About the ore." She folded her arms. "I read Title 9 when I was organizing. Before. I read the whole thing, the parts about anomalous material, because I wanted to know what we were getting into if we reported it. You know what it says about people who handled the stuff without declaring it."
+
+"I know what it says."
+
+"Then you know what happens to us the minute you write the word." Her voice stayed level. It was a shift lead's voice, used to being heard over a drill. "Nineteen of us aren't on any paper. Half of them came out here because they couldn't go anywhere else. Some of them owe the contractor more than they'll earn in ten years. For them, Concordat custody for a decade is a different hole." She stopped. "I'm not asking you to lie. I wanted to say it to your face before you write anything. That's all."
+
+Sam thought about Fenn in her airlock, with her mug, saying the same thing. *They won't thank you.* He thought about how much it had sounded like the truth, coming from her, and how much worse it sounded coming from someone it was true for.
+
+"I don't have an answer yet," he said.
+
+"Okay."
+
+"I'm not going to write anything until I do."
+
+Mags looked at him for a second. Then she nodded, once, the way she'd nod to a crew at the start of a shift, and went back up the corridor toward the galley.
+
+Sam stood there a while. Then he went to find Vex, who was in the Bucket's forensics bay with its left hand in a vise, letting the tremor settle, and reading Title 9.
+
+"Section forty," Vex said, before he'd said anything. "I'm working on it."
+
 At noon, under Pell's custody order, they searched the cutter.
 
 Pell read the order aloud in the hub first, all of it, in the lattice's lagging voice, with Fenn floating by the far port's inner hatch and listening with her hands folded and her face composed. When Pell finished, she nodded.
