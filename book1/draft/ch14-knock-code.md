@@ -116,6 +116,40 @@ Vex checked something. "The skips were uneven on the first day. When we docked. 
 
 "So have I," Vex said. "I logged it as variable automated timing."
 
+Sam took his hand off his mouth.
+
+"The cradle," he said. "Down in the smelter hall. Where the empties wait to go back down."
+
+"Yes?"
+
+"Is that automatic, or can you hold them?"
+
+Vex was already pulling up the station drawings. "There's a manual release. For maintenance. Each skip waits in the cradle until the release opens, and then it drops onto the line." It looked up. "They can't see the skips arrive. The gantry is at the surface."
+
+"Teddy said they feel them. Through the rock." Sam was standing. He didn't remember standing. "The shaft's a steel tube six kilometers long. Every skip that lands on the gantry rings it. If they're down there sending, they're down there listening."
+
+---
+
+The cradle was cold and loud and smelled of ore dust. Three empty skips hung in the queue, clamped, waiting. The release lever was a long steel handle on a pivot, painted red, with a placard that said *MAINTENANCE ONLY / LOCK OUT BEFORE USE*.
+
+Sam took the automation off it. He put his hand on the lever.
+
+"Transit time to the bottom is fixed," Vex said beside him. "Every skip takes the same time to arrive. Whatever gaps you leave up here will arrive as the same gaps down there."
+
+"Then I'll leave good gaps."
+
+He had to keep it short. Every letter cost skips, and he only had the queue the ore line gave him, one empty every few minutes. He worked it out on the back of his hand under the tension number, in pen, with Vex checking.
+
+*HEARD. COMING.*
+
+It took him an hour and forty minutes to send it. Pull, and a skip dropped away down the collar, and the deck shook. Wait. Count. Pull. Wait longer, for a letter break. The cold came up through his boots. His arm ached from the lever. Vex stood beside him the whole time and said the counts out loud, so he didn't have to keep them in his head.
+
+When the last skip of the last letter was gone, he let go of the lever and stood there with his hand open.
+
+"Send it again," Vex said. "They may not have been listening the first time."
+
+He sent it again.
+
 ---
 
 They had to work out the clock. Sam made himself do it slowly and out loud, because if he did it fast he'd get it wrong.

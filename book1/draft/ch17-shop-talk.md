@@ -72,6 +72,12 @@ She was quiet for a long time. Sam could hear something in the background on her
 
 "Yeah."
 
+"And this morning they changed." Her voice did something. "We'd been sending for thirteen days. Taking turns at the panel. And this morning the skips coming down went wrong. Gaps where there shouldn't be gaps. Arno was on the panel and he started yelling, and Mags got him to shut up, and we all sat there in the dark with our hands on the floor." A long breath. "H, E, A, R, D. Then it went around again. Arno cried. Then he said it was the heat."
+
+"It was me," Sam said. "Sorry it was short. You get about one letter every ten minutes."
+
+Teddy laughed, or coughed. It was hard to tell on the line.
+
 "Mags figured it out first. Mags Tiwari. She runs the off-books shift. She's the one who'd been organizing us to report the Seam." A pause. "Do you know about the Seam?"
 
 "Some." Sam rubbed his eyes. "Mags. Locker thirty-one?"
