@@ -94,7 +94,7 @@ Sam looked at it.
 
 "No," Vex said. "The passenger climber is a pressurized, shielded cabin seating twelve. Its specifications are in the site file. Nothing in this debris field matches it."
 
-Sam stood up and went close to the wall and looked at the dump hinge. It was the same hinge he'd seen a hundred times in the smelter hall, every time a skip tipped and poured. He looked at the crumpled end. A skip dropped from four hundred kilometers would have hit Anvil at a few hundred meters a second, in that gravity. It would look like this.
+Sam stood up and went close to the wall and looked at the dump hinge. It was the same hinge he'd seen a hundred times in the smelter hall, every time a skip tipped and poured. He looked at the crumpled end. A skip dropped from that high would have hit Anvil about as fast as a rifle round, even in that gravity. It would look like this.
 
 "Somebody dropped an empty skip down the line," he said. "And let it hit. And called it a climber."
 
@@ -104,7 +104,7 @@ He went back to the clamp room after that. He didn't need to. He knew what it sa
 
 He'd thought about it the wrong way, the first time. He'd been looking for something that went down. He should have been looking for something that came off.
 
-If a climber had broken loose from the tether four hundred kilometers up, its mass would have come off the line. All at once. The tension at the top would have dropped, a sharp step down, as twelve tonnes of cabin let go and fell. It would have been the biggest single event in the whole two-hundred-day graph.
+If a climber had broken loose from the tether partway down, its weight would have come off the line. All at once. The tension at the top would have dropped, a sharp step down, as a cabin the size of a bus let go and fell. It would have been the biggest single event on the whole graph.
 
 It wasn't there.
 

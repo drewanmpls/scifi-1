@@ -30,7 +30,7 @@ Vex brought up the external camera and walked it across the other ship's hull. I
 
 Sam took the Bucket in on manual. The Hook's hub was a squat drum with three docking ports spaced around its waist, and the habitat ring turning slow and steady beyond it, and beyond that the long box of the smelter hall throwing off heat. He brought them into Port Two, felt the soft clunk of the capture latches through the deck, and waited while the collar sealed. The pressure light at the inner hatch went from red to amber to green.
 
-"Air's good on their side," Vex said. "Twenty-one percent oxygen, a hundred and one kilopascals. Temperature twenty degrees."
+"Air's good on their side," Vex said. "Normal pressure, normal oxygen. Room temperature."
 
 "Somebody's keeping house."
 
