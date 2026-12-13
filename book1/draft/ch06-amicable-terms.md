@@ -130,7 +130,47 @@ The screen went to the Office logo. Fenn let out a long breath and set her mug d
 
 ---
 
-He brought it up while Fenn was refilling her mug. He didn't plan to. He'd thought about keeping it to himself and letting her talk, to see what she said. But she'd been straight with them so far, as far as he could tell, and the thing had been sitting on his chest since last night.
+He called Vane back from the Bucket's flight deck ten minutes later, with the hatch shut.
+
+He didn't say anything when the link came up. He let Vane see where he was, and who wasn't with him, and waited.
+
+Fifty seconds.
+
+Vane looked at the screen for a while. Then Vane picked up a paper cup of something, looked into it, and put it down without drinking.
+
+"Don't," Vane said.
+
+"I haven't said anything."
+
+Fifty seconds.
+
+"You were going to say she's selling something." Vane leaned back. "Everybody who walks into a room offering to pay my overages is selling something. I've been doing this job for nine years. I know what the offer is. A quick finding and a check." Vane rubbed one eye. "You know what I've got on this desk?"
+
+"The hole."
+
+Fifty seconds.
+
+"The hole," Vane agreed. "Which has your name on about a third of it. Your thermal tape alone. Do you know what thermal tape costs, Sam? Per meter? I do now. I learned it for you." Vane picked up the cup again and this time drank from it and made a face. "I'm not telling you to take her offer."
+
+"You're not telling me not to."
+
+He watched it go out. He watched it land.
+
+"No," Vane said. "I'm not. Because if I tell you not to, and you find out it was a radiation storm and a climber accident after all, and you've spent three more weeks out there proving it, I'm the one who explains to the auditors why we turned down a company paying our costs. And if I tell you to take it, and it wasn't, then I'm something worse than broke." A pause. "So I'm telling you to find out. Fast. And then tell me which one I am."
+
+"Okay."
+
+Fifty seconds.
+
+"And Sam. Write down everything she says. In order. With times."
+
+"I always do."
+
+"I know," Vane said. "That's the only reason I can sleep."
+
+---
+
+Back in the galley, he brought it up while Fenn was refilling her mug. He didn't plan to. He'd thought about keeping it to himself and letting her talk, to see what she said. But she'd been straight with them so far, as far as he could tell, and the thing had been sitting on his chest since last night.
 
 "There were more than three people on this station," he said.
 
