@@ -60,6 +60,10 @@ Sam leaned on the doorframe. He'd never known Vex to leave anything unread. Vex 
 
 "I have scheduled it," Vex said. "I would like to read it on Persephone. With a technician present. Who has the correct tools."
 
+"And me."
+
+"You are on the form," Vex said. "I assumed."
+
 "Sure."
 
 "And possibly after a cup of coffee."
