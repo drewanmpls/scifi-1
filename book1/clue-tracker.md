@@ -39,6 +39,8 @@ Fair-play check: every fact Sam uses in the Ch 27 reveal must appear on the page
 | C32 | Fenn says she hired Brannock; Teddy says Kostas Abara did (they played cards). Planted Ch 4: correspondence cribbage score in the galley junk drawer, DALE vs KOSTAS | Ch 4, Ch 6 (claim) | | Ch 17 | Fenn's backstory is invented |
 | C33 | Square-cleated boot print in the dye trail at the reservoir hatch; Fenn wears square-cleated company boots; crew boots have chevron treads (slag, Ch 10) | Ch 6, Ch 9 | | Ch 27 | The killer wore visitor boots |
 | C34 | EVA locker by the cutter's inner hatch, open on a spare suit and a rolled blue towel; Fenn bumps it shut | Ch 18 | | Ch 27 | Where the gloves were hidden |
+| C35 | Tape in locker 31: 'MAGS. HANDS OFF MY SHAMPOO.' No Mags on the license; 22 quiet hinges | Ch 5 | | Ch 24 | A named off-books crew member |
+| C36 | Survey record (interludes): the watcher only answers a mark set at the face | Interludes 1-4 | | Ch 12 | The beacon was set from the bottom of the shaft by a person |
 | C29 | Pell: Anvil was catalogued long ago | Ch 7 | Ch 16 | Ch 29 | Series thread: the Concordat knew |
 
 ## Red herrings

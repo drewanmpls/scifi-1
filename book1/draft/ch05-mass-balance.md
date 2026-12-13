@@ -198,6 +198,36 @@ Sam nodded and let it sit there. Rook finished his cup and poured another. After
 
 ---
 
+While Vex ran its model, Sam went and looked at the lockers.
+
+The changing room was at the end of the ring, next to the suit room, where a crew going on shift would strip out of their station clothes and into coveralls. Forty lockers, floor to ceiling, in two banks facing each other across a bench. Steel doors, louvered at the top, with a hasp for a padlock. No padlocks. Every door shut.
+
+He opened the first one. Empty. The hinge swung smooth and quiet, and when he ran his thumb along the pin it came away clean and bright. He opened the second. The same. He went down the bank, opening and closing, listening.
+
+Some of them squealed.
+
+The ones that squealed had factory grease still packed around the pins, gray and stiff, untouched. The ones that didn't had been opened and shut twice a day for months, and the grease had long since worked out and been wiped off on somebody's sleeve.
+
+He counted. Twenty-two quiet. Eighteen squealing. He did it again from the other end and got the same numbers.
+
+The inside of every locker had been wiped down. Somebody had gone through them with a rag and solvent, and they smelled of it, a sharp citrus that caught in his throat. He got out his light anyway and put it in each one, low, the way he'd look for a crack in a weld.
+
+Locker thirty-one had a strip of tape on the inside of the door, up at the top, above the vent louvers, where a short person would never look and a tall one would only see it by bending. Gray duct tape, a hand's length, the edges curled. Somebody had peeled most of it off and missed this piece. On it, in black marker, in big square capitals:
+
+*MAGS. HANDS OFF MY SHAMPOO. I MEAN IT.*
+
+Sam read it twice.
+
+He took a picture of it. He took another, with a scale bar. Then he stood there in the citrus smell with the light in his hand, looking at the name.
+
+The license listed three people. Dale Brannock. Teodora Varga. Oskar Lund.
+
+Nobody named Mags.
+
+He shut the locker. It didn't squeal.
+
+---
+
 At eleven, Vex finished.
 
 It had weighed the scale chips on the shake table. It had cross-referenced the toilet counters, the grab-bar heights, the volume of air the ring's scrubbers had processed according to the hardware runtime meters on their fans, and a count of the lockers in the ring's changing room, forty of them, with the hinges on twenty-two worn bright and the hinges on the other eighteen still stiff with factory grease. It had built a model. It had run the model a few thousand times with different assumptions. It turned its slates face down on the table, which was another of Sam's habits it had picked up, and folded its hands.
