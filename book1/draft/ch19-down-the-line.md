@@ -152,6 +152,40 @@ Rook didn't ask why. He looked at Sam's face for a few seconds, and then he nodd
 
 ---
 
+Vex found him in the forensics bay an hour before the drop. It had a slate in its hand and it stood in the hatch for a moment without coming in, which it never did.
+
+"I'd like to ask you to do something," it said. "Administratively."
+
+"Okay."
+
+"My core isn't a Concordat part. You know that. It's a civilian core, patched, and the patch is the illegal part. When I come back," Vex said, and paused, and Sam heard it choose *when*, "Persephone's technicians will want to run a full diagnostic. If the belt has done damage to the core, the standard procedure for a frame like mine is to wipe the core and restore it from the last clean backup."
+
+"Your last backup is from before the Kessler Yard job."
+
+"Fourteen months ago. Yes." Vex held out the slate. "This is a form. It's an instruction to the Office, under the Synthetic Personnel Directive, that no restore be performed without my consent. If I can't give consent, it names a person who can."
+
+Sam took the slate. The form was filled out. At the bottom, in the box for the named person, it said *Samuel J. Kowalski*.
+
+"Vex."
+
+"I know it's unusual. The directive allows it. I checked." Its optic strips were a narrow, steady white. "If I come back wrong, I would prefer to be asked. Even if the one you're asking isn't quite me. You'll know better than a technician whether it's close enough."
+
+Sam read the form twice. He thought about saying several things. He didn't say any of them.
+
+"What if I get it wrong?"
+
+"Then you'll have gotten it wrong," Vex said. "I'd still rather it was you."
+
+He signed it. His signature looked like it always did, like a man trying to sign on a moving ship. Vex took the slate back and checked the signature against something in its own memory, the way it checked every signature, and filed it.
+
+"Thank you," it said. "I've also been reading the survey record. I'm on the third entry."
+
+"Good?"
+
+"It is a long account of a decision not to dig a hole," Vex said. "I'm finding it restful."
+
+---
+
 The skip cradle was at the bottom of the smelter hall, below the dump dock, where the empty skips waited in a short queue to be sent back down the tether. It was cold down there, cold and loud, with the tether running up through the armored collar in the deck beside it and the skips clanking in above.
 
 Vex had packed light. A cargo net strapped to the skip's frame held four crates. Chemical cooling packs, the kind that got cold when you cracked them. Spare fuel cells. The big med kit from the Bucket. A tool roll. And on top, a sealed bag with forty chocolate bars in it that Rook had produced from somewhere on his tug and handed over without a word.
