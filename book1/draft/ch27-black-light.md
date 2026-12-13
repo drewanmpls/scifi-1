@@ -4,6 +4,54 @@ They did it in the galley, because everything on the Hook got said in the galley
 
 It took most of a day to get ready. The crew needed water and food and sleep, and showers, God, showers: Teddy stood under the ring's hot water for forty minutes, and nobody begrudged her a second of it. Kemal was in the med bay on a drip, awake and complaining. Paavo was in the morgue drawer beside Dale Brannock, and Sam had stood in front of the two drawers for a while, after, not doing anything.
 
+At noon, under Pell's custody order, they searched the cutter.
+
+Pell read the order aloud in the hub first, all of it, in the lattice's lagging voice, with Fenn floating by the far port's inner hatch and listening with her hands folded and her face composed. When Pell finished, she nodded.
+
+"I'd like to watch," she said.
+
+"*You will remain here,*" Pell said. "*With me.*"
+
+She looked at the shell for a moment. Then she nodded again, and settled against the bulkhead, and didn't say anything else.
+
+Rook went in first, because he'd been in more ships than anyone, and he knew where people hid things. Vex went in second, straight to the flight deck, to the comms console, with a data cable in one hand and Pell's order on a slate in the other, and plugged itself into the cutter's records. Sam went last.
+
+*Amicable Terms* was a beautiful ship inside. That was the first thing he thought, and he didn't like thinking it. Pale wood veneer on the bulkheads, real or a good fake. Soft gray padding. A galley with a coffee machine better than the Hook's. A sleeping cabin with a bunk made up hospital-tight and nothing on any surface. It smelled of nothing at all. No coffee, no sweat, no ozone. The scrubbers on a ship this expensive took everything out of the air, including the evidence that anyone lived there.
+
+"Nobody lives like this," Rook said, from the galley, opening cabinets. "Nobody. Ike would have a stroke. There's not even a fork in the sink."
+
+"She's been here weeks."
+
+"Then she's a monster." Rook shut a cabinet. "Somebody who's been on a ship for weeks has a drawer. Everybody has a drawer."
+
+He found it twenty minutes later, on his back under the pilot's seat with a light in his teeth. A shallow locked drawer, flush with the seat frame, the kind you'd never see unless you'd crawled under a lot of seats. Rook took the light out of his mouth and asked Sam to hold it and got out a set of picks.
+
+"Don't," Sam said.
+
+"I'm not *stealing* it."
+
+"Pell's order says we can open. Vex. Is there a code?"
+
+Vex, without looking up from the comms console: "The ship's maintenance file lists the drawer's override. It's the hull number backward. People do that."
+
+The drawer slid open. Inside, on a bed of gray foam, sat a small black token on a lanyard, the size of a thumb. Rook didn't touch it. He looked at Sam, and Sam took a picture, and bagged it with tweezers, and wrote on the bag.
+
+Sam did the lock last.
+
+The cutter's inner airlock hatch had an EVA locker beside it, built into the bulkhead. He'd seen it two days ago, from the other side of the hatch, standing open a hand's width before Fenn's hip had bumped it shut. He opened it now. One spare suit, hanging. Helmet on the shelf. Boots below. He moved the suit on its rail.
+
+Behind it, pushed into the back corner, was a towel. Blue. Rolled tight.
+
+He unrolled it on the lock bench. Inside was a pair of work gloves, heavy gray synthetic, the ordinary kind. They were clean. They were damp. Somebody had washed them and rolled them in a towel to dry and then never come back for them.
+
+He sniffed them. Detergent, and under it, faint and sweetish, something he'd smelled for the first time at two in the morning in the thermal plant, with the reservoir hatch open and the fog rolling out across the deck.
+
+He bagged the gloves. He bagged the towel separately.
+
+When he came back out into the hub, Fenn looked at the bags in his hands. She looked at the one with the token in it. She looked at the one with the gloves. Her face didn't change at all. It stayed composed and patient and tired, the way it had been all along.
+
+Then she looked away, at the far port's inner hatch, and kept looking at it.
+
 By seven in the evening they were all there.
 
 The crew sat at the long tables in borrowed coveralls, scrubbed pink, hair wet, twenty of them, most of them holding coffee from the big machine with both hands like it might get away. Teddy at the end of the front table with her old cracked slate. Mags and June side by side. Oskar with his splinted wrist in a sling made of a dish towel. Rook leaned on the counter by the coffee machine with his arms folded. Pell's shell was parked against the back wall, its fluid swaying.
