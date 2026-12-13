@@ -34,6 +34,44 @@ At six: "Altitude five hundred and eighty. My left optic has more dead pixels. I
 
 "Rook is concerned."
 
+He ate a ration bar standing up, because Rook was concerned. It tasted like cardboard soaked in syrup. He ate another one.
+
+At half past seven he caught himself reading the same line of the jumper calculation for the fourth time, and keyed the channel.
+
+"Vex. You busy?"
+
+"I am sitting in an ore skip," Vex said. "I have been sitting in it for eleven hours. I am the opposite of busy."
+
+"Read me something."
+
+A pause, longer than the lag. "From the survey record?"
+
+"Whatever you're on."
+
+"I'm on the second entry." Another pause, while Vex found its place. Then its voice changed, the way it did when it read aloud, slower and more formal, a mediator reading a treaty into the record. "*We are four thousand and nine. We cut the core. The bodies of the southern wall did the cutting, because they have the finest manipulators and the steadiest fluid, and the rest of us watched through them.*"
+
+Sam sat down on the deck with his back against the brine tank. It was cool through his shirt.
+
+Vex read on. The core and the grain of the iron, and the lines across it, too thin to see except under low light. The southern wall that insisted on the low light for everything. The slices, weighed one by one. The argument between the walls, which Vex read in two different voices without seeming to notice it was doing it.
+
+"*When a thing grows shorter by the same fraction every time, someone is counting.*"
+
+Sam opened his eyes. He hadn't noticed closing them.
+
+"Read that again."
+
+Vex read it again.
+
+"Huh," Sam said.
+
+"Yes," said Vex. "That was my response also. I'll continue, if you like. There's a part near the end about a scratch on the hull."
+
+"Go on."
+
+Vex went on. Sam listened to the end of it, sitting on the cold deck in the loud room, with the tether humming in its collar beside him and his partner's voice coming up the line from thirteen hundred kilometers below, reading two-million-year-old field notes like a bedtime story.
+
+Then he got up and did the jumper calculation again. This time he got the same number twice.
+
 At nine: "Altitude two hundred and thirty. I can see the dome. And the debris field. It looks smaller from up here than it did on Doris's camera." A pause. "Teddy has asked me, through you, to hurry. I've explained that the skip has one speed."
 
 At ten-fifteen: "Altitude eighty-five. I can see the coolant radiators by the dome glowing. Forty-five minutes to arrival."
