@@ -74,7 +74,19 @@ She was quiet for a long time. Sam could hear something in the background on her
 
 "Mags figured it out first. Mags Tiwari. She runs the off-books shift. She's the one who'd been organizing us to report the Seam." A pause. "Do you know about the Seam?"
 
-"Some. Keep going."
+"Some." Sam rubbed his eyes. "Mags. Locker thirty-one?"
+
+Silence on the line. Then a noise he couldn't place at first. It took him a second to understand that Teddy was laughing, hoarse and wet, and trying not to.
+
+"Oh, God," she said. "The shampoo. She's going to die. Can I tell her? Please let me tell her."
+
+"Tell her."
+
+He heard her turn away from the handset. "Mags. *Mags.* The OARF guy found your shampoo tape." Somewhere behind her, a woman's voice, cracked and furious and delighted, said something he didn't catch, and somebody else laughed, and then a few more people, a sound like a room waking up.
+
+Teddy came back on. "She says it was a matter of principle."
+
+"I believe her," Sam said. "Keep going."
 
 "So on day nine, Mags says, they left us down here. And then everybody's quiet for a long, long time. And then I remembered the smelter."
 
