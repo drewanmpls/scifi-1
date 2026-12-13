@@ -94,6 +94,52 @@ Sam looked at it.
 
 ---
 
+Vex went to pull the smelter's feed records. Sam stayed in the hall.
+
+He didn't mean to. He meant to go check the spoke tunnels again. But Pell's shell was parked by the far wall, where it had been since the afternoon, and as he passed it the copper ring changed pitch, a low note sliding up, and he stopped, because it sounded like somebody clearing their throat.
+
+"*Mr. Kowalski,*" Pell said. The lattice lagged its beat. "*Your partner is not present.*"
+
+"It'll be back in a few minutes."
+
+"*Then I will ask you, and not it. It is easier to ask a question badly of a stranger.*" The fluid in the shell turned over. Up close the pale shapes along the inner wall were bigger than he'd thought, and there were more of them, hundreds, each the size of a hand, each moving on its own. "*You are searching for the Superintendent.*"
+
+"Yeah."
+
+"*You believe he is dead.*"
+
+Sam thought about lying, and couldn't see what for. "I think it's likely."
+
+"*When a human dies on a station such as this one, what is done?*"
+
+"Depends on the station. Depends on the family." He leaned against a cable tray. It was warm from the smelter. "Mostly, you put them in a cold drawer and ship them home. Somebody signs for them at the other end. Then the family does what they do. Burn them, bury them. On Mars they compost them into the farms, if you ask."
+
+"*Your former spouse grows food.*"
+
+Sam turned his head. "How do you know that?"
+
+"*It is in the Office's public registry of next of kin. I read it on my approach. I read everything on my approach.*" The ring hummed. "*I am sorry. That was not the question.*"
+
+"It's fine. What's the question?"
+
+The shell was quiet for a while. The smelter rumbled. A skip came up through the collar at the end of the hall and locked into the dock, and the deck shook, and the pale shapes inside the shell all swayed the same way at once, like grass.
+
+"*When a Thrennic dies,*" Pell said, "*the cooperative does not release the body. The body remains in the Hollow, in its place, among the living, until the record of its life is complete. Until every account is reconciled. Sometimes this takes a season. Sometimes much longer.*" A pause. "*If the Superintendent is dead, and his record is false, as I think you believe, then his record is not complete. I wished to know whether humans would let him go home before it is.*"
+
+Sam didn't answer right away.
+
+"Some would," he said. "Not me."
+
+"*Ah,*" said Pell. The ring dropped back to its low hum, the one he could feel more than hear. "*Then we are of one mind. I did not expect that.*"
+
+Vex came back across the hall with a slate.
+
+"The feed records are clean," it said. "Which I think means they're not." It looked from Sam to the shell. "Have I interrupted something?"
+
+"*No,*" said Pell. "*We were discussing funerals.*"
+
+---
+
 It was the coolant reservoir that gave him Brannock, and it was dumb luck that took him there.
 
 He wasn't looking for it. He was looking at the station's thermal plant because it was the last big system on his list and he was too tired to sleep. The Hook made a lot of heat: the reactor, the smelter, two dozen people's worth of life support running for nobody. All that heat had to go somewhere. Most of it went into the big radiator panels on the station's outer face, which glowed away into the dark. But radiators couldn't take spikes. When the smelter poured, or the reactor ramped up, the heat came faster than the radiators could dump it. So the station had a buffer: a heat sink, a big volume of coolant that could soak up a surge and release it slowly.
