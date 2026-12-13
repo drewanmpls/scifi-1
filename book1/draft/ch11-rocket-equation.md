@@ -62,15 +62,15 @@ The rocket equation was the one log nobody could edit.
 
 Sam explained it to Rook while he worked, partly because Rook kept asking and partly because it helped him think. He'd explained it a hundred times to a hundred captains at Tharsis, usually while they were yelling at him.
 
-"Your ship's got a dry mass," he said. He was on his back in the tug's tank bay, a low cramped space under the main cabin floor, with his light on the side of the main propellant tank. "Everything that isn't fuel. Hull, reactor, you, your noodles. You know what that is to the kilo, because the registry makes you weigh it."
+"Your ship's got a dry mass," he said. He was on his back in the tug's tank bay, a low cramped space under the main cabin floor, with his light on the side of the main propellant tank. "Everything that isn't fuel. Hull, reactor, you, your noodles. You know what that weighs, because the registry makes you weigh it."
 
-"Hundred and eighty-two tonnes," Rook said, from the hatch above. "And change."
+"To the kilo," Rook said, from the hatch above.
 
-"Then you've got propellant. Every time you burn, you throw some of it out the back, fast. Your drive's got an exhaust speed. That's on the spec sheet too." Sam found the tank's mechanical sight gauge, a long glass tube up the side of the tank with a float in it, and put his light on it. It was a crude thing, a backup for the electronic gauge, and it couldn't lie because it didn't know how. "If you know how fast your exhaust goes, and how much mass you threw out, you can work out exactly how much you changed your speed. That's the rocket equation. It's three hundred years old. It doesn't care what your recorder says."
+"Then you've got propellant. Every time you burn, you throw some of it out the back, fast. Your drive's got an exhaust speed. That's on the spec sheet too." Sam found the tank's mechanical sight gauge, a long glass tube up the side of the tank with a float in it, and put his light on it. It was a crude thing, a backup for the electronic gauge, and it couldn't lie because it didn't know how. "If you know how much you threw out, you know how much flying you did. It's older than spaceflight. It doesn't care what your recorder says."
 
 "So?"
 
-"So I know how big a burn it takes to get from the Tartarus mouth to here. Vex worked it out on the way in. About three hundred kilometers a second, give or take, if you go straight." Sam read the float. He read the tank's capacity off the plate on its end. He did the math in his head, then did it again on his slate. "Did you go straight?"
+"So I know how much flying it takes to get from the Tartarus mouth to here. Vex worked it out on the way in." Sam read the float. He read the tank's capacity off the plate on its end. He did the math in his head, then did it again on his slate. "Did you go straight?"
 
 "No. Like I said. I swung in close around the dwarf, the far side, and braked off it. Saved me a third of my fuel." Rook sounded proud. "Old trick. You burn hard at the bottom of the well, you get more for your money."
 

@@ -91,9 +91,9 @@ Propellant: ninety-one percent.
 
 He read the number again.
 
-The off-corridor leg from the Tartarus mouth to the Hook was about three hundred kilometers a second, if you flew it straight, at a third of a g, in twenty-eight hours. He'd done this math yesterday, on his back in the bottom of Rook's tug, while Rook leaned in the hatch and asked him questions. Rook had used a fifth of his tanks, and Rook had cheated: he'd swung in deep around the dwarf and braked off its gravity to save fuel. *Twenty-eight hours, at a third of a g,* Fenn had said, in the galley, the first day. *I'm too old for it.*
+The off-corridor leg from the Tartarus mouth to the Hook was a long hard push, twenty-eight hours of it, if you flew it straight. He'd worked it out yesterday, on his back in the bottom of Rook's tug, while Rook leaned in the hatch and asked him questions. Rook had used a fifth of his tanks, and Rook had cheated: he'd swung in deep around the dwarf and braked off its gravity to save fuel. *Twenty-eight hours, at a third of a g,* Fenn had said, in the galley, the first day. *I'm too old for it.*
 
-He didn't know the cutter's exhaust speed. He didn't need to. Nothing burned twenty-eight hours at a third of a g and came out of it with ninety-one percent in its tanks.
+He didn't know the cutter's engines. He didn't need to. Nothing flew that leg and came out of it with its tanks nine-tenths full.
 
 He thought about the first day. Standing in the hub with Rook and Vex, watching her come in on the wall display. The long, gentle approach. The radiators folded flat along her spine, dark gray against the pale hull.
 

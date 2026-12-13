@@ -14,21 +14,21 @@ Rook, in the doorway, said, "Around it how?"
 
 "That simple?"
 
-"Nope." Sam sat back on his heels. "That's a superconducting line seventeen hundred kilometers long. You know what happens if you slam a switch closed on something like that?"
+"Nope." Sam sat back on his heels. "That's a superconducting line longer than most countries. You know what happens if you slam a switch closed on something like that?"
 
 "Sparks?"
 
-"Worse." Sam pointed up at the frosted cryo pipe. "A line that long has a lot of inductance. It doesn't want the current to change fast. If I bolt a bar across here and the full load slams onto the line all at once, the current spikes, and the spike heats up these copper leads. If they get warm enough, the warmth runs up into the superconductor right where it joins them. And a superconductor that gets warm stops being a superconductor."
+"Worse." Sam pointed up at the frosted cryo pipe. "A line that long hates sudden changes. If I bolt a bar across here and the whole load slams on at once, these copper leads get hot. The heat runs up into the cold cable where it joins them. And a superconductor that gets warm stops being a superconductor."
 
 "And then?"
 
-"It quenches. All that current hits a section of cable that's got resistance all of a sudden, and it heats up, and the heat spreads, and more of it stops superconducting. You can cook a hundred meters of the tether's core in about two seconds. And then there's no power line to fix, because it's slag." He wiped his hands on his pants. "So I can't slam it. I have to bring it on slow."
+"It quenches. That patch of cable turns into a heater, the heat spreads, and the next patch goes, and the next. You can cook a long stretch of the tether's core faster than you can say so. And then there's no power line to fix, because it's slag." He wiped his hands on his pants. "So I can't slam it. I have to bring it on slow."
 
 "How slow?"
 
 "Slow as I can."
 
-Vex had pulled up the line's specifications. "The rated ramp is two hundred amps per second, up to full load. Faster than that risks a quench at the leads."
+Vex had pulled up the line's specifications. "The manual says to bring it up over about a minute. Faster than that risks a quench at the leads."
 
 "So I need a dimmer switch," Sam said. "For a superconducting tether."
 
@@ -64,7 +64,7 @@ The jumper itself took longer. He needed a copper bar that could carry the habit
 
 "You're learning."
 
-He wrapped every joint in thermal tape. Then he wrapped the jumper itself, the full length of it, in three layers, because thermal tape was rated to three hundred and fifty degrees and he wanted to know, if the bar started cooking, that it would cook the tape first and he'd smell it.
+He wrapped every joint in thermal tape. Then he wrapped the jumper itself, the full length of it, in three layers, because thermal tape could take more heat than the bar ever should, and he wanted to know, if the bar started cooking, that it would cook the tape first and he'd smell it.
 
 ---
 
@@ -166,7 +166,7 @@ The brine was fizzing all over now, the plate's whole wet face streaming bubbles
 
 The tank was boiling now, a low churning roil. The steam had thickened into a fog that hung at the ceiling and dripped back down off the cryo pipes. Sam was sweating. He could feel the heat of it on his face.
 
-"Nine hundred. Lead temperatures rising. A little."
+"Nine hundred. Lead temperatures rising."
 
 "How little?"
 
@@ -180,11 +180,11 @@ Click.
 
 "Fourteen hundred. Sam, they're at the edge."
 
-Sam stopped cranking. He stood there with his hand on the crank and the steam pouring up past his face and watched the plate in the boiling brine. Fourteen hundred amps. The habitat circuit's full load was ninety-six hundred. The heat pumps alone needed six thousand.
+Sam stopped cranking. He stood there with his hand on the crank and the steam pouring up past his face and watched the plate in the boiling brine. It was a seventh of what the habitat circuit wanted at full load. The heat pumps alone needed more than half.
 
 "That's it," he said. "That's all the bar's gonna carry."
 
-"The comms relay draws two hundred," Vex said. "Lighting, four hundred. Ventilation fans, six hundred. That's twelve hundred, and some to spare."
+"It's enough for the comms relay," Vex said. "And the lights. And the fans. With some to spare."
 
 "Not the heat pumps."
 
@@ -194,7 +194,7 @@ Sam looked at the tank for a moment. Then he picked up the second wrench, the bi
 
 The tank stopped boiling. The fog hung in the room, dripping.
 
-"Fourteen hundred amps, steady, on the jumper," Vex said. "Lead temperatures holding. The jumper's at sixty degrees."
+"Steady on the jumper," Vex said. "The leads are holding. The jumper's hot. Not dangerous."
 
 Sam put his hand near the bar. He could feel the heat coming off it through three layers of thermal tape.
 
