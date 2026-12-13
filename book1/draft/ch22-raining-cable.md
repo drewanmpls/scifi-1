@@ -10,7 +10,7 @@ At impact two hundred and twelve, the thuds came so close together that Vex coul
 
 It decided that was acceptable.
 
-It occurred to Vex, standing in the dark with the floor jumping under it, that the Third Hollow had counted too. It had read three of their entries on the way down, in the long hours on the skip, between dose checks, because reading was a better use of a mind than watching a dosimeter climb. Every entry began with a count of themselves. The third entry began with the count, and then: *We went down.*
+It occurred to Vex, standing in the dark with the floor jumping under it, that the Third Hollow had counted too. It had read three of their entries on the way down, in the long hours on the skip, between dose checks, because reading was a better use of a mind than watching a dosimeter climb. Every entry opened with a count of themselves. The third opened with the count, and then: *We went down.*
 
 At the time, Vex had found that a reasonable thing to have in common with someone.
 
