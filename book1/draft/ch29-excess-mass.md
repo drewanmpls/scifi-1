@@ -100,6 +100,16 @@ Sam looked at the slate for a second.
 
 "Send it," he said.
 
+Then he got his own slate out and found the picture he'd taken on Anvil, two hundred meters from the dome, with the dosimeter ticking. A circle of fine-grained iron in a scrape of bright metal. A weld line around it, ground flat. He turned it toward Vex.
+
+Vex looked at it for a while. Its optic strips went wide.
+
+"Entry three," it said. "*We have filled the bore with slag from our own furnace and sealed the top with a cap of iron, welded, and ground flat to the surface. We have left no marker.*" It looked up. "You found their hole."
+
+"I walked past their hole," Sam said. "I had somewhere to be."
+
+"So did they," said Vex.
+
 "What's it say?"
 
 Vex turned the slate back toward itself and read it once more, though Sam was sure it didn't need to.

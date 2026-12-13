@@ -14,6 +14,20 @@ The tether was everywhere.
 
 It lay across the plain in loops and heaps, gray against the dark metal, and he had to go around it, or over it, or once, where a big coil had come down in a tangled pile as high as his head, under it, ducking through a gap. Up close it was a flat woven ribbon the width of his hand, scuffed and scorched where it had hit. It had come down from hundreds of kilometers. Some of it had hit hard enough to gouge the iron.
 
+Halfway across, a coil had skidded when it landed and scraped a long bright gash in the surface, and in the gash, his helmet light caught something wrong.
+
+He stopped. He shouldn't have. He did anyway, for three ticks of the dosimeter, because thirty years of looking at metal wouldn't let him walk past it.
+
+A circle. Two meters across, maybe more, flush with the surface. Under the dull skin of Anvil's iron, where the cable had scraped it clean, the grain changed at a sharp line. Outside the line, the coarse crystal of iron that had cooled slow in the dark for a billion years. Inside, a finer grain, smoother, the kind iron got when somebody melted it and poured it and let it set. And around the edge, a narrow band where the two grains met, with the faint ridged texture he'd seen ten thousand times on dockyard hulls.
+
+A weld. A cap, welded in and ground flat.
+
+It was old. He couldn't say how old. Old enough that Anvil's own surface had grown a skin over it, the same as everywhere else. Old enough that nobody had seen it in the drone pictures, or the survey, or the site plans.
+
+*Tick-tick-tick.*
+
+He took one picture with his helmet camera, and then he turned his back on it and bounded on toward the dome.
+
 The dome came up ahead, low and broad and gray, with three loops of tether draped over its roof like a thrown towel. Its airlock was on the near side, unburied. He keyed it open, and the outer door slid back, and he went in.
 
 ---
