@@ -44,7 +44,7 @@ The gray peeled away and the stars came back all at once, sharp and cold and in 
 
 Vex put a marker on the forward display. It sat over a patch of stars that looked like every other patch of stars.
 
-"Tartarus is approximately seven and a half million kilometers ahead," Vex said. "At this distance it subtends less than an arc-minute. And it doesn't emit much in the visible band."
+"Tartarus is about a day ahead," Vex said. "At this distance it would be smaller than a grain of sand held at arm's length. And it doesn't give off much light."
 
 "How much?"
 
@@ -54,7 +54,7 @@ Vex put a marker on the forward display. It sat over a patch of stars that looke
 
 "You'll be able to see it later," Vex said. "Because it will be in front of the stars."
 
-The off-corridor leg to Tartarus was a twenty-eight-hour brachistochrone at three-tenths of a g. Accelerate for fourteen hours, flip, decelerate for fourteen. Sam strapped in for the start of the burn and felt the drive come up through the deck, a deep thrum in his heels and his back teeth. His weight came back. Not all of it. A third of a g put him at about thirty kilos, and his knees, which had been complaining since the buoy job, went quiet with gratitude.
+The off-corridor leg to Tartarus was twenty-eight hours of pushing: speed up for half of it, flip the ship around, slow down for the other half. Sam strapped in for the start of the burn and felt the drive come up through the deck, a deep thrum in his heels and his back teeth. His weight came back. Not all of it. About a third, and his knees, which had been complaining since the buoy job, went quiet with gratitude.
 
 Six hours into the burn, Vex throttled down for a scheduled check on the drive bell. Sam unstrapped and went aft to the little observation port by the engineering access, where you could see the radiator spine along the Bucket's flank.
 
@@ -126,15 +126,15 @@ Twenty hours in, Vex briefed him on the destination.
 
 They used the galley display. Vex put up a diagram: a dark circle, a small gray one, and a thread between them.
 
-"Tartarus," Vex said. The dark circle. "A rogue brown dwarf. Roughly thirty Jupiter masses, roughly one Jupiter radius. No parent star. It formed in interstellar space or was ejected from a system long ago. Its surface temperature is about four hundred and fifty Kelvin."
+"Tartarus," Vex said. The dark circle. "A rogue brown dwarf. Too big to be a planet, too small to be a star. It's about Jupiter's size and thirty times as heavy. No sun of its own. It's about as hot as a pizza oven."
 
 "So it's warm."
 
-"It's warm for a rock. It's cold for a star. Nearly all of its output is infrared. It also has a strong magnetic field and an associated radiation belt." The display drew a set of nested loops around the dark circle. "Much like Jupiter's, on a somewhat smaller scale. The belt is intense enough that an unshielded human on the surface of an inner moon would receive a lethal dose within hours."
+"It's warm for a rock. It's cold for a star. It glows in heat, not light. It also has a strong magnetic field and an associated radiation belt." The display drew a set of nested loops around the dark circle. "Much like Jupiter's, on a somewhat smaller scale. The belt is intense enough that an unshielded human on the surface of an inner moon would receive a lethal dose within hours."
 
 "Noted. Don't go outside."
 
-"Anvil," Vex said. The small gray circle. "The platform's mining target. The stripped core of a planet that was destroyed at some point in the distant past. No crust, no mantle. Iron and nickel, about six hundred kilometers across. It orbits Tartarus at about a million kilometers, once every twenty-eight hours, and it's tidally locked: the same face always points toward the dwarf. Surface gravity is about one-fifteenth of a g."
+"Anvil," Vex said. The small gray circle. "The platform's mining target. The stripped core of a planet that was destroyed at some point in the distant past. No crust, no mantle. Iron and nickel, about the size of a small moon. It goes around Tartarus once every twenty-eight hours, with the same face always pointed at the dwarf. If you jumped on it, you'd come down slowly."
 
 "How'd it lose its crust?"
 
@@ -142,7 +142,7 @@ They used the galley display. Vex put up a diagram: a dark circle, a small gray 
 
 "Somebody should find out."
 
-"Somebody should," Vex agreed, and moved on. "The platform." The thread between the circles lit up, and a little hook-shaped icon at the top of it. "Meridian-Kask uses a space elevator. A tether anchored at Anvil's surface, rising through the L1 point between Anvil and Tartarus, about fourteen hundred and forty kilometers up, and continuing about three hundred kilometers past it to the platform, which serves as the counterweight. Climbers carry crew and supplies along the tether. Ore travels up in open skips to a smelter on the platform. The crew calls it the Hook."
+"Somebody should," Vex agreed, and moved on. "The platform." The thread between the circles lit up, and a little hook-shaped icon at the top of it. "Meridian-Kask uses a space elevator. A cable anchored on Anvil, running straight up past the balance point where Anvil's pull and the dwarf's cancel out, to the platform at the top. The platform is the counterweight that keeps the cable tight. Climbers carry crew and supplies along the tether. Ore travels up in open skips to a smelter on the platform. The crew calls it the Hook."
 
 "The crew does or the license does?"
 

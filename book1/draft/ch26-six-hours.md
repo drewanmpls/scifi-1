@@ -76,11 +76,11 @@ He took one end of the bag, though Vex didn't need the help, and they carried Pa
 
 ---
 
-Liftoff was the easy part. The Bucket wanted to go up. In a fifteenth of a g, Sam barely had to ask. He lifted off the iron shelf on thrusters and lit the drive at a hundred meters, and Anvil fell away below them, the dome and the coils and the hot crate sitting on the iron at the bottom of the cargo ramp's skid marks, all of it shrinking into the foundry-floor gray.
+Liftoff was the easy part. The Bucket wanted to go up. Anvil hardly held on to anything, and Sam barely had to ask. He lifted off the iron shelf on thrusters and lit the drive at a hundred meters, and Anvil fell away below them, the dome and the coils and the hot crate sitting on the iron at the bottom of the cargo ramp's skid marks, all of it shrinking into the foundry-floor gray.
 
 Vex sat in the copilot's seat. It didn't need to. It sat there anyway.
 
-The hull dosimeters ticked. Then less. Then less. At nine hundred kilometers they went quiet.
+The hull dosimeters ticked. Then less. Then less. Then, a long way up, they went quiet.
 
 Sam found the Hook on radar, a long way off now, drifting on its new orbit, and plotted a chase. An hour and fifty minutes. He told the hold on the intercom. Somebody cheered.
 
@@ -144,7 +144,7 @@ Vex's optic strips brightened at the edges.
 
 ---
 
-They docked at the Hook at Port Two, where the Bucket had always docked, one hour and fifty-three minutes after liftoff. The station had drifted close to two thousand kilometers from where it had hung on the tether. Rook's tug was still at the end of its grapple boom off the far port, holding the pearl-gray cutter. Pell's shell was waiting in the hub when the lock opened.
+They docked at the Hook at Port Two, where the Bucket had always docked, under two hours after liftoff. The station had drifted a long way from where it had hung on the tether. Rook's tug was still at the end of its grapple boom off the far port, holding the pearl-gray cutter. Pell's shell was waiting in the hub when the lock opened.
 
 The crew came out of the hold one at a time, blinking, into the hub's white work lights. Rook was there too. He'd come in off the tug on a tether line. He stood at the edge of the hub and watched them come through, one after the other, and didn't say anything, and wiped his eyes with the back of his hand.
 
