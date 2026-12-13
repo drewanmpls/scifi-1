@@ -52,7 +52,7 @@ Vex had read all nine pages in four seconds and then sat at the galley table for
 
 Tannahill smiled. "I think you'll find it's pretty standard."
 
-"It is entirely standard. It is also superseded." Vex set the slates side by side on the rail of the hub window, squared their edges, and tapped its own. "On the evening of Day Plus Three, at nine forty-one station time, I registered all twenty persons as material witnesses to an anomaly under Title 9, Section 40, of the Concordat Code. They are held in Concordat custody. The custodial office is the Office of Anomalous Recovery and Forensics, which holds deputized Concordat authority at this site. Me. And Mr. Kowalski."
+"It is entirely standard. It is also superseded." Vex set the slates side by side on the rail of the hub window, squared their edges, and tapped its own. "On the evening of Day Plus Five, at nine forty-one station time, I registered all twenty persons as material witnesses to an anomaly under Title 9, Section 40, of the Concordat Code. They are held in Concordat custody. The custodial office is the Office of Anomalous Recovery and Forensics, which holds deputized Concordat authority at this site. Me. And Mr. Kowalski."
 
 Tannahill looked at the slate. "Material witnesses to what?"
 
