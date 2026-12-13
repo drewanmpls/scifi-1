@@ -96,11 +96,11 @@ Sam flew it alone. Rook was on his tug at the end of the grapple boom. Pell was 
 
 He turned the Bucket's nose toward Anvil and lit the drive.
 
-The Hook had drifted. It was only a few hundred kilometers farther out from Anvil than it had been, but it was moving now, swinging into its own slow orbit around the dwarf, and it would keep moving away. Every hour he left it, the trip back would get a little longer. He did the math and put it on a sticky note on the console and didn't look at it again.
+The Hook had drifted. It was moving now, swinging into its own slow orbit around the dwarf, and it would keep moving away. Every hour he left it, the trip back would get a little longer. He did the math and put it on a sticky note on the console and didn't look at it again.
 
 Anvil grew in the window.
 
-He crossed into the belt at about nine hundred kilometers. He knew because the Bucket's hull dosimeters ticked. They were mounted outside, on the hull, and the readout on the console gave a soft click every time a particle got through hard enough to register. At first it was once every few seconds. Then every second. Then a steady, gravelly patter, like rain on a tin roof.
+He knew when he crossed into the belt, because the Bucket's hull dosimeters ticked. They were mounted outside, on the hull, and the readout on the console gave a soft click every time a particle got through hard enough to register. At first it was once every few seconds. Then every second. Then a steady, gravelly patter, like rain on a tin roof.
 
 Inside the hull, the dose was a fraction of that. The Bucket was built for this. The hull plates were thick, and the shielded hold aft was thicker. He'd be all right for a few hours. He'd checked. He'd checked it twice.
 
@@ -120,23 +120,21 @@ He looked at the name for a few seconds. His thumb hovered over it.
 
 Then he swiped the queue closed and put both hands back on the controls.
 
-At two hundred kilometers the patter on the dosimeter readout had turned into a hiss, and he made himself do the dose math out loud, because the cabin was too quiet and because numbers said out loud were harder to fudge.
+By two hundred kilometers the patter on the dosimeter had turned into a hiss.
 
-"Hull rate, four hundred millisieverts an hour," he said. "Outside. Cabin's taking about one percent of that. Four an hour." He looked at the clock. "Been in the belt forty minutes. Call it three. Three millisieverts." He'd taken more than that from a bad week of dockyard X-ray inspections.
+Inside the hull he was fine. The Bucket was built for this. Outside, in a suit, on the surface, he wouldn't be. Out there the belt went straight through you, and a suit did about as much good as a raincoat.
 
-The cabin wasn't the problem. Outside was the problem.
+The dockyard had a rule for this, the one he'd taught a hundred apprentices off a printout taped to a locker door. You got one big dose in your life, once, to save somebody. You signed a form for it before you went, not after, and somebody senior countersigned it, so nobody could say later that you'd been talked into it.
 
-The dockyard rule, the one he'd taught a hundred apprentices with a printout taped to a locker door, was fifty a year for work and two hundred fifty, once, for saving a life. You signed a form for the two-fifty. You signed it before, not after. Somebody senior countersigned it, so nobody could say later that you'd been talked into it.
+There was nobody senior aboard. He pulled the form up on the console anyway, the Office's version, *Voluntary Emergency Exposure Authorization*, and filled it in. Name. Date. Purpose: *recovery of 21 persons, 1 OARF field partner*. Countersignature: he left it blank. The form wouldn't submit with it blank. He looked at it, and then he typed *VEX-7 (in absentia)* into the box, and it went.
 
-There was nobody senior aboard. He pulled the form up on the console anyway, the Office's version, *Voluntary Emergency Exposure Authorization*, and filled it in. Name. Date. Purpose: *recovery of 21 persons, 1 OARF field partner*. Dose ceiling: two hundred fifty. Countersignature: he left it blank. The form wouldn't submit with it blank. He looked at it, and then he typed *VEX-7 (in absentia)* into the box, and it went.
-
-On the surface, under the open sky, Anvil's iron would block half the flux from below. Call it two hundred an hour in a suit, if the suit's own shielding did anything at all, and the suit's shielding did not do much. Two hundred fifty, less what the cabin was costing him, less what the climb back out would cost him with twenty people in the hold. That left him a bit over an hour of outside time. Total. For the whole job.
+He worked out what the form bought him. It came to about an hour outside. For the whole job.
 
 He wrote *70 MIN OUTSIDE* on a sticky note and stuck it to the console next to the other one, the one with the distance back to the Hook.
 
 Then he looked at the two notes side by side, and peeled off the first one, and wrote under it, smaller: *NOT AT ONCE*. He stuck it back.
 
-"Two hundred meters," he said to the empty cabin. "I can walk two hundred meters in seventy minutes. I can walk it a lot of times."
+"It's two hundred meters to the dome," he said to the empty cabin. "I can walk two hundred meters a lot of times in seventy minutes."
 
 The dosimeter hissed.
 
@@ -158,11 +156,11 @@ He found one two hundred meters from the dome. A flat apron of bare iron where a
 
 He took the Bucket in.
 
-Anvil's gravity was a fifteenth of a g. It was barely there. The Bucket weighed forty tonnes on its struts instead of six hundred, and the trick to landing it was not to land it too hard, because there was nothing much holding it down and a bad touch would bounce it right back up. He came in slow, on thrusters, nose up, watching the radar. A hundred meters. Fifty. The drive's backwash kicked up nothing, because there was nothing loose on Anvil to kick. Twenty. The loop of tether at the far edge of the shelf stirred in the thruster wash and lifted, slow, and settled again.
+Anvil's gravity was barely there. The trick to landing on it was not to land too hard, because there was nothing much holding the ship down and a bad touch would bounce it right back up. He came in slow, on thrusters, nose up, watching the radar. A hundred meters. Fifty. The drive's backwash kicked up nothing, because there was nothing loose on Anvil to kick. Twenty. The loop of tether at the far edge of the shelf stirred in the thruster wash and lifted, slow, and settled again.
 
 Ten meters.
 
-The hull dosimeters ticked on, a steady patter. The console's display said *ALT 4.2 M.* Then *3.1*. Then *1.8*.
+The hull dosimeters ticked on, a steady patter. Four meters. Three. Two.
 
 His hand had gone tight on the stick. He made it loosen.
 
@@ -170,7 +168,7 @@ Then the landing struts touched iron, one, two, three, four, a soft chunk he fel
 
 He sat there for ten seconds with his hands off the controls.
 
-Then he unstrapped and pulled up the shore-power reel status on the engineering panel. The Bucket carried two hundred fifty meters of heavy cable on a drum by the aft lock, for plugging into stations whose own collars were dead. He'd parked two hundred meters from the dome. If the dome's panel was where the drawings put it, by the lift head, thirty meters in from the airlock, the cable would reach with twenty to spare.
+Then he unstrapped and checked the shore-power reel, the heavy cable the Bucket carried for plugging into stations whose own power was dead. If the dome's panel was where the drawings put it, the cable would reach, with some to spare.
 
 If the drawings were wrong, he'd find out with his arms full of cable and the dosimeter ticking.
 
