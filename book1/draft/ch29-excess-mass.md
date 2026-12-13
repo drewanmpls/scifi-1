@@ -78,7 +78,27 @@ On the slate was a line of Thrennic text. Sam couldn't read Thrennic. He could t
 
 "Pell gave you a restricted entry."
 
-"Pell gave it to me as a courtesy between mediators. Under the Third Hollow Precedent, one party to a closed dispute may share one thing with the other that is not theirs to share." Vex touched the line. "It is old. It was written in a form of Hollow-script that the Concordat stopped using about two million years ago. It took me most of a day."
+"Pell gave it to me as a courtesy between mediators. Under the Third Hollow Precedent, one party to a closed dispute may share one thing with the other that is not theirs to share." Vex touched the line. "It is old. It was written in a form of Hollow-script that the Concordat stopped using about two million years ago." It paused. "I did not need to translate it. I had already read it. It is the last entry in the record from the watcher."
+
+"The survey thing. You finished it?"
+
+"Last night."
+
+"What's in it?"
+
+Vex considered. "A survey. A great deal of careful arithmetic. Four thousand and eleven people, who become nine, politely." It turned the slate a few degrees on the table. "I'll send it to you. It is long."
+
+"I've got twenty-six hours to the mouth."
+
+"Then you have time," Vex said. "There is a line in the last entry I would like to send to Teddy. With your permission. It is addressed to her, though they did not know her name."
+
+"What's it say?"
+
+"*Tell them that someone heard.*"
+
+Sam looked at the slate for a second.
+
+"Send it," he said.
 
 "What's it say?"
 
@@ -114,7 +134,7 @@ He'd seen a curve like that before. Everyone who'd ever stood on a dock and list
 
 "That's a chirp," he said.
 
-"It is consistent with a chirp. A periodic process, laid down in the rock, while either the source or the rock changed speed in relation to the other."
+"It is consistent with a chirp. A periodic process, laid down in the rock, while either the source or the rock changed speed in relation to the other." Vex looked at the curve. "The surveyors measured the same fraction. Three parts in ten thousand. They had better instruments than Teddy's saw, and they got the same answer. They called it a count."
 
 "Coming toward something."
 
@@ -172,7 +192,7 @@ It was standing at the bench, under the bay's one white light, with the ingot in
 
 "Is that a rule?"
 
-"It is a rule I have."
+"It is a rule I was given," Vex said. "In the last entry. *Weigh what you take away. Every day. Write down the steps.*"
 
 "What's it read?"
 

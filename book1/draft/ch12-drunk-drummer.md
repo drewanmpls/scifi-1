@@ -160,7 +160,23 @@ Over by the wall, Pell's copper ring stopped humming.
 
 The module wasn't hard to read, once it was open. Vex said it was the most courteous piece of machinery it had ever encountered. It wanted to be read. It had been sitting in the smelter for longer than humans had been human, waiting for someone to ask it what it had seen.
 
-It had seen one thing worth reporting.
+It had seen one thing worth reporting. And under that, Vex said, in a part of the store that took a different gesture to open, there was a great deal more. Older text. Layer on layer of it, in a form of Hollow-script so old Vex had only seen it in museum rubbings.
+
+"What is it?"
+
+"Entries. A record. It begins, 'This is the record of the Third Hollow, a cooperative of survey.'" Vex's optics flickered along the lines of light. "There are seven entries. They're long. I'd like to read them."
+
+Behind them, Pell's ring gave one low note.
+
+"*Those are not addressed to you,*" Pell said.
+
+Vex turned its head. "With respect, Assessor, the first entry says they are addressed to whoever opens the witness with courtesy." A pause. "I did."
+
+The shell was quiet for a long time. The fluid turned over once.
+
+"*Read them, then,*" Pell said. "*Slowly. They were written slowly.*"
+
+Vex copied the store to its slate and closed that part of the module, and turned back to the newer part, the part with the assay in it.
 
 "One certification assay," Vex said. It stood with one hand flat beside the module and its optics on the little lines of light. "Run thirteen days ago, at nineteen-oh-six station time, on the contents of one incoming skip. The assay failed. The descriptor is the one in the filing: 'non-baryonic constituent.' The module reported the failure to the registry through the corridor relay. That's the beacon."
 
@@ -178,7 +194,7 @@ Sam frowned. "So for two hundred days it's been pouring the heavy stuff and nobo
 
 It explained. Every ore skip carried a manifest tag, a small transponder bolted to its frame, that the loading gantry at the bottom of the tether wrote to as each skip was filled. Ore grade. Batch number. Destination. The smelter read the tag as each skip dumped, and handled the ore accordingly. The tag format was old. It was a Concordat format, because the smelter was Concordat, and Meridian-Kask's engineers had built their loading gantry to talk to it without ever reading the whole specification. Most of the fields they used. One of them, they'd never touched, because they'd never known it was there.
 
-"Field nine," Vex said. "Certification request. If it's set, the smelter runs a full assay on that skip's contents and reports any failure to the registry."
+"Field nine," Vex said. "Certification request. If it's set, the smelter runs a full assay on that skip's contents and reports any failure to the registry." It touched the module again. "There's a rule attached. A request written anywhere but at the face is refused. The specification is firm about that. It uses the word for 'face' three times."
 
 "And somebody set it."
 
