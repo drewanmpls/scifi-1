@@ -108,6 +108,34 @@ June opened one eye and looked at Vex.
 
 ---
 
+When the cooling packs were out and the water was going around, Vex took the roll.
+
+It did it the Concordat way, which was the only way it knew: it went to each person in turn, crouched so its optics were level with theirs, and asked for their name, and repeated it back, and logged it. Some of them thought it was strange. A few laughed. One man, Big Arno, said his name was Arnold Pettersen and then said, "Nobody calls me Arnold," and Vex logged both, with a note.
+
+Divya Raman. Kemal Oyelaran, given by Divya, since Kemal couldn't. Oskar Lund. Mags Tiwari. June Feld. Teddy Varga. Hector Salgado. The Achterberg twins, Lien and Pim, who corrected each other on which was which. Ten more. Vex took each one, and each one went into the log in the order given, with the time.
+
+At the end it went to the cold corner where they'd laid Paavo, under a blanket, and crouched there too.
+
+"Paavo Rantanen," it said, to the room. "Driller."
+
+Somebody near the back said, "Yeah." Nobody else said anything.
+
+Vex stood.
+
+"Twenty-one," it said. "Twenty living. One with us."
+
+Teddy, from her bunk, with a cooling pack on her neck: "Why'd you do that? The names. You could've got them from Mags's list."
+
+"I could have." Vex considered how to say it. "There is a survey team in a record I've been reading. They count themselves at the start of every entry. They say a survey that loses count of itself loses count of everything else." Its optics moved along the bunks. "I wanted to be sure I had the count right. From the start. From you."
+
+Teddy looked at it for a while from under the cooling pack.
+
+"You're a weird robot," she said.
+
+"I'm told that frequently," Vex said. "I've begun to take it as a professional assessment."
+
+---
+
 Teddy found Vex an hour later, sitting on the floor by the fuel cell room door, where it had placed itself so it could watch the whole shelter at once.
 
 She sat down beside it. She had a slate in her hands, old, scuffed, a crack running across one corner of its screen. She'd drunk two liters of water and eaten her two bars of chocolate and she looked, by Vex's estimate, about eleven percent better.
