@@ -122,6 +122,30 @@ Pell's ring hummed once, a short note, down and up.
 
 "*All of it,*" Pell said, "*that is here.*"
 
+Vex had gone back to the Bucket. Sam stayed, and finished his coffee, and looked up at the smelter's dark bulk, at the band of Hollow-script around its housing and the smooth oval plate below it, closed again now over the watcher.
+
+"Can I ask you something?"
+
+"*You may ask.*"
+
+"Meridian-Kask leased this thing. From the Concordat surplus office, Vex says. Cheapest induction smelter in the sector." He nodded at it. "Out of every furnace in the Concordat's inventory, how'd they end up with the one that had the watcher in it?"
+
+The ring hummed. The fluid inside the shell turned over, slow, and settled.
+
+"*The keepers of furnaces were asked,*" Pell said, "*a long time ago, that whenever a furnace was leased to work this body, it should be this furnace and no other. They have done as they were asked. They have no record of why. They have a record that they were asked.*" A pause, while the lattice caught up. "*Meridian-Kask's lease request named the body. The office that received it found a flag on the body, and sent the furnace that the flag required. A clerk did this. The clerk did not know what the flag meant. The clerk has since been promoted.*"
+
+"For that?"
+
+"*For speed. Their request was processed in four days. The average is eleven months.*"
+
+Sam laughed before he could stop himself. It came out loud in the empty hall.
+
+"*You are amused.*"
+
+"Two million years," Sam said, "and the whole thing comes down to a clerk who was having a good week."
+
+"*Most things do,*" Pell said. "*That is why the Assessorate keeps records of clerks.*"
+
 ---
 
 Rook filed a salvage claim on *Amicable Terms* at noon.
