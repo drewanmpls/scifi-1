@@ -34,7 +34,17 @@ He ran his finger along the edge of the countertop, then looked at it. No grease
 
 "Before departure, perhaps," Vex said. "A responsible crew might clean before an evacuation."
 
-"A responsible crew might wipe down the counter. This is a crew that steam-cleaned the hinges." He shut the cabinet. "Let's see the bunks."
+"A responsible crew might wipe down the counter. This is a crew that steam-cleaned the hinges." He shut the cabinet.
+
+The drawer under the coffee machine stuck when he pulled it. He worked it back and forth and it came, and the thing it had caught on slid out with it: a deck of cards with no box, held together with a rubber band, the edges gone soft and gray from handling. Under the band was a folded slip of paper. Two columns in ballpoint. *DALE* on the left. *KOSTAS (by relay)* on the right. Numbers under each, running down the slip and onto the back, a score kept across months, with the totals crossed out and rewritten every few lines. At the bottom, in a different pen: *K owes D 41.50. Pay up, you cheat.*
+
+"Correspondence cribbage," Sam said. "My granddad did that with a guy on Luna for twenty years."
+
+"Light-lag would make it slow."
+
+"That's the point. Something to look forward to in the queue." He put the band back on and set the deck on the counter. "Whoever cleaned up missed the junk drawer. Everybody misses the junk drawer."
+
+"Let's see the bunks."
 
 ---
 
@@ -106,6 +116,10 @@ He put his face close to the hatch and turned his head to catch the light sidewa
 He opened the hatch.
 
 Storage 4 was a room the same size as Brannock's bunk room, lined with empty wire shelving. The shelving was new, too. Clean edges, no scratches. There was nothing on any of it.
+
+There was a sink in the corner, which was odd for a storeroom, a small steel basin with a push tap. Somebody had scrubbed it. Beside it on the ledge sat a little ceramic dish, the kind you'd keep soap in, empty and dry. Sam tilted it to the light. The bottom had a film of hard-water spots, the gray crust every station's water left behind, and in the middle of the crust was a clean circle about the size of a fingertip, where something small and round had sat in the wet for months.
+
+He put the dish back where it had been.
 
 Sam went in and got down on one knee.
 

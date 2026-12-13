@@ -70,7 +70,7 @@ She was Meridian-Kask's Asset Continuity Lead for the outer sector. When somethi
 
 Nobody said anything for a moment.
 
-She explained the rest. The company had received Brannock's last log through the corridor relay twenty-four days ago. A radiation storm. A climber failure. Two dead. Brannock had put the platform into automated mode and said he'd wait for relief. The company had dispatched a relief vessel from its depot two jumps away, but the relief vessel was a bulk hauler and slow, and it was still nine days out.
+She explained the rest. The company had received Brannock's last log through the corridor relay twenty-four days ago. A radiation storm. A climber failure. Two dead. Brannock had put the platform into automated mode and said he'd wait for relief. The company had dispatched a relief vessel from its depot two jumps away, but the relief vessel was a bulk hauler and slow, and it was still five days out.
 
 "And then the station stopped answering," Fenn said. "Including Dale. We assumed a comms failure. The storm could've damaged the antenna array. When the Concordat beacon fired, I got on the first thing I could find with a drive and came straight here. I burned in from the mouth."
 
