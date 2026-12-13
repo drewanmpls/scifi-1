@@ -14,13 +14,13 @@ Vex sat across the fold-down table. The coffee machine ticked. Sam had a slate i
 
 "Third. Twenty-four days ago, the climber went down the tether twice. Tension log. It came back up after the first trip, and after the second trip it didn't. Twelve seats on that climber."
 
-"Twelve," Vex said. Its optics narrowed.
+"Twelve," Vex said. Its optic strips dimmed and came back.
 
 "Fourth. Thirty-one minutes after the climber 'crashed,' somebody locked it out of service and cut the habitat circuit at the bottom of the tether, with a key that doesn't belong to anybody on the license. They left the ore circuit on. Fifth, there was no storm. Sixth, the wreck's a skip. Seventh, the tension went *up* when the climber was supposed to fall off, and it's stayed up ever since, because something that weighs about as much as a climber is sitting at the bottom of the tether."
 
 He stopped touching the slate.
 
-"Eighth. Ten days after the crash, somebody at the bottom of the hole set a flag on a skip that made a three-hundred-thousand-year-old smelter call the Concordat."
+"Eighth. Ten days after the crash, somebody at the bottom of the hole set a flag on a skip that made a smelter older than the human race call the Concordat."
 
 The coffee machine ticked.
 
@@ -54,9 +54,9 @@ Vex had been at it for twelve hours. It had stood in the heat haze of the smelte
 
 They didn't look like anything. They looked like a drunk drummer.
 
-"I tried several analyses," Vex said. "Fourier decomposition. Autocorrelation. I looked for periodicity, for correlation with Anvil's orbital phase, with the dwarf's rotation. There's a weak cycle at about two hours and nine minutes. It repeats, but it isn't the dwarf. Nothing else."
+"I tried every method I have for finding a pattern in noise," Vex said. "I checked it against Anvil's orbit and the dwarf's spin. There's a weak cycle, about two hours long. It repeats, but it isn't the dwarf. Nothing else."
 
-"Two hours, nine minutes."
+"Two hours."
 
 "The pattern of intervals within that cycle is nearly the same each time it repeats. Not exactly. Close."
 
@@ -64,7 +64,7 @@ Sam looked at the tick marks. Clusters, gaps. Clusters, gaps. Somewhere in his c
 
 "The skips have a minimum cycle, right? Something like a minute between them, the fastest the gantry can load?"
 
-"Fifty-eight seconds is the shortest interval in the data."
+"A minute, give or take. Never shorter."
 
 "And the long gaps?"
 
@@ -164,13 +164,13 @@ Vex had the drill head's drawings up. "Life support switches to local fuel cells
 
 "And Anvil's tidally heated. Hot down there."
 
-"The rock temperature at six kilometers is about sixty degrees Celsius," Vex said. "The shelter's insulated, but it's sitting in hot rock. With the heat pumps running, they pull that heat out and dump it at the surface radiators. Without them, the heat leaks in. And twenty-one people produce heat. Two kilowatts, at rest. More if anyone's working."
+"The rock down there is hot enough that you wouldn't keep your hand on it," Vex said. "The shelter's insulated, but it's sitting in that. The heat pumps pull the heat out and dump it at the surface. Without them, it leaks in. And twenty-one people are twenty-one small heaters. More if anyone's working."
 
 "Model it."
 
 Vex was quiet for longer than usual. When it spoke, its voice was level.
 
-"I don't have good figures for the insulation. I'm working from the shelter's design spec, which is probably optimistic. But if the habitat circuit went down twenty-three days ago, the interior temperature has been climbing ever since. It's probably above forty degrees now. Humid, because they're sweating, and the dehumidifiers are on the same circuit as the heat pumps." A pause. "At forty, people can live for some time, if they have water and rest. Above forty-five, with high humidity, the body can't cool itself. Heatstroke. The young, the old, anyone injured or sick, will go first."
+"I don't have good figures for the insulation. I'm working from the shelter's design spec, which is probably optimistic. But if the habitat circuit went down twenty-three days ago, the interior temperature has been climbing ever since. By now it's hotter than any summer day you've had, and wet, because they're sweating and the dehumidifiers are on the same circuit as the heat pumps." A pause. "People can live in that for a while, with water and rest. A few degrees more, in air that damp, and sweat stops working. Heatstroke. The young, the old, anyone injured or sick, will go first."
 
 "How long?"
 
@@ -246,7 +246,7 @@ The shelter. The twenty-two. The two trips. The breaker and the key. The fake st
 
 Then he stopped talking.
 
-He sat and watched the light-lag counter tick on the corner of the screen. Seven and a half million kilometers out to the relay. Through the corridor. Into Persephone. Onto Vane's screen.
+He sat and watched the light-lag counter tick on the corner of the screen. Out to the relay. Through the corridor. Into Persephone. Onto Vane's screen.
 
 He watched Vane hear it.
 
