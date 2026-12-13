@@ -130,7 +130,7 @@ He turned to the table by itself.
 
 "Ms. Fenn told us she burned straight in from the mouth, twenty-eight hours, at a third of a g. She told us that in this room. When her cutter docked, its radiators were dark. A ship that's been burning for twenty-eight hours has radiators you could toast bread on for hours after. Hers were cold.
 
-"Her tanks were at ninety-one percent. You can't fly that leg straight and come out with ninety-one percent.
+"Her tanks were nine-tenths full. You can't fly that leg straight and come out nine-tenths full.
 
 "Her dose badge is black. Past the bottom of the scale. That's weeks in the belt. Her dish is pitted rim to rim.
 

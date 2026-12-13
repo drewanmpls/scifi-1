@@ -56,7 +56,7 @@ Tannahill smiled. "I think you'll find it's pretty standard."
 
 Tannahill looked at the slate. "Material witnesses to what?"
 
-"To the anomaly." Vex pointed one finger downward, at the floor, and past it, through the station and two thousand kilometers of vacuum, at Anvil. "The non-baryonic inclusions in the Seam. Every person who worked that ore is a witness to its properties. Title 9 provides that they may be held until the Assessorate rules on the anomaly. During that time no other party may take custody of them, remove them from the custodial office's protection, or enforce any civil claim against them, including debt." It turned its head toward him. "Section 40 was cited to Mr. Kowalski on Day Plus One by your colleague Ms. Fenn. She meant it as a threat. I found it useful."
+"To the anomaly." Vex pointed one finger downward, at the floor, and past it, through the station and a long drop of vacuum, at Anvil. "The non-baryonic inclusions in the Seam. Every person who worked that ore is a witness to its properties. Title 9 provides that they may be held until the Assessorate rules on the anomaly. During that time no other party may take custody of them, remove them from the custodial office's protection, or enforce any civil claim against them, including debt." It turned its head toward him. "Section 40 was cited to Mr. Kowalski on Day Plus One by your colleague Ms. Fenn. She meant it as a threat. I found it useful."
 
 "How long?" Tannahill said. "Until the Assessorate rules."
 

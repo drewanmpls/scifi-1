@@ -150,7 +150,7 @@ Sam had seen the arrangement before, at a couple of the newer stations around Ma
 
 The thermal plant's control room was a small compartment on the ring's lower deck, under the galley. It had a panel for the radiators, a panel for the pumps, and a panel for the reservoir. Sam leaned in the hatchway, yawning, and read them out of habit.
 
-Radiator temperatures, fine. Pump pressures, fine. Reservoir temperature, four degrees Celsius. Cold. That made sense. With the station running light, the heat sink had dumped most of its heat and gone cold.
+Radiator temperatures, fine. Pump pressures, fine. Reservoir temperature, a few degrees above freezing. Cold. That made sense. With the station running light, the heat sink had dumped most of its heat and gone cold.
 
 Reservoir level, ninety-eight point six percent.
 

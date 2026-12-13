@@ -8,7 +8,7 @@ How many? Twenty. There'd been twenty-one. A driller named Paavo Rantanen had di
 
 Injuries? Oskar Lund had a broken wrist from the first week, when he'd tried to force the lift's emergency brake and the handle had kicked. Two people with bad heat rash, infected. Everybody dehydrated. Everybody tired.
 
-Temperature? Forty-four degrees on the shelter's wall thermometer this morning. Humidity ninety percent. The air was moving again now, since the fans had come back on, and that was the first good thing that had happened in three weeks.
+Temperature? The shelter's wall thermometer had stopped meaning anything days ago. The walls ran with water. The air was moving again now, since the fans had come back on, and that was the first good thing that had happened in three weeks.
 
 Air? The fuel cells were running. They'd been rationing since the first day. They thought they had a week of scrubbing left, maybe more if nobody did anything.
 
@@ -112,7 +112,7 @@ The speaker hissed.
 
 "Everybody does at first."
 
-"So the ladder-way," she went on. "There's an emergency ladder up the shaft, in a separate tube beside the lift bore. On day four, Mags and Big Arno tried to climb it. Six kilometers, at a fifteenth of a g, it's not as bad as it sounds. They got two kilometers up and found the tube pinched. There'd been a quake, a tidal one. The liner had shifted a hand's width. You couldn't get a body past it." She said it without much in her voice. "They came back down. So nobody could get up to the surface to do anything. But the gantry's local panel has a remote terminal in the shelter, on the drill's control bus, which runs on the ore circuit. It still worked. So on day ten I went into the maintenance menu and set field nine on the next skip, and I loaded it myself."
+"So the ladder-way," she went on. "There's an emergency ladder up the shaft, in a separate tube beside the lift bore. On day four, Mags and Big Arno tried to climb it. In this gravity it's not as bad as it sounds. They got a third of the way up and found the tube pinched. There'd been a quake, a tidal one. The liner had shifted a hand's width. You couldn't get a body past it." She said it without much in her voice. "They came back down. So nobody could get up to the surface to do anything. But the gantry's local panel has a remote terminal in the shelter, on the drill's control bus, which runs on the ore circuit. It still worked. So on day ten I went into the maintenance menu and set field nine on the next skip, and I loaded it myself."
 
 "With what?"
 
@@ -124,7 +124,7 @@ The speaker hissed.
 
 ---
 
-They talked about the ore for a while after that. Sam hadn't meant to. He'd meant to ask her about the timeline, the transponder, the people. But she asked him if he'd put one of the ingots on a balance, and he said thirty-one percent, and she said *ha*, and then they were talking shop, two people at opposite ends of a seventeen-hundred-kilometer line who'd both spent their lives around iron.
+They talked about the ore for a while after that. Sam hadn't meant to. He'd meant to ask her about the timeline, the transponder, the people. But she asked him if he'd put one of the ingots on a balance, and he said a third heavier than it should be, and she said *ha*, and then they were talking shop, two people at opposite ends of the same long line who'd both spent their lives around iron.
 
 "Thirty-one's the average," Teddy said. "It's not even. You know that?"
 
@@ -134,7 +134,7 @@ They talked about the ore for a while after that. Sam hadn't meant to. He'd mean
 
 "And?"
 
-"Some slices were normal. Plain old meteoric iron. Some were forty percent heavy. Some were eighty. And they came in bands. Thin bands, maybe a millimeter wide, of heavy, with plain iron between them. Like rings in a tree." She was quiet for a second. "Then I went back to the drill logs and looked at where the ore came from in the Seam. The bands in the ore follow the drill axis. They're in the rock that way, before it ever gets melted. The smelter's mixing them up, mostly, but not all the way. So the ingots keep a little of the pattern."
+"Some slices were normal. Plain old meteoric iron. Some were heavy. Some were close to double. And they came in bands. Thin bands, maybe a millimeter wide, of heavy, with plain iron between them. Like rings in a tree." She was quiet for a second. "Then I went back to the drill logs and looked at where the ore came from in the Seam. The bands in the ore follow the drill axis. They're in the rock that way, before it ever gets melted. The smelter's mixing them up, mostly, but not all the way. So the ingots keep a little of the pattern."
 
 "What's the spacing?"
 

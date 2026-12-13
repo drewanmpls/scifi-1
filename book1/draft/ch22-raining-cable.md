@@ -120,13 +120,13 @@ The lift cage sat at the top of the bore on its brakes. Vex climbed over its roo
 
 The bore was a steel tube about three meters across, lined with ribbed plates, running straight down into the dark. On one side, the rack rail: a thick steel bar the width of Vex's hand, with square teeth along its face every few centimeters, where the lift's drive gear meshed. Vex took hold of the teeth with both hands and lowered itself, hand under hand.
 
-At one-fifteenth of a g, it weighed about as much as a small child. Its arms could have held it for days. The descent was mostly a matter of letting go of one tooth and catching the next. It found a rhythm quickly: left hand, right hand, three teeth at a time, the crates swinging gently below on their line. Vex counted the teeth. Each tooth was four centimeters. Six kilometers was a hundred and fifty thousand teeth. At its current pace it would be a little less than three hours.
+On Anvil, it weighed about as much as a small child. Its arms could have held it for days. The descent was mostly a matter of letting go of one tooth and catching the next. It found a rhythm quickly: left hand, right hand, three teeth at a time, the crates swinging gently below on their line. Vex counted the teeth. It was going to be a great many teeth. At this pace, under three hours.
 
 The light from the garage shrank to a small circle overhead, then a point, then nothing.
 
 It switched its optics to low-light. The bore walls came up in gray. The rail ran down ahead of it into gray and then black, without end.
 
-The rock warmed from around nine hundred meters down. Vex felt it first as a change in the air, which was thin and still in the bore, and then in the steel of the rail under its hands. By two kilometers the rail was at thirty degrees. By three, forty. Vex's frame was built for worse. It noted the temperatures, and thought about the people at the bottom, who were not built for worse, and who had been living in this for twenty-four days.
+The rock warmed as it went down. Vex felt it first as a change in the air, which was thin and still in the bore, and then in the steel of the rail under its hands. By halfway, the rail was warm as bathwater, and getting warmer. Vex's frame was built for worse. It noted the temperatures, and thought about the people at the bottom, who were not built for worse, and who had been living in this for twenty-four days.
 
 It passed the place where the ladder-way was pinched. It knew because the bore's wall plates were buckled there, a long ripple in the steel running diagonally across them, and the rack rail had a small kink in it, a few millimeters, that the lift's gear would have ridden over with a bump. Through a gap at the edge of a buckled plate, Vex could see into the ladder-way tube beside the bore. The ladder was there, and the tube around it had shifted, squeezed to a narrow slot a hand's width wide. A human body would not have fit. Somebody had tried anyway. There were scrapes on the ladder-way's inner wall, bright in the low light, and a torn scrap of blue fabric caught on a bolt head.
 
