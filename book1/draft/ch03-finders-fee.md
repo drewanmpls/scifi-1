@@ -206,6 +206,16 @@ It was older than the station around it. That was obvious even from here. The Ho
 
 "It's Hollow-script," Vex said. "A manufacturer's mark. A certification seal. A serial number." A pause. "A long serial number."
 
+Below the band of roots, near the deck, ran a second line of marks. Shallow, squared off, mostly worn smooth.
+
+"That's not the same," Sam said.
+
+"No. It is older. The surveys call it Precursor and leave it there. Nobody reads it."
+
+"Looks like my handwriting."
+
+"I have seen your handwriting," Vex said. "This is more legible."
+
 "How old?"
 
 "I'd need to consult a dating reference to be precise."

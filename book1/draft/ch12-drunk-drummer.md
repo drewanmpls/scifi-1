@@ -142,6 +142,8 @@ Sam put the coffee down.
 
 Vex pointed at the housing directly under the text. There was a plate there. Sam had walked past it twenty times. It was a smooth oval of dark metal, set flush into the housing's hide-like skin, about the size of a dinner tray. It had no visible screws, no bolts, no seams, no handle. It looked like a patch where someone had smoothed the skin over.
 
+There was a grip beside the plate, a plain curved bar worn bright. Sam put his hand on it without thinking. It fit. Nothing Concordat-built ever fit. Their stations had handholds at knee height and doorways you could fly a shuttle through.
+
 "How do you open it?"
 
 "The instruction doesn't say. It says only that the witness 'opens to courtesy.'"

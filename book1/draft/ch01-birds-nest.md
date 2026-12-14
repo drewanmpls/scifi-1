@@ -122,6 +122,8 @@ The galley smelled like his suit liner, which smelled like him, which wasn't gre
 
 Vex sat across from him. It didn't need to sit, and it didn't need the coffee it had also poured itself and was now holding in both hands, but it had picked both habits up from Sam over the last two years and Sam had never had the heart to tell it they were pointless. Its frame was matte gray ceramic over a humanoid chassis, smooth and seamless enough that it looked poured rather than built. Where a face would be, two horizontal optic strips glowed a soft amber. They widened and narrowed and changed color in ways Sam had slowly learned to read. Right now they were a narrow, even band, which meant concentration.
 
+Every Concordat mediator frame was built to this pattern. Two arms, two legs, a head with a place for a face. Sam had asked once why a species that lived in a van full of soup would build its diplomats like people. Vex had said the pattern was older than the records. The records didn't say where it came from.
+
 "I'm drafting the job report," Vex said.
 
 "Say we fixed it."

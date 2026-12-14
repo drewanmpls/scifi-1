@@ -98,6 +98,8 @@ Teddy came back on. "She says it was a matter of principle."
 
 It had started as a hobby, she said. Before Tartarus she'd been on a refinery job at Vesta, where the plant was all leased Concordat hardware, and the manuals had come with it, dozens of them, translated badly from Hollow-script into a kind of English. Nobody read them. She read them. She read them on her off shifts for two years, the way some people read old novels, because she liked how the machines had been put together and how the people who'd put them together had thought.
 
+"The old kit always fit," she said. "Valve wheels, panel heights, the grips. Anything the Concordat built since is made for something the size of a bus. I used to think that was luck. Then I thought it was just me."
+
 "There's a field on the skip manifest tag," she said. "Field nine. It asks the smelter to certify the load. Nobody uses it. Nobody even knows it's there, because the company's gantry software doesn't touch it. But the gantry's local control panel can write any field by hand. It's in the maintenance menu."
 
 "And if you set it, the smelter runs a full assay. And if the assay fails, it calls the registry."

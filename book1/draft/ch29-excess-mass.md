@@ -92,6 +92,10 @@ On the slate was a line of Thrennic text. Sam couldn't read Thrennic. He could t
 
 Vex considered. "A survey. A great deal of careful arithmetic. Four thousand and eleven people, who become nine, politely." It turned the slate a few degrees on the table. "I'll send it to you. It is long."
 
+"There's more?"
+
+"One entry in the lineage store is not in Hollow-script," Vex said. "It is in the older marks. Two lines. I cannot read them. I have kept a copy."
+
 "I've got twenty-six hours to the mouth."
 
 "Then you have time," Vex said. "There is a line in the last entry I would like to send to Teddy. With your permission. It is addressed to her, though they did not know her name."

@@ -10,6 +10,8 @@ We are home, at the Assessorate, in the Hollow of the Assessors, where the recor
 
 They have granted the road. It will take longer to build than any of us will live, but the Assessorate is patient and lives longer than any of us, and it has built longer roads.
 
+The road-builders came to see the dark star before they began. They are a quick people, tall, two-handed, and they talk while they work, which the walls found tiring. They asked to see the bright iron. We said no. Their leader said "fair enough." [I cannot place the idiom. The literal sense is "the shares are even." V.]
+
 They have also asked us a question we cannot answer. The question is: when the people with a drill come, as the center said they will, how will we know?
 
 ---

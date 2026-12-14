@@ -186,6 +186,8 @@ The picture was of a tomato. A single green tomato, hard and shiny, on a vine ag
 
 *First one on the new vines,* the text said. *Don't tell anyone, they'll want some. Co-op put in a new circulation pump. It makes a noise. A rattle, every couple minutes. You'd know what it is. I don't. I turn the radio up.*
 
+*Well crew hit something at forty meters again. Third bit this month. Bruno says it's a boulder. Bruno says a lot of things.*
+
 *Are you eating?*
 
 Sam read it twice. He recorded a reply: thirty seconds about the stickler nest, and the corridor, and the tomato. He listened to it. He sounded tired. He deleted it.

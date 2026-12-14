@@ -202,6 +202,18 @@ Vex was quiet for a moment.
 
 "The Assessor didn't answer."
 
+Sam waited.
+
+"It asked how long I have worked with you," Vex said. "Then it asked whether your people have any account of where they came from."
+
+"What'd you tell it?"
+
+"I said I believed Pittsburgh."
+
+"My grandmother was from Kraków."
+
+"I will update the Assessor."
+
 Sam looked past Vex down the hall at Pell's shell, parked in the haze by the smelter with its fluid swaying inside it. The copper ring hummed.
 
 Then it switched over to English, and the voice came a beat late, loud enough to carry up the whole length of the hall.

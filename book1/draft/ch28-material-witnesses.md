@@ -248,7 +248,15 @@ On Day Plus One, standing in the hub with a thermos of real coffee in each hand,
 
 "*I will tell them you received it,*" Pell said. "*They do not need thanks. They need to know it arrived.*"
 
-Pell's shell rolled back out. Sam put the gray sheet in an evidence sleeve and sealed it and wrote the case number on the sleeve. Then he finished his eggs.
+Pell's shell rolled toward the hatch and stopped there.
+
+"*Investigator. Your species keeps very poor records of itself.*"
+
+"We had a lot going on," Sam said.
+
+The lattice lagged a long beat. "*Yes,*" Pell said. "*You did.*"
+
+The shell rolled out. Sam put the gray sheet in an evidence sleeve and sealed it and wrote the case number on the sleeve. Then he finished his eggs.
 
 ---
 
